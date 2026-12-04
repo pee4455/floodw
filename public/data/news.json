@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-04T09:53:42.957Z",
+ "generatedAt": "2026-12-04T18:55:05.450Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 22
+   "count": 29
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 23
+   "count": 20
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -19,27 +19,27 @@
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 40
+   "count": 20
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 27
+   "count": 22
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 16
+   "count": 12
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
@@ -49,15 +49,53 @@
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 28
+   "count": 25
   },
   {
    "feed": "จส.100",
    "ok": true,
-   "count": 8
+   "count": 7
   }
  ],
  "items": [
+  {
+   "title": "สภาพอากาศวันนี้ -10 ธ.ค.ไทยตอนบนอากาศเย็น-หนาว กทม.ฝนเล็กน้อย",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GQUdZX0VRNVhYRV9zekY3azRpaFR2ZDlIcVhJc3ZyNmNwd3BhZl9BbnlPejhBSk9IZXgzNU9hNGJjNnMyWWE2eGs5bVExQm5OSkRzaFlfSE5aRTZK?oc=5",
+   "published": "2026-12-04T17:30:00.000Z",
+   "source": "Thansettakij",
+   "summary": "สภาพอากาศวันนี้ -10 ธ.ค.ไทยตอนบนอากาศเย็น-หนาว กทม.ฝนเล็กน้อย &nbsp;&nbsp; Thansettakij",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "อุตุฯ เตือนฝนตกหนัก ภาคใต้ฝั่งตะวันออก ไทยตอนบนเย็น ยอดดอย 7°C กทม. มีฝนบางแห่ง",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14WklLU2xJcEM0dXdDSjQwX29ueWlCcHV2am5pUk4xNi11ODBidTJyTWM2Mi1vVmllV1VmYzYwWG8xYi1kZUgtcklsVmUybDRXNlRSdTNxR2hnc2l5ZWlrU0hqM2pHUQ?oc=5",
+   "published": "2026-12-04T10:26:00.000Z",
+   "source": "bangkokbiznews",
+   "summary": "อุตุฯ เตือนฝนตกหนัก ภาคใต้ฝั่งตะวันออก ไทยตอนบนเย็น ยอดดอย 7°C กทม. มีฝนบางแห่ง &nbsp;&nbsp; bangkokbiznews",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "TRAVEL: ‘เลยดั้น’ ที่ซึ่งแม่น้ำเลยมุดหายใต้ลานหิน อันซีนแห่งน้ำหนาวที่ชาวบ้านห้วยกะโปะเปิดประตูต้อนรับ ลานหินทรายกลางลำน้ำเลย อำเภอน้ำหนาว จังหวัดเพชรบูรณ์ หนึ่งในแหล่งธรณีวิทยาของอุทยานธรณีเพชรบูรณ์ ที่จะเผยโฉมเต็มตาเฉพาะช่วงน้ำลด โดยมีไกด์จิตอาสาชาวบ้านคอยพาเ",
+   "link": "https://news.google.com/rss/articles/CBMi0gdBVV95cUxOR0NIQk03aWxwMHNwcDJqS0dsQWk4OEpYaEJvaFY1aHRYa2FYYm12aU5PNlNzT20ya1A3YjdzNF9weVQweWpFcE9DaHlLc0JMUjlIYmJlcHJNWkxleHFRbGRPVkZjT0UyUTUtZnJzVEZqZmF4djFuR0NCUkxCRlV3MFhhNDkwR2lQOTUwY0JYdnBkTUFaUm1sRjNxVU5xcE1NM3Q4WTM3VGxwYXlkX3RVaTdMR3Njc3piVEVvVDluMTBhM1lZZzl0aGJDMFhLSnZQLWtueDFNYkdac1o5bm9pWHUwOGNCQl9GUFBZalQzS3JENlNVblQzaWUtX2R0RERwLXJHMWpURFI1OEFvZks1Mk91bjQ5NmFUQlBYY01zbXVXME94RGx0N3liMzZKSFVhTmFONWRWa011OXhzdjN4Z01YdURUQzVZbFc0QVVpX0RsbkdLYVJZRzBWdThPbm85dmxDdl9KV19idkVaRHdxYW1YenJISWpQMEdUVlRETmlqU0NwQjVnSXZkaVR3UlJ3SGMtdDJ6WlhQVHhWalBWRFpTdDktT1VLTFhwYlk3cWx1VzNmZHh1RF9YTlI1Qk5iR3FzOGp2azFkN0NUeXJwU0pNUnBZUEpTNm1RVXRVaXhkR2pFcngycnVmMC0wWDJxblhuSXd3cGw4S2Y5N3NoblZzTFBMenZCeWthdGRna2M2Y1EycGdlSEdXYnNZdXNRUnVUOE5PR0dBRG81Ylp6aEdQaWpmZDJfMXFxX3BHTEdLOFlUNlZGYm1PdW1wallha3NMZEYwZXVwNFNTVkNuQVIwV3BQMW9jeFdxRHVGYlV5TThVME9lWFltdldWNTVfRlFtTFp2V0NncWVqNXNfcEZMTThPQTFVVHJBWWcyX0FhaVNYVUdKME0yNGRRMVNsRzh6V0lGN18xbkRHbzRFMi1PR3pzdmVSbGE2MlVtdG5vWmlzdlJrLWhpYTBuMVl3enVna3lFZnRnanpjbWlsSU1YVkk1czhnaGVNM1NjRVhSRWZOd2dyUUpRYVZNbG9SWTRaeC1CdDZ6MmxQd0lWQVREQy1IVHhRaDNCc3FvLXd0ZjFTLXFnTnMySkhac29WZkNjZWRlUmhlZjJYX0lad3EyOHN0VldYdGJEa2RvRWllOFJJLVZsSFFqcFc5NHJaM1N5ODE1YmxnT00tQ2FQOWlseE5WOEtXZERiT3J1NF9KYnRwU1NXcjVmYXo0RVJKclR4SnRqS3dTTXlib1VWZHM1dmtVeTlPU0dCQmNFWWF2UVljRmtfWkU1eU01Y1dWRWc?oc=5",
+   "published": "2026-12-04T10:05:40.000Z",
+   "source": "Facebook",
+   "summary": "TRAVEL: ‘เลยดั้น’ ที่ซึ่งแม่น้ำเลยมุดหายใต้ลานหิน อันซีนแห่งน้ำหนาวที่ชาวบ้านห้วยกะโปะเปิดประตูต้อนรับ ลานหินทรายกลางลำน้ำเลย อำเภอน้ำหนาว จังหวัดเพชรบูรณ์ หนึ่งในแหล่งธรณีวิทยาของอุทยานธรณีเพชรบูรณ์ ที่จะเผยโฉมเต็มตาเฉพาะช่วงน้ำลด โดยมีไกด์จิตอาสาชาวบ้านคอยพาเ &nbsp;&nbsp; Facebook",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "ประกาศแล้ว! เปิดรายชื่อ 2 จังหวัดภาคใต้ พื้นที่เสี่ยงดินถล่ม - น้ำป่าไหลหลาก",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WNVkwazNnY0NVR1B6TFVxQlFkblZRbzBQbFBzeGstU2hGQ0tKbF9HcldOSXBIZ18wbXgtYWJNUG42eVA2RkxPUy1JR1dyYVAzQVctV2FkQQ?oc=5",
@@ -66,6 +104,20 @@
    "summary": "ประกาศแล้ว! เปิดรายชื่อ 2 จังหวัดภาคใต้ พื้นที่เสี่ยงดินถล่ม - น้ำป่าไหลหลาก &nbsp;&nbsp; สยามนิวส์",
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "'เอลนีโญ' จ่อลากยาวถึงมีนาคม 2027 จับตาภัยแล้ง-น้ำท่วม-ร้อนสุดขั้ว",
+   "link": "https://www.js100.com/en/site/news/view/166297",
+   "published": "2026-12-04T08:06:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [
+    "flood"
+   ],
    "depthCm": null,
    "places": [],
    "bangkok": false
@@ -115,9 +167,33 @@
    "title": "เทศบาลเมืองจันทนิมิต จ.จันทบุรี : ถุงดำ น้ำดื่ม น้ำหมัก สุขาภิบาลน้ำในแอ่งกระทะ",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rbGRiQzlLOUZTUGNUdlNHVHhUdDZXRTNkWHBpZ1ZHUFRzZmkzRWdJbzVCRVlCazl1YmgxSjJlRno2aU9tYk1nRWlWaUNINTQ5VGw0MmxCUllHcGJUUHBjag?oc=5",
    "published": "2026-12-04T05:03:53.000Z",
-   "source": "Matichon Online",
-   "summary": "เทศบาลเมืองจันทนิมิต จ.จันทบุรี : ถุงดำ น้ำดื่ม น้ำหมัก สุขาภิบาลน้ำในแอ่งกระทะ &nbsp;&nbsp; Matichon Online",
+   "source": "มติชนออนไลน์",
+   "summary": "เทศบาลเมืองจันทนิมิต จ.จันทบุรี : ถุงดำ น้ำดื่ม น้ำหมัก สุขาภิบาลน้ำในแอ่งกระทะ &nbsp;&nbsp; มติชนออนไลน์",
    "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "เกาหลีใต้ระบุ เกาหลีเหนือสร้างเรือดำน้ำพลังงานนิวเคลียร์ลำแรกอยู่ในขั้นตอนสุดท้ายแล้ว",
+   "link": "https://www.js100.com/en/site/news/view/166285",
+   "published": "2026-12-04T04:30:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "เงินเฟ้อเดือน พ.ย.พุ่ง ร้อยละ 3.13 ปัจจัยราคาน้ำมัน-ราคาอาหารแพง",
+   "link": "https://www.js100.com/en/site/news/view/166286",
+   "published": "2026-12-04T04:25:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
    "categories": [],
    "depthCm": null,
    "places": [],
@@ -222,6 +298,21 @@
    "bangkok": true
   },
   {
+   "title": "WMO คาดปรากฏการณ์เอลนีโญยืดเยื้อถึงปีหน้า เตือนภัยคลื่นความร้อน น้ำท่วม และภัยแล้ง",
+   "link": "https://www.js100.com/en/site/news/view/166272",
+   "published": "2026-12-03T23:50:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [
+    "flood",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "พยากรณ์อากาศวันนี้ 4 ธ.ค.2569 ใต้ฝนตกหนัก-คลื่นสูง กทม.ฝุ่น PM2.5 สะสม",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uODFvZG9kRUphMGNWWTZheDhJYlZUcklnTlViY0NRakQ5cEdOcVNjblE0WlhUSndXcHAxTU03ZWdNSTdseUZ2NktxSVlNYV9VclYw?oc=5",
    "published": "2026-12-03T23:48:38.000Z",
@@ -305,11 +396,25 @@
    "bangkok": false
   },
   {
-   "title": "กรุงเทพธุรกิจ. . แม่น้ำยม คือสายน้ำสำคัญของจังหวัดสุโขทัย แต่ปริมาณน้ำที่เปลี่ยนไปตามฤดูกาล ทำให้กรมชลประทานต้องวางแผนบริหารทั้งช่วงน้ำหลากและฤดูแล้งอย่างสมดุล วันนี้จะพาไปดูการทำงานของโครงการประตูระบายน้ำแม่น้ำยม (บ้านหาดสะพานจันทร์) ที่ช่วยควบคุม จัดสรร และสร้า",
+   "title": "คนบันเทิงผนึกกำลังลุยช่วยน้ำท่วมหาดใหญ่ ส่งกำลัง-กำลังทรัพย์สู้ไปด้วยกัน รูปที่ 11",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VUW42T0szNDFXWlVsanRnajZZMWYzTjRRRDF2NWRHSmtpb0tLaEtfdDg4Tkw1WjRBLXNHRXprSHF6TVpHUkhOMlI2a0NwcktjN3E2SWdYNzVfRmc?oc=5",
+   "published": "2026-12-03T13:42:30.000Z",
+   "source": "kapook.com",
+   "summary": "คนบันเทิงผนึกกำลังลุยช่วยน้ำท่วมหาดใหญ่ ส่งกำลัง-กำลังทรัพย์สู้ไปด้วยกัน รูปที่ 11 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "กรุงเทพธุรกิจ. . แม่น้ำยม คือสายน้ำสำคัญของจังหวัดสุโขทัย แต่ปริมาณน้ำที่เปลี่ยนไปตามฤดูกาล ทำให้กรมชลประทานต้องวางแผนบริหารทั้งช่วงน้ำหลากและฤดูแล้งอย่างสมดุล วันนี้จะพาไปดูการทำงานของโครงการประตูระบายน้ำแม่น้ำยม (บ้านหาดสะพานจันทร์) ที่ช่วยควบคุม จัดสรร และสร้างความมั่นคงด้านน้ำให้กับพื้นที่",
    "link": "https://news.google.com/rss/articles/CBMikwhBVV95cUxQbGp2NkMxMWx4VXNLQV95XzIybE5lRzBvMmZrbXQtWTN0aExMWGNlQ096d2VEMWNXdC1BTVROVThtRG9kNUdIVmF1MG5ldV9rcnBiNHBQY2N2NkZLQmZyUERZeUtGMXowal9aWkZvLXBic3pmWXUtSFVMY2RUX1lKeDdGWkxUSWdkRkEzV0oyakI4RVBhTDFLZ2V1V19qYkdjRmRyd3pveHpQVXpGWG80MGw4cmUtLXRNWGxBUzZwOVhiakpIeG9WM2JoWHlsOEtfS1FueFh3SlJDVHBQMk5VVlhKeF91bUVsOTNMVDhMaUF4Y2p2ZWlURXVQOVpHa3d3aWNCQ0pWdmpSMUg0UmZZVW5lREZ6VjROVUFDY2NwT1Myb0lGMkhKbjZzNEdoMFBic1J0cjc4T0NPWFFWWWJtRWRhbXBXUWdWdnlNQkhpNmFBcThzdTk2S25qc1NtdTdVQnVDeFBtRVU0bmxJV2Y1RkJac2gwY0txUHYtd3VOTmdiY2s3cElUQmZpamZORWdBOHh0X0xpU2Z5YUN2Y1h2QTFOb283R0Rta1dwTDdHSDlqS2E0bjM1RHRKeXczVGFSMGEtc2dLb1Vzb2JDd1dCTkV0RTJwNndzQkpSdE1HSTRtdFlrbjhPMlJVcDRiaG0tYzhRb1lpY1kyUW1tcXRMNDAyeVpjRXZJT2ZsT3BSRlZQdGN4WXgtSm1weVNGOGViTjhsemlkSThsa3A2VW96NVZ6ZmxGZmsxSXhsZFhpdTN2ald6c1ROZmFQUENSVHFHVGtXMGh0aFp6cl9LLTkxb3dtVFNvNF9rLW4wTWN3N0pFbENtV2RkYmpmQlJ6bUNfNXZGX0s5ZUp2WmZ4a3lmdjBONjZUWnFPX21nN3VycktHdU1Rc1hTSWN6ZGdUdHJWTlkzd2RIaWFQZjloYVFKRDVQRXh0ZGw3NXNfSjlsd1JZZk5CeEJ0NURyV3lrVzZOWUFRX2pyRnV4V1R0aG90REJGeVdYYXRXR2E0b1QtSlVCZS1PU25sNnFoQ2pPZGQwbVluODlUcGVONTJIbVpqM1R0aThvNXdqZ0Jrc1dBaTItYjA3NWJ2aEszbGZsM0RtMFRhX193a0pWY3hXdXBSc1YycmNrZWEtMlU2M2ZOVWRQdnVrallVbG1PZ3RQejhZS09OM3dfZzFCYUY0c1JVb3p1NnBqRTNONVdLVlJJTVljMHFYMkswTFZJLU41OXVTRDlmTnpJSFlvOTdSZy1qQXFhSGkxVzhRb0VOMjdMS2NLY0h1b1hhVlNjMXlvRXlRT2llRlRiWGxmUFhJaV9VenR6SklESG51UmlWT2E3M0gtY3g4R3dudW5xYnNicXBTUzMtVU9FcmRDaHVjelVmTG1tUQ?oc=5",
    "published": "2026-12-03T13:00:38.000Z",
    "source": "Facebook",
-   "summary": "กรุงเทพธุรกิจ. . แม่น้ำยม คือสายน้ำสำคัญของจังหวัดสุโขทัย แต่ปริมาณน้ำที่เปลี่ยนไปตามฤดูกาล ทำให้กรมชลประทานต้องวางแผนบริหารทั้งช่วงน้ำหลากและฤดูแล้งอย่างสมดุล วันนี้จะพาไปดูการทำงานของโครงการประตูระบายน้ำแม่น้ำยม (บ้านหาดสะพานจันทร์) ที่ช่วยควบคุม จัดสรร และสร้า &nbsp;&nbsp; Facebook",
+   "summary": "กรุงเทพธุรกิจ. . แม่น้ำยม คือสายน้ำสำคัญของจังหวัดสุโขทัย แต่ปริมาณน้ำที่เปลี่ยนไปตามฤดูกาล ทำให้กรมชลประทานต้องวางแผนบริหารทั้งช่วงน้ำหลากและฤดูแล้งอย่างสมดุล วันนี้จะพาไปดูการทำงานของโครงการประตูระบายน้ำแม่น้ำยม (บ้านหาดสะพานจันทร์) ที่ช่วยควบคุม จัดสรร และสร้างความมั่นคงด้านน้ำให้กับพื้นที่ &nbsp",
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "river"
@@ -370,7 +475,7 @@
    "published": "2026-12-03T10:34:29.000Z",
    "source": "LINE TODAY",
    "summary": "กปภ. ตรวจสอบหัวจ่ายน้ำดับเพลิงทั่วประเทศ พร้อมหนุนระงับเหตุอัคคีภัย ช่วยเหลือประชาชน | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [
     "help"
    ],
@@ -393,6 +498,20 @@
    "bangkok": true
   },
   {
+   "title": "วุ้นเส้น เกือบซวย เจอน้ำท่วมเวนิส รีบเปลี่ยนแพลนด่วน - รับเหงา เที่ยวไร้หนุ่มเคียงคู่ รูปที่ 16",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lYTB2UFk2bVJYUEdFTnhrRFVkX2RNY0FNMnNVSUJyY1l2Mm1rQTRJLW0weFZvZ2JTTjJWRmJUTnpXN0lGLU9YVE1GM1pXTTBpY3BMOElQOS0wQQ?oc=5",
+   "published": "2026-12-03T10:16:29.000Z",
+   "source": "kapook.com",
+   "summary": "วุ้นเส้น เกือบซวย เจอน้ำท่วมเวนิส รีบเปลี่ยนแพลนด่วน - รับเหงา เที่ยวไร้หนุ่มเคียงคู่ รูปที่ 16 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "บขส. เพิ่มเที่ยวรถ-จอดรถฟรีหมอชิต 2 รองรับประชาชนร่วมงานพระราชพิธีฯ พระพันปีหลวง",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRG5SYUVLU0hWWV9wc2ZJTVFscm91aVMzU1pVcE1qZklJSHpJd2lzbnJGOEFwTDFPQnVnSy1EMERtb3YzaVJ5eWhRMS00a2hnc0hXVmxUZmpna0JGb3praDZmWmR6Tk0?oc=5",
    "published": "2026-12-03T09:24:25.000Z",
@@ -407,13 +526,15 @@
    "bangkok": false
   },
   {
-   "title": "กรุงเทพธุรกิจ. . โครงการบรรเทาอุทกภัยลุ่มน้ำเพชรบุรีตอนล่าง อันเนื่องมาจากพระราชดำริ จ.เพชรบุรี . จากปริมาณมวลน้ำหลากที่เคยเกินศักยภาพการระบายของแม่น้ำเพชรบุรี จนสร้างความเดือดร้อนให้ประชาชนมาโดยตลอด วันนี้กรมชลประทานได้น้อมนำพระราชดำริมาขับเคลื่อน โครงการบรรเท",
-   "link": "https://news.google.com/rss/articles/CBMikghBVV95cUxQbEszaTN6dkxadnF6bnltVkpNWHVfV3l0UXhrLVhURlJGa05TS0FCYkVUNXkxTkZEUUNxMEFlWHlHRkwxRHJTa0s0M0FrQ0ZCNDBjYzB2THNDVl9XR1Bvb3NWMXRTaDJTRXdLRjUxTU5hUm5TaktRT0FHb0ZDWGVqRXBraXNuajJfa3VzSkdScWd4clp5QWxkaE81U0dHXzVvRUNNY29nVjRYSnJuNFdJQnY5aERuT3dURThQZGU1ZDFRLWdrU1dLWlhIeDFOQ0tublpteWNReXJWQmo2YUFrYkQtRzVWV1JqVlQ1X1lHZ3NzTnAtSGdNNFhWWVJaOVBLenFPS2lnY2cyTU1MYWtIR0xiRy1wQ1FQZUt3Q0phSDR0dUN0aHBzYnE1eWN6aUNiZFQybGl0cU1ZcnRyYXQ4MS1ZaG9WMHYwYnBBcFlkVk5SX1duLVBlaVMxd1BIeTNmNkZZakwxSXhRbzZhaktyTzBIemUyYS1GM1plSXFfSWFZUVJXdjBjUVk4eGt0c0xSVXAxVFRnemlPUElGbG5pMTdxMS1zVmI3YmkyWjVJRWM4TWxfY2N2eHRVakFIWWpZd0lhM1J3Y0NRNk9qLUFOUjNtbUUtRUJvNUd0ektMdWtoUERHZGdiazI5VHNfcGd1QnktWi1iQ1JlTmYtX0plb3dLY2hiTl9yU3NCMHNDWUtZaXBEM2xuTUNMa3VxV1lZbkZLbzB4WHVFLTdWeUt4NFJ0QW5Ndl95ZFNPSnNXZHhKZTJYcDQxTTB2Uy13UVdOemlUc1o0M01GUDhzREZ3M3pUN1hYWUw0SkJBdkJpcU45RWlUeHIyd3hxMEppQ0tVSE96d2xyV0xLR3VxeGZYaUl4UTR1SkVJSV9ETVo4Z3J4WnhvZGwzeFlmVXZOYkNzUGVNRjNOdl9lNnFSZVJCclJRaU5CX2hQZEsyblZyNXdQVkRxYUFNR2ZsbEE3WG5iWXo1ZlJiVkJPcTNTeUxKaGpBYkduSEtsZGxCMEEzX1JiaWlzRFlqWXhXM0dISmU4S0F6THhKMTZGUG45aGJsUWJPSXNOcjZhV2k5aHZNcjZiNlZJcF9PM3Z5WE05bl9CV1JMOHJ5UUw3Tk9CLTJ6eGtTWkVmTTQ4bGdnMnRmY1FlNHJRNjlJVUU4WDNHVy1zUG44NWZBRmxhem0wZXlYcUFjcG44R0lZN2xDRE5jTXF4b2psbEtmVGxZSER3QmgwMnFyRXZhd1dka1o5dHBMSEFscTRTMEdCeS16ZkkxeWpTMVAyb3N2dXg3VGIycWdleVlUZWRYVDdXQTZvQTZrZDJRc0FzLTJqQlI5N2FUbnpCaGJfT2hVcFB6bGVmNlZ6UHU0M085eDRXTEVfUDBFdlZ3?oc=5",
+   "title": "กรุงเทพธุรกิจ. . โครงการบรรเทาอุทกภัยลุ่มน้ำเพชรบุรีตอนล่าง อันเนื่องมาจากพระราชดำริ จ.เพชรบุรี . จากปริมาณมวลน้ำหลากที่เคยเกินศักยภาพการระบายของแม่น้ำเพชรบุรี จนสร้างความเดือดร้อนให้ประชาชนมาโดยตลอด วันนี้กรมชลประทานได้น้อมนำพระราชดำริมาขับเคลื่อน โครงการบรรเทาอุทกภัยลุ่มน้ำเพชรบุรีตอนล่างฯ ซึ่งจะช่วยเพิ่มประสิทธิภาพการระบายน้ำได้สูงสุดถึง 450 ลูกบาศก์เมตรต่อวินาที (D1 = 350 ลบ.ม./วินาที, D9 = 100 ลบ.ม./วินาที ที่ได้ก่อสร้างแล้วเสร็จเมื่อปี 2563) โครงการนี้จะช่วยปกป้องเมืองเพชรบุรีและคืนความยิ้มให้เกษตรกรได้อย่างไร",
+   "link": "https://news.google.com/rss/articles/CBMinghBVV95cUxPVEFRMWh6bzVoVmxxRk5DS2V4czVYQTdxcUE2ZzE3ZjJvTEZId3NLVGpuUGxmaXZjdzU4WE45LW1kYk9mcDN4anZYS3NLQ0JzV3Y4a24yVTVYaGk2RTAtUGlYcjJxNUNMVC1ySDB5elpIUVYwOUc5M21IMnZwZUpXYTJsUXZwdGdNQnVWUno0ZG1xVEREUWpoRG9sTlY0ZlRFUlFzb3ltbGdkN3MtNEJlblB6SWwwa2M4ckllbDdGODZPMV9kSU9rQWdRd3pzZXFJUHZPTC1rU2ZUREhHaFhCUWU3eVBCZk9QWmZwYl9CUVpseDlDRE1uYWlKX1lrZ3ZMVDR4d0RPMkxOeW5kOXhuWTkyMWRtaloxYWtjWURlQUdWR1Vsa3dZMWpxRHRyNDJyUmJmU3kxc1F1VmdGd2tDSVJaNUZNWjBfMjNHZzNwY3Q2cGtYRDdhSGlTMm1GeGhYbE1jeXp3bC16U21mcEJtZnZlSmVRVU1kVTNzZ3FmVlFLZlZxVmpTZ0NnZlUwWmxQVlZDa1pGRUtsR3lqVUd0RDdpYlJ4bFJzc1F3U2ZEbFNtZ0NuRloycnVxa1RWZGdXcEJRc2RyclpTbmNsQzUwUW03T1l4SEY5NUUwQlNfTnVha21KYjFJbkd5cXRDb3FZLTNHZjFqdkhuZVpMcWRfelhzSmhFSUozNEtIV2NsNGNYb05NQ2hNU19DUDBldnI2ZWp1NllFaDFsMzhidmhSeTlfd3pmeDh1ZzFrNm5oNU9xRzNiM2Z0aGI0WUlIUTVsY2NsUGtOS1JvWDdEMURUaVlXYTVTZjJ0eFBOeTdLTFBFbjdYbmV4aXN6TTFJWVVuTDdhTWJydzFMenF0RUlkQVIwbWVNYmIzOVlLZDNyQ18tZDUyZURfQ1JVM2RtZHFvS2JiOUtZWTZSSVZweXQxMFM0UmJJQU5xVWtnNGtYNjZPa3gxWVVUbXFtMWVxd2RKZTBqVjRreGF0WTBNTkxwRlh4OHRfTF9ZWGtVeUZ0eVVVTnIxODk3SngxNnVIV3FHSWdzUlctb3dLZlp5RkVXNWpyNFlWX1VJQWhvT2FxMHJLMDNqcVBVcm8wZFRUd2MtY0tzamVmSU5xUmdZMmxoUHB6Zk90eHdfaWxGSjlvM1hLM0EyYjBqdmtXU1c0ZFhQNGtIMElTS3VzcFgyTzJpeVhYLWgyeUgtS0E1YWVpQk9OLUxrR3VnOFBSZTBxclROLTZ1bkI3elFiWWFmVHJzYVBwNWZmV1JFNVltNmx2UDFWajBuSjNsXzA2VjlCMlc2ajlfZjhveWI0SHFlTHgzU0x3ZVVQOUxyUUh2QzFtNElqMEFSRmFJZkticTZ5NE5mMjBsV1FmZ0JNcjVsa2ZpWXJyYzRfRjFVNGtfcUVn?oc=5",
    "published": "2026-12-03T09:17:07.000Z",
    "source": "Facebook",
-   "summary": "กรุงเทพธุรกิจ. . โครงการบรรเทาอุทกภัยลุ่มน้ำเพชรบุรีตอนล่าง อันเนื่องมาจากพระราชดำริ จ.เพชรบุรี . จากปริมาณมวลน้ำหลากที่เคยเกินศักยภาพการระบายของแม่น้ำเพชรบุรี จนสร้างความเดือดร้อนให้ประชาชนมาโดยตลอด วันนี้กรมชลประทานได้น้อมนำพระราชดำริมาขับเคลื่อน โครงการบรรเท &nbsp;&nbsp; Facebook",
+   "summary": "กรุงเทพธุรกิจ. . โครงการบรรเทาอุทกภัยลุ่มน้ำเพชรบุรีตอนล่าง อันเนื่องมาจากพระราชดำริ จ.เพชรบุรี . จากปริมาณมวลน้ำหลากที่เคยเกินศักยภาพการระบายของแม่น้ำเพชรบุรี จนสร้างความเดือดร้อนให้ประชาชนมาโดยตลอด วันนี้กรมชลประทานได้น้อมนำพระราชดำริมาขับเคลื่อน โครงการบรรเทาอุทกภัยลุ่มน้ำเพชรบุรีตอนล่างฯ ซึ่งจะช",
    "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [],
+   "categories": [
+    "river"
+   ],
    "depthCm": null,
    "places": [
     {
@@ -499,7 +620,7 @@
    "published": "2026-12-03T06:14:08.000Z",
    "source": "Vietnam.vn",
    "summary": "ป้ายห้ามจอดรถแบบกำหนดเวลาบังคับให้ธุรกิจใน \"ย่านพิเศษ\" ต้อง...ยื่นเรื่องร้องเรียน &nbsp;&nbsp; Vietnam.vn",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [
     "parking"
    ],
@@ -631,6 +752,20 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "วิถีคนชิล นอนดูหนังที่บ้านสบาย ๆ ท่ามกลางน้ำท่วม รูปที่ 6",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CNWFyYXZnaUY1N1BaZHFFajcyUHRVSDhFVVVhRW1yMDVkZVBCMFphNGY1cmxnRzFyY1JaVFFYU3JIc3l6RjRPWUZxMndTd1pqZkRHU1VoY2J1WGRH?oc=5",
+   "published": "2026-12-03T00:16:01.000Z",
+   "source": "kapook.com",
+   "summary": "วิถีคนชิล นอนดูหนังที่บ้านสบาย ๆ ท่ามกลางน้ำท่วม รูปที่ 6 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 9 จังหวัดไหนบ้าง ฝนตกหนัก | Khaosod",
@@ -781,7 +916,7 @@
    "published": "2026-12-02T12:23:53.000Z",
    "source": "มุมข่าว",
    "summary": "ระทึก ไฟไหม้เรือประมง 2 ลำวอดหนัก เพลิงลามเร็วจากถังน้ำมัน-แก๊ส &nbsp;&nbsp; มุมข่าว",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [],
    "depthCm": null,
    "places": [],
@@ -946,11 +1081,11 @@
    "bangkok": false
   },
   {
-   "title": "โพสต์แชร์คลิปน้ำท่วมสถานีรถไฟฟ้า อ้างพายุถล่มนิวยอร์กช่วง Thanksgiving พบคลิปปะปนภาพ AI และยังยืนยันที่มาไม่ได้ทั้งหมด",
+   "title": "โพสต์แชร์คลิปน้ำท่วมสถานีรถไฟฟ้า อ้างพายุถล่มนิวยอร์กช่วง Thanksgiving พบคลิปปะปนภาพ AI และยังยืนยันที่มาไม่ได้ทั้งหมด - Thai PBS Verify",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tbFNjdG9lY1RmTTVCRlFpTGFBWjE2U25xOVRmQldmbW5uT25kMjZlOFBOQ1Rwcko2UXJSSXM1SUVrZmxQRmdVOFZSN05hYmdvazc0UGFGMmpYQQ?oc=5",
    "published": "2026-12-02T05:10:02.000Z",
    "source": "Thai PBS",
-   "summary": "โพสต์แชร์คลิปน้ำท่วมสถานีรถไฟฟ้า อ้างพายุถล่มนิวยอร์กช่วง Thanksgiving พบคลิปปะปนภาพ AI และยังยืนยันที่มาไม่ได้ทั้งหมด &nbsp;&nbsp; Thai PBS",
+   "summary": "โพสต์แชร์คลิปน้ำท่วมสถานีรถไฟฟ้า อ้างพายุถล่มนิวยอร์กช่วง Thanksgiving พบคลิปปะปนภาพ AI และยังยืนยันที่มาไม่ได้ทั้งหมด - Thai PBS Verify &nbsp;&nbsp; Thai PBS",
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood",
@@ -2740,144 +2875,6 @@
     }
    ],
    "bangkok": true
-  },
-  {
-   "title": "สุราษฎร์ธานีอ่วม ฝนตกหนักต่อเนื่องตั้งแต่เช้า จนเกิดน้ำท่วมขังรอการระบายหลายจุด",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1GcThETTdqT1RURkMwczIyenFqMzJjekJqb3BSSjhYRVdTOU5id0RycnhfYXFtSlZEVG5sc2hQZzB4VWNTMHpCOGJtMFJhNWk2aW5OS1pSR21YYVN4VjN3dA?oc=5",
-   "published": "2026-11-29T09:48:56.000Z",
-   "source": "thairath.co.th",
-   "summary": "สุราษฎร์ธานีอ่วม ฝนตกหนักต่อเนื่องตั้งแต่เช้า จนเกิดน้ำท่วมขังรอการระบายหลายจุด &nbsp;&nbsp; thairath.co.th",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "flood",
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ประกาศแล้ว! กรมอุตุฯ เตือนฝนถล่มภาคใต้ เปิดพื้นที่ 3 จังหวัดเจอฝนหนักมาก | มุมข่าว",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CRVVvQXRQemVlbW9DNkp3YXdYdEs5a210SG5tU21KXzdWUFJqb0pmZF9ibmJldEdNSnlwMVhVcldxVlplMDM4RXRWVmtRcUxmaWdoZV93?oc=5",
-   "published": "2026-11-29T09:46:57.000Z",
-   "source": "LINE TODAY",
-   "summary": "ประกาศแล้ว! กรมอุตุฯ เตือนฝนถล่มภาคใต้ เปิดพื้นที่ 3 จังหวัดเจอฝนหนักมาก | มุมข่าว &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ฝนถล่มเมืองสุราษฯ พุนพิน น้ำท่วมหลายจุด ล่าสุดฝนเริ่มซา แต่ยังต้องเฝ้าระวังไปจนถึงค่ำ พร้อมเยียวยาครอบครัวผู้เสียชีวิตเหตุถูกไฟฟ้าดูด | สวพ.FM91",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sX0pzWW94OG5LS1ZHVGhaTUVSUkduaWNERXBaMnQxVXVWXzFrQ1J4bTduUTgtdkhFTkNqQXlhTEp4UkpTc2x2bjlVdmZWR0JRYVR3Zk93?oc=5",
-   "published": "2026-11-29T08:19:24.000Z",
-   "source": "LINE TODAY",
-   "summary": "ฝนถล่มเมืองสุราษฯ พุนพิน น้ำท่วมหลายจุด ล่าสุดฝนเริ่มซา แต่ยังต้องเฝ้าระวังไปจนถึงค่ำ พร้อมเยียวยาครอบครัวผู้เสียชีวิตเหตุถูกไฟฟ้าดูด | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "flood",
-    "weather",
-    "help"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "กองกำลังติดอาวุธของจังหวัดดักลักกำลังให้ความช่วยเหลือประชาชนอย่างแข็งขันในช่วงน้ำท่วม",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1U0OUdLdkNnaFdHYk9FOVFrbnFYWHBHaUNBNzNmb0tuVzNKM0VORS01cWN1VXJ4QV9xSGJYLU85eFlxd2psc3FGQWxvQnNJaTVvN3JjQjAwUGFSc0xhTHkxZXVJdDdEV3J0OFVfZWlJTUdXWFlVTHQwcWkxWW9HY3d4aG56Y1cwWmg3Y09HTG9OUQ?oc=5",
-   "published": "2026-11-29T08:10:52.000Z",
-   "source": "Vietnam.vn",
-   "summary": "กองกำลังติดอาวุธของจังหวัดดักลักกำลังให้ความช่วยเหลือประชาชนอย่างแข็งขันในช่วงน้ำท่วม &nbsp;&nbsp; Vietnam.vn",
-   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "categories": [
-    "flood",
-    "help"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "แห่ส่งน้ำตรวจหาสารหนู หวั่นปนเปื้อน",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBveW4tUUVMbjRNTnlIZUxfU3JMcm54bUxleXdWOEpMbjBuQVREaTVlNThQMnRDNGFFd19CSVJPMWh2UEltVjllZEZhcw?oc=5",
-   "published": "2026-11-29T07:44:49.000Z",
-   "source": "ช่อง 7",
-   "summary": "แห่ส่งน้ำตรวจหาสารหนู หวั่นปนเปื้อน &nbsp;&nbsp; ช่อง 7",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "เร่งค้นหาทองคำของกลาง ในหนองน้ำ",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ueXJkRk9zVlFBYnpSWnVvT215dVM3WnY5N3ZyN3Z4bVNOaTRFbzhwQUtVdGFGaU1mMkJVWTR0aHRabnd2eUlrV000MA?oc=5",
-   "published": "2026-11-29T07:19:49.000Z",
-   "source": "ช่อง 7",
-   "summary": "เร่งค้นหาทองคำของกลาง ในหนองน้ำ &nbsp;&nbsp; ช่อง 7",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ระทึก ! เพลิงไหม้โรงเบียร์ ริมน้ำ",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GR0RfRTRGSDZkd2UtOTJ6NjZaUHJjQVVnbjl3QWRvakZyS0tpT3RTQVd2Vk1fbVNlWURZZHVuUHZmcjhCTS0xc0lwQQ?oc=5",
-   "published": "2026-11-29T07:14:49.000Z",
-   "source": "ช่อง 7",
-   "summary": "ระทึก ! เพลิงไหม้โรงเบียร์ ริมน้ำ &nbsp;&nbsp; ช่อง 7",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "Heavy rain forecast for the South as upper Thailand faces strong winds",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdDRVM0RyOW9iWEZyZHFsTXpZQTR4LTU3WmYtYzV1RllHQnVCY2J5V21DbjBsNkNnV3NtUnpSN2tLQ0xPekhZUmNOUk5uX3l2S0hacXJESl9zQkR5Wi1OaE43V2RfOXU2bzY0VFQ5bjZmR3N2S0VQNjBnOG1WbjlqZXVqSVBwYVdLU0kxMmdCR3RyRWxONUQ2OGotYno4WkNySXpZLU9rd1k0d2dwajlXMG1JT0ZSSEJ2WVRZWU55YXhoLWdKMzVJVHRITlhxdw?oc=5",
-   "published": "2026-11-29T07:03:00.000Z",
-   "source": "The Star",
-   "summary": "Heavy rain forecast for the South as upper Thailand faces strong winds &nbsp;&nbsp; The Star",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ระทึก! ฝนหนักสุราษฎร์ฯ น้ำท่วมหลายจุด เร่งช่วยหนุ่มข้ามถนนไฟดูดหมดสติ",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05RExaN1dTQlZ4OGNZRjhVLXZEbXNBNEprRW1iV3IyWGRVdVphalRTQ2JzbUFhbXZFdWN5ZWRKUXNsc0JTelhTS3VnWnpTS3k2QVh3?oc=5",
-   "published": "2026-11-29T07:03:00.000Z",
-   "source": "เดลินิวส์",
-   "summary": "ระทึก! ฝนหนักสุราษฎร์ฯ น้ำท่วมหลายจุด เร่งช่วยหนุ่มข้ามถนนไฟดูดหมดสติ &nbsp;&nbsp; เดลินิวส์",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "Govt studying flood aid mechanism for pondok, tahfiz institutions, says DPM Zahid",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbmNWdzk0TkJ4WDJTMG1LaHVpVmJ5cGxaRkYxZ1p6dHU3T01NMFdURFAtVlQ0REFzdGxVYjlGOEQzWkFkWGxYaU95bEt4SlVCcE9MdmlQcjhySmlYNk5fYktkUWs0dWY4Vk83WmN2bV9ZN1RaWHBUY3VTRGQ1YkR5VkdYdTR1QXRobWVSdm40QWFnOUNCdWpQN3JmR2pPbW9yaUROSHdSZnEzVVFmSTQydE9KVVRNR3hCMkVQdTVkalNZVGlvOThtcV9pOWt4TWVRUkFUOFJHcUfSAdgBQVVfeXFMT25jVnc5NE5CeFgyUzBtS2h1aVZieXBsWkZGMWdaenR1N09NTTBXVERQLVZUNERBc3RsVWI5RjhEM1pBZFhsWGlPeWxLeEpVQnBPTHZpUHI4ckppWDZOX2JLZFFrNHVmOFZPN1pjdm1fWTdUWlhwVGN1U0RkNWJEeVZHWHU0dUF0aG1lUnZuNEFhZzlDQnVqUDdyZkdqT21vcmlETkh3UmZxM1VRZkk0MnRPSlVUTUd4QjJFUHU1ZGpTWVRpbzk4bXFfaTlreE1lUVJBVDhSR3FH?oc=5",
-   "published": "2026-11-29T06:26:31.000Z",
-   "source": "Malay Mail",
-   "summary": "Govt studying flood aid mechanism for pondok, tahfiz institutions, says DPM Zahid &nbsp;&nbsp; Malay Mail",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
   }
  ]
 }
