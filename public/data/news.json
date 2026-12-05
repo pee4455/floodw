@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-04T18:55:05.450Z",
+ "generatedAt": "2026-12-05T01:41:26.645Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 20
+   "count": 24
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -44,12 +44,12 @@
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 25
+   "count": 21
   },
   {
    "feed": "จส.100",
@@ -58,6 +58,46 @@
   }
  ],
  "items": [
+  {
+   "title": "กรมอุตุฯ เผยฝนใต้ซา 40% กทม. ค่าฝุ่นสะสม ไทยตอนบน อากาศเย็นถึงหนาว",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YRHpJTHJJbWZJUUlxOS1mWlVBSFUxTzBXb0xZYWs1OTJzWk10VGR1dlNjUjhDUTNZRXU5RnVmUEJqR2pKbkpIQURXMTdyMkcwejd4Y2FRak52UEVtYjlGZUNyUWwzZw?oc=5",
+   "published": "2026-12-05T01:26:00.000Z",
+   "source": "bangkokbiznews",
+   "summary": "กรมอุตุฯ เผยฝนใต้ซา 40% กทม. ค่าฝุ่นสะสม ไทยตอนบน อากาศเย็นถึงหนาว &nbsp;&nbsp; bangkokbiznews",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "พลิกแฟ้มพระราชดำริ นํ้าท่วมต้องมีที่ให้อยู่-ออก",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GTUtKZHVvTlM4U255SGw0dnpVNVZ4MUJUTnpoc2lla0dLdFhCbFhUSmxJRDdMNDRPOXlFb3JQVDlvNHIwZ1dZRU1MRlNma2Vab2gxMVctVQ?oc=5",
+   "published": "2026-12-04T21:45:00.000Z",
+   "source": "thairath.co.th",
+   "summary": "พลิกแฟ้มพระราชดำริ นํ้าท่วมต้องมีที่ให้อยู่-ออก &nbsp;&nbsp; thairath.co.th",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ผู้ว่าฯ นราธิวาส มอบหมาย ปภ. และนายอำเภอบาเจาะ ลงพื้นที่กลางดึก เร่งเปิดทางระบายน้ำ ลดน้ำท่วมขังถนนสาย 42",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01MkpvLTVER28zeVNGTG8tYUN6SGVhNTYtTkxYR09sVkU4UDBjbEpzLWxURktLQ1hSNXlYekdvRUJ6ZUdCaTZLYzlXMU1RRlE3MUU0a3JlUWdHeHVuRVc0WEtQSGJPZy1ZVFluMXhJV0hpY285ZVg1RTRQX3NqZw?oc=5",
+   "published": "2026-12-04T20:49:42.000Z",
+   "source": "LINE TODAY",
+   "summary": "ผู้ว่าฯ นราธิวาส มอบหมาย ปภ. และนายอำเภอบาเจาะ ลงพื้นที่กลางดึก เร่งเปิดทางระบายน้ำ ลดน้ำท่วมขังถนนสาย 42 &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "สภาพอากาศวันนี้ -10 ธ.ค.ไทยตอนบนอากาศเย็น-หนาว กทม.ฝนเล็กน้อย",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GQUdZX0VRNVhYRV9zekY3azRpaFR2ZDlIcVhJc3ZyNmNwd3BhZl9BbnlPejhBSk9IZXgzNU9hNGJjNnMyWWE2eGs5bVExQm5OSkRzaFlfSE5aRTZK?oc=5",
@@ -85,11 +125,11 @@
    "bangkok": true
   },
   {
-   "title": "TRAVEL: ‘เลยดั้น’ ที่ซึ่งแม่น้ำเลยมุดหายใต้ลานหิน อันซีนแห่งน้ำหนาวที่ชาวบ้านห้วยกะโปะเปิดประตูต้อนรับ ลานหินทรายกลางลำน้ำเลย อำเภอน้ำหนาว จังหวัดเพชรบูรณ์ หนึ่งในแหล่งธรณีวิทยาของอุทยานธรณีเพชรบูรณ์ ที่จะเผยโฉมเต็มตาเฉพาะช่วงน้ำลด โดยมีไกด์จิตอาสาชาวบ้านคอยพาเ",
+   "title": "TRAVEL: ‘เลยดั้น’ ที่ซึ่งแม่น้ำเลยมุดหายใต้ลานหิน อันซีนแห่งน้ำหนาวที่ชาวบ้านห้วยกะโปะเปิดประตูต้อนรับ ลานหินทรายกลางลำน้ำเลย อำเภอน้ำหนาว จังหวัดเพชรบูรณ์ หนึ่งในแหล่งธรณีวิทยาของอุทยานธรณีเพชรบูรณ์ ที่จะเผยโฉมเต็มตาเฉพาะช่วงน้ำลด โดยมีไกด์จิตอาสาชาวบ้านคอยพาเดินไม่ให้พลาดมุมลับ ในหุบเขาเงียบสงบของบ้านห้วยกะโปะ หมู่ 6 ตำบลหลักด่าน อำเภอน้ำหนาว จังหวัดเพชรบูรณ์ ลำน้ำเลยช่วงตอนบนไหลลดเลี้ยวผ่านผืนป่าไม่ต่างจากลำธารทั่วไป จนกระทั่งมาถึงลานหินทรายกว้างราว 5 ไร่ ที่ซึ่งสายน้ำค่อย ๆ หายลับลงไปในร่องหิน ก่อนจะไปโผล่อีกครั้งทางปลายน้ำ ชาวบ้านเรียกจุดนี้ว่า \"เลยดั้น\" คำว่า \"ดั้น\" หมายถึงการมุดหรือแทรกลอดไป ชื่อนี้จึงอธิบายสิ่งที่เกิดขึ้นตรงหน้าได้ครบในคำเดียว แม่น้ำเลยไหลลอดใต้แผ่นหินทรายขนาดใหญ่ ทิ้งร่องรอยไว้เป็นโพรงหิน สะพานหินธรรมชาติ และแอ่งน้ำเว้าแหว่งซ้อนกันอย่างซับซ้อน ประติมากรรมที่สายน้ำใช้เวลาแกะสลัก หลุมกลมและโพรงลึกที่เห็นอยู่ทั่วลาน ในทางธรณีวิทยาเรียกว่า \"หลุมกุมภลักษณ์\" (pothole) เกิดจากกระแสน้ำที่หมุนวนพาเม็ดกรวดและก้อนหินขนาดเล็กขัดสีพื้นหินทรายซ้ำแล้วซ้ำเล่าเป็นเวลายาวน",
    "link": "https://news.google.com/rss/articles/CBMi0gdBVV95cUxOR0NIQk03aWxwMHNwcDJqS0dsQWk4OEpYaEJvaFY1aHRYa2FYYm12aU5PNlNzT20ya1A3YjdzNF9weVQweWpFcE9DaHlLc0JMUjlIYmJlcHJNWkxleHFRbGRPVkZjT0UyUTUtZnJzVEZqZmF4djFuR0NCUkxCRlV3MFhhNDkwR2lQOTUwY0JYdnBkTUFaUm1sRjNxVU5xcE1NM3Q4WTM3VGxwYXlkX3RVaTdMR3Njc3piVEVvVDluMTBhM1lZZzl0aGJDMFhLSnZQLWtueDFNYkdac1o5bm9pWHUwOGNCQl9GUFBZalQzS3JENlNVblQzaWUtX2R0RERwLXJHMWpURFI1OEFvZks1Mk91bjQ5NmFUQlBYY01zbXVXME94RGx0N3liMzZKSFVhTmFONWRWa011OXhzdjN4Z01YdURUQzVZbFc0QVVpX0RsbkdLYVJZRzBWdThPbm85dmxDdl9KV19idkVaRHdxYW1YenJISWpQMEdUVlRETmlqU0NwQjVnSXZkaVR3UlJ3SGMtdDJ6WlhQVHhWalBWRFpTdDktT1VLTFhwYlk3cWx1VzNmZHh1RF9YTlI1Qk5iR3FzOGp2azFkN0NUeXJwU0pNUnBZUEpTNm1RVXRVaXhkR2pFcngycnVmMC0wWDJxblhuSXd3cGw4S2Y5N3NoblZzTFBMenZCeWthdGRna2M2Y1EycGdlSEdXYnNZdXNRUnVUOE5PR0dBRG81Ylp6aEdQaWpmZDJfMXFxX3BHTEdLOFlUNlZGYm1PdW1wallha3NMZEYwZXVwNFNTVkNuQVIwV3BQMW9jeFdxRHVGYlV5TThVME9lWFltdldWNTVfRlFtTFp2V0NncWVqNXNfcEZMTThPQTFVVHJBWWcyX0FhaVNYVUdKME0yNGRRMVNsRzh6V0lGN18xbkRHbzRFMi1PR3pzdmVSbGE2MlVtdG5vWmlzdlJrLWhpYTBuMVl3enVna3lFZnRnanpjbWlsSU1YVkk1czhnaGVNM1NjRVhSRWZOd2dyUUpRYVZNbG9SWTRaeC1CdDZ6MmxQd0lWQVREQy1IVHhRaDNCc3FvLXd0ZjFTLXFnTnMySkhac29WZkNjZWRlUmhlZjJYX0lad3EyOHN0VldYdGJEa2RvRWllOFJJLVZsSFFqcFc5NHJaM1N5ODE1YmxnT00tQ2FQOWlseE5WOEtXZERiT3J1NF9KYnRwU1NXcjVmYXo0RVJKclR4SnRqS3dTTXlib1VWZHM1dmtVeTlPU0dCQmNFWWF2UVljRmtfWkU1eU01Y1dWRWc?oc=5",
    "published": "2026-12-04T10:05:40.000Z",
    "source": "Facebook",
-   "summary": "TRAVEL: ‘เลยดั้น’ ที่ซึ่งแม่น้ำเลยมุดหายใต้ลานหิน อันซีนแห่งน้ำหนาวที่ชาวบ้านห้วยกะโปะเปิดประตูต้อนรับ ลานหินทรายกลางลำน้ำเลย อำเภอน้ำหนาว จังหวัดเพชรบูรณ์ หนึ่งในแหล่งธรณีวิทยาของอุทยานธรณีเพชรบูรณ์ ที่จะเผยโฉมเต็มตาเฉพาะช่วงน้ำลด โดยมีไกด์จิตอาสาชาวบ้านคอยพาเ &nbsp;&nbsp; Facebook",
+   "summary": "TRAVEL: ‘เลยดั้น’ ที่ซึ่งแม่น้ำเลยมุดหายใต้ลานหิน อันซีนแห่งน้ำหนาวที่ชาวบ้านห้วยกะโปะเปิดประตูต้อนรับ ลานหินทรายกลางลำน้ำเลย อำเภอน้ำหนาว จังหวัดเพชรบูรณ์ หนึ่งในแหล่งธรณีวิทยาของอุทยานธรณีเพชรบูรณ์ ที่จะเผยโฉมเต็มตาเฉพาะช่วงน้ำลด โดยมีไกด์จิตอาสาชาวบ้านคอยพาเดินไม่ให้พลาดมุมลับ ในหุบเขาเงียบสงบของ",
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [],
    "depthCm": null,
@@ -1067,6 +1107,21 @@
    "bangkok": false
   },
   {
+   "title": "ศูนย์สื่อสารภัยพิบัติ น้ำท่วม พายุ ไฟป่า แผ่นดินไหว",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJYkQwbl9RajZSSW5YX0pJUEh3Tmg4aXp3N21sb1FzLWpaSFFvQWlRMEVIWUR6ZWNCa1BPOUQ3YmwzaDc5NUo2Mm93?oc=5",
+   "published": "2026-12-02T08:00:00.000Z",
+   "source": "Thai PBS",
+   "summary": "ศูนย์สื่อสารภัยพิบัติ น้ำท่วม พายุ ไฟป่า แผ่นดินไหว &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "ขับรถลุยน้ำท่วมแบบไหน ประกันไม่รับเคลม? เช็กด่วนก่อนเสียเงินแสน!",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYXBrNmZzekp2WC11VE5JT01BdU5uY0xPWFBSNzhTbjFKVTlmelpHazFJTzhMczl1UllxZW5OdjBuY2pQWFR4MFRYODhvQllpWXY3cG9wejYtQjVxN1V3M1Z3S1dFZ2VxYk41TkdWLXQtWVltT25SLXJfcW1mMVF5UGpneXMyazZ4elY2TkN3?oc=5",
    "published": "2026-12-02T07:18:39.000Z",
@@ -1129,6 +1184,21 @@
    "summary": "โซเชียลลุกเป็นไฟ! แฟนคลับขุดภาพเก่าแบมแบม-ณิชา เดินจูงมือริมแม่น้ำแซน &nbsp;&nbsp; มุมข่าว",
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ภาคใต้ยังมีฝนตกหนักบางแห่ง เตือนน้ำท่วมฉับพลัน",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EQ2lrOXFxUHdUVjAyRnJjM0pqZ2h5MmFRM2VQSURrNnlKNkZxRzk2STNCcXJWcU5SSUl3ODU3b0g0ZkFJcFJUZWtBOFRiQ3hTal9QUndSY2lQSGd5Z2hCX19WRGhOb0Jpam55N0Zn?oc=5",
+   "published": "2026-12-02T02:20:00.000Z",
+   "source": "Head Topics",
+   "summary": "ภาคใต้ยังมีฝนตกหนักบางแห่ง เตือนน้ำท่วมฉับพลัน &nbsp;&nbsp; Head Topics",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood",
+    "weather"
+   ],
    "depthCm": null,
    "places": [],
    "bangkok": false
@@ -1463,21 +1533,6 @@
    "source": "bsinews.id",
    "summary": "Las Vegas Storm Threatens Flooding With Heavy Rain and Mountain Snow &nbsp;&nbsp; bsinews.id",
    "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood",
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ศูนย์สื่อสารภัยพิบัติ น้ำท่วม พายุ ไฟป่า แผ่นดินไหว",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBJYkQwbl9RajZSSW5YX0pJUEh3Tmg4aXp3N21sb1FzLWpaSFFvQWlRMEVIWUR6ZWNCa1BPOUQ3YmwzaDc5NUo2Mm93?oc=5",
-   "published": "2026-12-01T08:00:00.000Z",
-   "source": "Thai PBS",
-   "summary": "ศูนย์สื่อสารภัยพิบัติ น้ำท่วม พายุ ไฟป่า แผ่นดินไหว &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "categories": [
     "flood",
     "weather"
@@ -2813,68 +2868,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
-  },
-  {
-   "title": "เตือนน้ำป่าไหลหลาก ท่วมชุมชน จ.นครศรีธรรมราช",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ia1lBMzVpek5wbE9YckVTSmdUZUh6V1IwY3pxenNjR3ZZd2c4c1ZmdVptVlBoUC1JRTZwbUxjakVkRjF1OXc?oc=5",
-   "published": "2026-11-29T10:45:05.000Z",
-   "source": "www.ch7.com",
-   "summary": "เตือนน้ำป่าไหลหลาก ท่วมชุมชน จ.นครศรีธรรมราช &nbsp;&nbsp; www.ch7.com",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "จอดรถ จยย.แน่น ล้นซอยรามฯ 24",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5VHR6bWg1cDZpUWp5bkdYeTdQekdxcjJsN2cycWtuanZJWlZ1UXlhcURqaUZKYS0yUXFyZEZyUkZSUFRmMG1GTzdzcw?oc=5",
-   "published": "2026-11-29T10:25:12.000Z",
-   "source": "ช่อง 7",
-   "summary": "จอดรถ จยย.แน่น ล้นซอยรามฯ 24 &nbsp;&nbsp; ช่อง 7",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "parking"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ฝนถล่มเกาะสมุย หลายจุดอ่วม ต่างชาติ รีบปีนหนีออกจากรถที่กำลังจมน้ำ ปภ.เร่งสูบน้ำช่วย",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmeTF3aS0yZ1ZkRHZuSW90NTFZUGJJOHVlWXNUdTdOODdMQTU3S2Z3UmhRd25KcnB4YldPOHVrMi1KRDNvUWFPZ1VEVjUxMURZTlUxc2s5cmFCdw?oc=5",
-   "published": "2026-11-29T10:21:01.000Z",
-   "source": "Matichon Online",
-   "summary": "ฝนถล่มเกาะสมุย หลายจุดอ่วม ต่างชาติ รีบปีนหนีออกจากรถที่กำลังจมน้ำ ปภ.เร่งสูบน้ำช่วย &nbsp;&nbsp; Matichon Online",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ระทึก ! เพลิงไหม้โรงเบียร์ ริมน้ำ จ.นนทบุรี",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1JYk1ud2ZPMF9RYzZ5bW1TalRXT1kzT0lPaGVUWVU5TVp4cEwzd1Rsb3FCYWk5dEpEdUt2MVk1Q0x4amprQWc?oc=5",
-   "published": "2026-11-29T10:09:07.000Z",
-   "source": "www.ch7.com",
-   "summary": "ระทึก ! เพลิงไหม้โรงเบียร์ ริมน้ำ จ.นนทบุรี &nbsp;&nbsp; www.ch7.com",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [],
-   "depthCm": null,
-   "places": [
-    {
-     "name": "นนทบุรี",
-     "lat": 13.86,
-     "lon": 100.515,
-     "kind": "landmark",
-     "outside": true
-    }
-   ],
-   "bangkok": true
   }
  ]
 }
