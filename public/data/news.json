@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-17T19:14:34.237Z",
+ "generatedAt": "2026-12-17T23:00:03.055Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -19,12 +19,12 @@
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 9
+   "count": 12
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
@@ -34,22 +34,22 @@
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 16
+   "count": 13
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 25
+   "count": 26
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "feed": "จส.100",
@@ -100,6 +100,20 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "เตรียมรับลมหนาว อุตุฯ ฉบับ 3 เตือนภาคเหนือ กลาง กทม. อุณหภูมิจะลด 2-5 องศาฯ",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PNTYxSDNGOFpmak5wTFNtZ1V6RE9Ga3M2ZXYyR1ZTQkNYUW50QVZCbUhwd0x3a0N0VzVtcmNubXNXNE55VzdfUW54N1MxS1dKaTlJOHk1ekM?oc=5",
+   "published": "2026-12-17T10:30:00.000Z",
+   "source": "www.thairath.co.th",
+   "summary": "เตรียมรับลมหนาว อุตุฯ ฉบับ 3 เตือนภาคเหนือ กลาง กทม. อุณหภูมิจะลด 2-5 องศาฯ &nbsp;&nbsp; www.thairath.co.th",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
   },
   {
    "title": "‘กรมอุตุฯ’ เตือนลมหนาวระลอกใหม่ ทำคนไทยหนาวปากสั่น 20-24 ธ.ค. นี้",
@@ -2099,18 +2113,6 @@
    "categories": [
     "weather"
    ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ฝนหยุดตกแล้ว แต่รถบรรทุกคอนเทนเนอร์หลายสิบคันยังคงติดอยู่ที่เมืองกวีญอน",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTG5tZmc3V2I2Ym45ZThWbzh6RVI0Yi1ISG1NYlY3d0kzMF9rS0NrQjZERWU0djkzTW1EZ3BOMGNWQmRoNVFHQUdYdDNRVlQ0djN2dEU5NVZuVUVFbjJTeHBVb0thQVNlUnBSSGstaGQ4SHJjSnJiRXZNbDV2anVkdnFaOEVPOVE?oc=5",
-   "published": "2026-12-10T20:58:11.000Z",
-   "source": "Vietnam.vn",
-   "summary": "ฝนหยุดตกแล้ว แต่รถบรรทุกคอนเทนเนอร์หลายสิบคันยังคงติดอยู่ที่เมืองกวีญอน &nbsp;&nbsp; Vietnam.vn",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [],
    "depthCm": null,
    "places": [],
    "bangkok": false
