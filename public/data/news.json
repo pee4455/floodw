@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-16T18:50:19.187Z",
+ "generatedAt": "2026-12-17T00:52:06.285Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 25
+   "count": 27
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -19,12 +19,12 @@
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 23
+   "count": 20
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 12
+   "count": 10
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
@@ -34,12 +34,12 @@
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
-   "ok": true,
-   "count": 20
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
@@ -49,15 +49,29 @@
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "feed": "จส.100",
    "ok": true,
-   "count": 4
+   "count": 5
   }
  ],
  "items": [
+  {
+   "title": "In Dewan Negara today: Flood preparedness, halal slaughterhouse regulations and social work reforms",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQT0UwSXhzSjZ4bnhlOGdoU3E1cV9mXzRraTJiYXoyanJtZ3FPVExhbDBET3hPc3RBejJFcTB2ZzRlWFhJdFlJYzk3NjVnVUpaMlVDeVRqYjAyOFlBZGtpVmhUeUtTelg3eEhRSVhWUDZ4TXE2cE1rR0prODNRWDRLd2dZak4ycDZtQm1jUFk2MlhPYllTeW8wUEFweDNSRjZqakljRTVacy1yREotdVFWeGhRNE5qT29YbHhmeks4aVI0YUZOYmZ1cURRM0xPalE1MldsWUExcUwtbEdPTWxmWXJYQ2lkMkNwNmNF0gHwAUFVX3lxTE9NQnE0d1RUb1hOUW1aSGdEMlRILXE2MmxiQVFKUEdVdTZJQm52NjJ6b0xoM3puVnl1alJXVEYyZ3NoLXBMczZmc191c3FQc0JFVUVwNkprcml2N0NvMjR6VW82Nm1FeW9pWW9razEwMHpCMm5MX2FMYW9ZR1IycDg1d255bkNBamN4YVd6Y2xOQXd1RnZjblFWNXBENkVMX0Q1VS1sbWVGQl9kTEtCZlROVmk2UF9tLXBlb3lBVjBuX3Uzc3d6a29IZHRJRGtjZWtPSVRwVktBQk1EbEN1OE44eS1DWDZzUFQ5REFWd2p6Zw?oc=5",
+   "published": "2026-12-17T00:44:36.000Z",
+   "source": "Malay Mail",
+   "summary": "In Dewan Negara today: Flood preparedness, halal slaughterhouse regulations and social work reforms &nbsp;&nbsp; Malay Mail",
+   "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "กรมอุตุฯ \"ประกาศ ฉบับที่ 1\" 20-24 ธ.ค. 69 \"อีสาน\" ลดฮวบ 4-6 องศาฯ \"เหนือ-กลาง-กทม.\" ลด 2-5 องศาฯ",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rOTE4TkJ2YUs4QUZiYUhjTzU2V0t4MGhQNkl3Wk85YXEzRW44eVB2XzQxUWZvcG1tTWxBMHJZZE9Sd1NLZ0J3S3lQaGp5RTdiU25zUXRLQ3Q4QTFpZF82M2J3?oc=5",
@@ -98,6 +112,18 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "‘ป่าใต้ทะเลเขตร้อน’ ใหญ่สุดในโลก พื้นที่มากกว่า ‘กรุงเทพฯ’ 9 เท่า ช่วยกักเก็บคาร์บอน 50,000 ตันต่อปี แหล่งอนุบาลสัตว์น้ำนอกชายฝั่ง ‘บราซิล’ . นักวิจัยค้นพบ “ป่าใต้ทะเลเขตร้อน” (Tropical Marine Forest) ที่มีขนาดใหญ่ที่สุดเท่าที่เคยมีการบันทึกมาในโลก บริเวณนอกชายฝั่งของบราซิล ระบบนิเวศใต้ทะเลอันกว้างใหญ่นี้ครอบคลุมพื้นที่อย่างน้อย 14,500 ตร.กม. ซึ่งใหญ่กว่ากรุงเทพฯ ถึง 9.24 เท่า . ทั้งนี้ คณะนักวิจัยระบุว่า ผืนป่าใต้ทะเลแห่งนี้อาจมีอาณาเขตใหญ่ได้ถึง 20,000 ตร.กม. เนื่องจากขอบเขตทางตอนเหนือของพื้นที่ยังคงรอการสำรวจและจัดทำแผนที่อย่างสมบูรณ์ . โครงการสำรวจในครั้งนี้ ดำเนินมานานเกือบหนึ่งทศวรรษ โดยอาศัยความร่วมมือของทีมวิจัยจากมหาวิทยาลัยสหพันธ์แห่งรีโอเดจาเนโร (UFRJ), มหาวิทยาลัยพอนติฟิเชียล คาธอลิก แห่งรีโอเดจาเนโร (PUC-Rio) และมหาวิทยาลัยสหพันธ์แห่งเอสปีรีตูซังตู (UFES) ทีมวิจัยได้นำเทคโนโลยีโซนาร์ มาร่วมกับข้อมูลจากสถานีเก็บตัวอย่าง 81 แห่งที่มีการเฝ้าติดตามทุก ๆ 6 เดือนนับตั้งแต่ปี 2016 โดยครอบคลุมพื้นที่ความลึกสูงสุด 60 เมตรและห่างจากชายฝั่งออกไปถึง 200 กิโลเมตร . ป่าใต้ทะเลแห่งนี้ ต",
+   "link": "https://news.google.com/rss/articles/CBMi5wdBVV95cUxPanZIeC0tTW9nVXRtVldodlhvZG9KejNqQkdKb1FnNG90Sks3dE05RlNKOG5sR2tyaG5LeGpmcGlzQWs4WEpCdVlsMHNzazZJOUVUYjM4N213ekNibHFWc2pYQkk1TEZsWEwwZ28wY3J6Q3BJc1k0aV95V25MUkMwRzEyOHZoMGpQaVlhVDh1SkgzODNIcjcxWDdzbTRYckFXMTRGcElIT1VsT2VzVEpCNkNlaEdDVVRtb19QdzRvSFBXQ1FmZkl6U0pSa3RRcGpiNlJ2RUpJNVBDNklSUjhaM1Q3YmM5d3M2LTdNcEtpZnQtZm0tc3lYZ29nMHo1QnJLazZhUUpLdXZULUtGZXU4NTFMVm9HX3lRbUpKbW13R0ppM1B0el9ldDNPalh2RU1aZ2Q2SEJXY0l4em81bEFNSGtUdFZlcmZtdUlWVTZRM3hOUXpmdU1hSXhmTEt1Vlc2TTkyYXlGbTlVVWVSWTdVWGZLYjh3cU1rb2I1bDdCVnU3V1RiTW1OVE9fbzVYbE4zcGVYYlg0QUp3QW84NmN3WWd3b2hLVEFFSDg5TUtKaGYtVUNsNGZkVGR1UHk1bDNzYnFnZTdJQ1QwM0RLbGJnZjRzSGhCamlNV0lrcGdoeHh6cDF4dExPUEpvSlZwZnpyZHZSWXo1TmlfUGpIWXNSSzcyUFBGcVh4cGlieldJaUFtR1lEaTg5bThtbHNQZ3czOEszXzFvVGtRcFFsQ0dDR0JQWjUyTUV6bjFwQzFpQVVTQTFERkMtZG8tZ0dKODF4RUU0aTIzTDhXRlNBQ19jaFFhOGFCcW9oemlxd0xTaDcyN2pLRXNHWHQwaS1JZDVTT2YwaGRveUxxSlNQRUc5eUMxSkpuQUhVMXRkeGdnTndOREZsRmQtUGJxbHlqWmdNWEc1VVFIQ09Eb3A0a1Zaa2FlVzdnUG1BTVJxcDlwVUtxaFNfdmVRM3F2TUxOdm5sd1gwaHBsZlNadno3RXJQNVRtYllBUFZWNG8xNmtmdTFzMEFuVHZhUjM2WUdmalh2a1ZRU1E4LWRpeC1sd0xVOGdrNnhDZThmLUhwYUFuX210MGc5bmpiQzBRVlJtdW94ME41WkFxR1VsYWk3YVVCYjBoWjlhQWFvSVdyOTJkNVltdmlBdC1UNjV3SV9JZXg1RlNHZ2ZyelZ1YXpqc3F4a0N6RnpPVVJIOXlUNzhTRG03bkJpVlVwWFd6VkJyWmR0b1BJbHJYWTF1VGk2eHpYckNqTTg5elVCSTB3RVY3bzhENFpEV2F1aUd0dk9nVllveUF4Y2VVTUZWdW52NGM5NnVLSmJiZ2c?oc=5",
+   "published": "2026-12-16T11:02:02.000Z",
+   "source": "Facebook",
+   "summary": "‘ป่าใต้ทะเลเขตร้อน’ ใหญ่สุดในโลก พื้นที่มากกว่า ‘กรุงเทพฯ’ 9 เท่า ช่วยกักเก็บคาร์บอน 50,000 ตันต่อปี แหล่งอนุบาลสัตว์น้ำนอกชายฝั่ง ‘บราซิล’ . นักวิจัยค้นพบ “ป่าใต้ทะเลเขตร้อน” (Tropical Marine Forest) ที่มีขนาดใหญ่ที่สุดเท่าที่เคยมีการบันทึกมาในโลก บริเวณนอกชายฝั่งของบราซิล ระบบนิเวศใต้ทะเลอันกว้างใ",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
   },
   {
    "title": "ทำไมคอนโดฝั่งธนถึงน่าอยู่? ทำเลติดรถไฟฟ้า ใกล้แม่น้ำ",
@@ -217,8 +243,8 @@
    "title": "เทศบาลเมืองวารินชำราบ จังหวัดอุบลราชธานี จุดบรรจบมูล–ชี เมืองที่ท่วมทุกปี แต่น้ำใช้-น้ำดื่มไม่เคยขาด",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15ZmxoN3FwVzBCNU4wMFF3MVBGakFwU09jVjFLdnVOeDJPMHphclQ1VHBfSExyR3lnZ2VWU2drT1ZSZms0dGRISFRPOW4tTXJLOVRXU1RhWVhxeDE2SEFrdQ?oc=5",
    "published": "2026-12-15T16:30:53.000Z",
-   "source": "มติชนออนไลน์",
-   "summary": "เทศบาลเมืองวารินชำราบ จังหวัดอุบลราชธานี จุดบรรจบมูล–ชี เมืองที่ท่วมทุกปี แต่น้ำใช้-น้ำดื่มไม่เคยขาด &nbsp;&nbsp; มติชนออนไลน์",
+   "source": "Matichon Online",
+   "summary": "เทศบาลเมืองวารินชำราบ จังหวัดอุบลราชธานี จุดบรรจบมูล–ชี เมืองที่ท่วมทุกปี แต่น้ำใช้-น้ำดื่มไม่เคยขาด &nbsp;&nbsp; Matichon Online",
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "categories": [],
    "depthCm": null,
@@ -2275,115 +2301,16 @@
    "bangkok": false
   },
   {
-   "title": "ฝนถล่มแต่เช้า กรุงเทพฯ ฟ้าแปรปรวนทั้งวัน ตกหนัก 60% หวั่นท่วมรอบใหม่",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CaGQxR25IUklKY1ZrdWxMMy12dUVzNWJOeElWUzhUcEV4OGU0OHhuNDNBZFNod2ZIYlZCYUFkSzVQVWRiZmlyS0FITFoxSzNsSWhGTHJENVc0dzdoaThGZlNYbjF4UQ?oc=5",
-   "published": "2026-12-10T00:50:00.000Z",
-   "source": "bangkokbiznews",
-   "summary": "ฝนถล่มแต่เช้า กรุงเทพฯ ฟ้าแปรปรวนทั้งวัน ตกหนัก 60% หวั่นท่วมรอบใหม่ &nbsp;&nbsp; bangkokbiznews",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "“เจเศรษฐ์” แจงสภาฯ ยันรับมือน้ำท่วมเต็มกำลัง ปัดละเว้นหน้าที่ พร้อมโต้ปมฮั้วเลือก สว. อุทัยธานี",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FSnhCUzc4YU5rZ3l0Nk43d1I5aWFnLVExRDFuQTJhNW1PT18zcnI1Zy1JUDZpdUVJMVFma3pIVXk1cmYyaE1iR0VPMlBGYm8?oc=5",
-   "published": "2026-12-10T00:02:30.000Z",
-   "source": "สยามรัฐ",
-   "summary": "“เจเศรษฐ์” แจงสภาฯ ยันรับมือน้ำท่วมเต็มกำลัง ปัดละเว้นหน้าที่ พร้อมโต้ปมฮั้วเลือก สว. อุทัยธานี &nbsp;&nbsp; สยามรัฐ",
-   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "พยากรณ์อากาศประจำวันที่ 10 ธันวาคม 2569 กรุงเทพและปริมณฑล เมฆเป็นส่วนมาก โดยมีฝนฟ้าคะนอง ร้อยละ 60 ของพื้นที่ กับมีลมกระโชกแรงบางแห่ง | สวพ.FM91",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HUzJ4em41RGJaTWQ5SnhybDVVMHdfTklic29hcDFCNkVKQURFZGlHQlp3cGg5a0VTV3NBa09HYUNRWFY2ajV4aURyRVBCZy1Ld2ZxRVh3?oc=5",
-   "published": "2026-12-09T23:44:35.000Z",
-   "source": "LINE TODAY",
-   "summary": "พยากรณ์อากาศประจำวันที่ 10 ธันวาคม 2569 กรุงเทพและปริมณฑล เมฆเป็นส่วนมาก โดยมีฝนฟ้าคะนอง ร้อยละ 60 ของพื้นที่ กับมีลมกระโชกแรงบางแห่ง | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 46 จังหวัด ฝนถล่มหนัก ลมแรงมาก",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zNXA3ZnlPcGNQQmF6UUVtdjFoNUJST0ljNVZLS3BFWDR5MXd6RW41SjVWSzNpdTI4ZlpqM0ZVREM1NjlSU2Z6ZU1kLXJ3UjBnUVI1dHFpZ1NnN00tNXNVNTM5TQ?oc=5",
-   "published": "2026-12-09T23:34:00.000Z",
-   "source": "ข่าวสด",
-   "summary": "สภาพอากาศวันนี้ กรมอุตุฯ เปิดชื่อ 46 จังหวัด ฝนถล่มหนัก ลมแรงมาก &nbsp;&nbsp; ข่าวสด",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "สภาพอากาศวันนี้ ภาคอีสาน ตะวันออก กลาง อากาศแปรปรวน - กทม.เจอฝน 60%",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90QkVMNzJfSy1Cb0dLcWVoNnN6MGtRS2NWSmtTOExtMGFINnkybC1GbWdySWdBREswS055SVppV21leW9xcjRfVmU5d2E0dzJ1RFoyb2x2V0g?oc=5",
-   "published": "2026-12-09T23:19:08.000Z",
-   "source": "Thai PBS",
-   "summary": "สภาพอากาศวันนี้ ภาคอีสาน ตะวันออก กลาง อากาศแปรปรวน - กทม.เจอฝน 60% &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "title": "คลังน้ำมันสำรองสหรัฐ ร่วงเกินคาด ดันราคาน้ำมันโลกพุ่งแรง-หุ้นสหรัฐผันผวน-ทองร่วงต่อ",
+   "link": "https://www.js100.com/en/site/news/view/166570",
+   "published": null,
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
    "categories": [],
    "depthCm": null,
    "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "05.30 น. ถนนแจ้งวัฒนะ ขาเข้า ก่อนถึงวงเวียนบางเขน #มีน้ำท่วมขัง ผิวจราจร เสมอทางเท้า รถเล็กใช้เส้นทางระมัดระวังด้วย #ข่าวสวพFM91 #ถนนแจ้งวัฒนะ CR. คุณ Aum",
-   "link": "https://news.google.com/rss/articles/CBMivAdBVV95cUxOeXVrOC1kMjd1dngzZ0tQR2YyXzR5N014dEJkRTlsYl84WlRkRzA3aUJfdzN0cVRrQWZpVXprV1Rrc2FhYnFnOHJDZWY4T0FGcTlBeVp5VngzNGFSWm1wWVl2NmNfOGtOclROM1ZITkVoYnB5QjBwYUVMNWd3ZHhOQ3FOYi1meFhHcWVmc0xySS0ydG81Qjh1ODRsZVVxeFdMb3d3ZXA1QmtXc0RuT25udElPd0RaTHFwZE9BQzRxREd0TzF2eG41OWRpdklxWkwybmQ2NUJtS05iSGF5eEh0YnFFWlVOQ09tX2dSbHczZjY0NGFqaldRdDhFb3FWcTFueGpPcW1rdVhPdWZnelhSWVFzei1UbHExeFkyV3daV3pXS0k2ckpjekxFU2tUQnFKOWMybHlmLWRocXBBa0FTdzVudGdSQ19hdnZyRFJXUk4yd0Jjc2ZFbjFZc0FyWl8xSWJlUzFWZXVyb1k0NU9GQUFHMVRJNGZ6ME1lei1HMllySVhPaVZDWkotVEluZzVhOGIzWThNeXpET09zaTUxNFg4NDFnYV9FeVB0YkxWV3FYcTJzcHF3d083NGlrZDVTWmoweWR1S09XUHZYNUhDb1B5Y1R4X0x5UVl1SzZpaXR4TTZQTVl5OG1reXk0RUo2djhyV1hnZDVnbXBhc3dScWRTdkotcFIyUEZTOVdtUWZtdWcxWTBQMHo1bVl4XzFsOXlJai1VQ3JHNWotS3pRRWJ0RDd2azZ5LUpGMHhBVFFxbTVweWN1ZU1JZzRDby1zOUVwTjN2eE9lcGd4R3FPNUxjU0Uyc05xcXZqcUtUa1RSR3F0WTJ3UzZPSzdEaDh3R0NmQ1g1Q0tjRFh5R2tKQTNmMVhaQWZoN0N4UUswUVhZYW9WbTZvSDMwalJEVGV4Q183M0pPQThwYnNiMElsN0lYNmp1a3ZFbW9xZGJRejdiREc1aTI0MFZlZ3g2bGR1aUVtaGhGck82LW5rMFo1bzhSNkZWcW1LcXRmQWlLM3NkZmRDT194cFY4Tk43VFpnY3prT0NwVUVWVjN2dTl4TV9PR3BCOThIU3hRZjFjeVIwRTZxRzZSaXQycldXUEZrcjAxUDRIVFp6Slo0Ymw5TjRkOEFER1hRVzMzSjZ5TnR5WU9LRDc1NlhjYnlnSUtwVEJxemNPTlg4ZlVNQlNHTVo3aExoZkNDNHJFRUpEX3JfNFZTZXBzMXdUek9hWlhTbHR3RkNnQW5uYjc1c1pLRGVJRjdfY0lRcl9jeQ?oc=5",
-   "published": "2026-12-09T22:47:41.000Z",
-   "source": "Facebook",
-   "summary": "05.30 น. ถนนแจ้งวัฒนะ ขาเข้า ก่อนถึงวงเวียนบางเขน #มีน้ำท่วมขัง ผิวจราจร เสมอทางเท้า รถเล็กใช้เส้นทางระมัดระวังด้วย #ข่าวสวพFM91 #ถนนแจ้งวัฒนะ CR. คุณ Aum &nbsp;&nbsp; Facebook",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [
-    {
-     "name": "ถ.แจ้งวัฒนะ",
-     "lat": 13.898,
-     "lon": 100.545,
-     "kind": "landmark",
-     "outside": false
-    },
-    {
-     "name": "บางเขน",
-     "lat": 13.873,
-     "lon": 100.596,
-     "kind": "district",
-     "outside": false
-    }
-   ],
-   "bangkok": true
-  },
-  {
-   "title": "Dems attack PM for flood 'disaster'",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWGdCN1cxVTFIT3phcmNrODBDVlFwdUs0b1doT1ZrTzhLajktU3pGLVI1UklTalpwZjJrQ2wtRm80TkJuZFVNWVdhNXd4V1ozdEFEdzI1OUVjZkNiSzRKRUZoc2NkTm9rWmxqakFFbk51U2RuUTFIdkhBaF9DYmlvZXFjRTE0dF9Jc2lsSWhZdVE?oc=5",
-   "published": "2026-12-09T22:14:00.000Z",
-   "source": "Bangkok Post",
-   "summary": "Dems attack PM for flood 'disaster' &nbsp;&nbsp; Bangkok Post",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
+   "bangkok": false
   },
   {
    "title": "น้ำมันขึ้นเล็กน้อย! ซาอุลดกำลังการผลิต-ทองร่วงต่อเนื่อง",
