@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T19:39:11.753Z",
+ "generatedAt": "2026-12-18T23:32:37.426Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
@@ -44,7 +44,7 @@
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "feed": "Google News (EN): Bangkok flood",
@@ -108,6 +108,28 @@
    ],
    "depthCm": null,
    "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "ช้าเข้าไปกันใหญ่! ถ.รังสิตปทุมฯ ฝนตก มีน้ำท่วมขัง เช็กจราจรล่าสุด | สวพ.FM91",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50b0UxNjlFYTR6enAxWUxWMXBPQW5yc09QbTMxVFNSXzJTRnVNTGZVc1V6V04tS2xpX0J6YkNiNnlYTDhQSGVzcm5VekF2WDRseDRQR0ZR?oc=5",
+   "published": "2026-12-18T11:02:58.000Z",
+   "source": "LINE TODAY",
+   "summary": "ช้าเข้าไปกันใหญ่! ถ.รังสิตปทุมฯ ฝนตก มีน้ำท่วมขัง เช็กจราจรล่าสุด | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [
+    {
+     "name": "รังสิต",
+     "lat": 13.99,
+     "lon": 100.62,
+     "kind": "landmark",
+     "outside": true
+    }
+   ],
    "bangkok": true
   },
   {
@@ -638,8 +660,8 @@
    "title": "อุตุฯ ฉบับ 2 เตรียมรับลมหนาว 20-24 ธ.ค. ภาคเหนือ ภาคกลาง กทม. เย็นลง 2-5 องศาฯ",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44MjUtcFN4NTNXc1lPRGRqM1RqU0VoajAwbUZ6ODctTkdTRzBNcUozTXBPN0w0MEFHc3g5RDBzVW1vbGhOMXNNQ2RydVRVM1p2TXNLSXUzVVQ?oc=5",
    "published": "2026-12-16T23:53:26.000Z",
-   "source": "www.thairath.co.th",
-   "summary": "อุตุฯ ฉบับ 2 เตรียมรับลมหนาว 20-24 ธ.ค. ภาคเหนือ ภาคกลาง กทม. เย็นลง 2-5 องศาฯ &nbsp;&nbsp; www.thairath.co.th",
+   "source": "Thairath.co.th",
+   "summary": "อุตุฯ ฉบับ 2 เตรียมรับลมหนาว 20-24 ธ.ค. ภาคเหนือ ภาคกลาง กทม. เย็นลง 2-5 องศาฯ &nbsp;&nbsp; Thairath.co.th",
    "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [],
    "depthCm": null,
@@ -2148,20 +2170,6 @@
      "outside": true
     }
    ],
-   "bangkok": true
-  },
-  {
-   "title": "Dems slam Anutin for 'evasive' answers over floods, pollution",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2tKc1hZZmZhcXZjQzdOMVB2clhxX3dkTnE5RkdqY0FzS3NTSXhnQWs3TFY3eGpXNnFzWU9PbUlWdHF4TVU1aHRQMWNzM0QzNXlVRjNzb0tzTzU1VkkyYXlKcmRsNE5QMHUtdEpGZklPa25ZZDFoTndBbU12allTQVVFVnZqd0kybXdZZmI5OWFQcHZuOTJaOGFDdlFZM3JyTkJwOVZQRXVYMEVuc2hUbmlR?oc=5",
-   "published": "2026-12-11T23:20:00.000Z",
-   "source": "Bangkok Post",
-   "summary": "Dems slam Anutin for 'evasive' answers over floods, pollution &nbsp;&nbsp; Bangkok Post",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
    "bangkok": true
   },
   {
