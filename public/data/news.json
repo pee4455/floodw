@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:32:37.426Z",
+ "generatedAt": "2026-12-19T02:32:37.581Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
@@ -9,22 +9,22 @@
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 19
+   "count": 17
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
@@ -34,12 +34,12 @@
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 26
+   "count": 28
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
@@ -49,7 +49,7 @@
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "feed": "จส.100",
@@ -58,6 +58,46 @@
   }
  ],
  "items": [
+  {
+   "title": "อุตุฯ เตือนอากาศหนาวลง คลื่นอ่าวไทยสูง 20-24 ธ.ค. 69",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kUnEzY2E4T0tTQ1l6NS14eHY4RTI2b0xQZ1U4TndTdHZvQjZUUVBUOXJfNmxITjlTTmVPRDhWX3NacTNLMnFWMmFlcFV0MWNjWHJGVG9TMA?oc=5",
+   "published": "2026-12-19T02:12:45.000Z",
+   "source": "สยามนิวส์",
+   "summary": "อุตุฯ เตือนอากาศหนาวลง คลื่นอ่าวไทยสูง 20-24 ธ.ค. 69 &nbsp;&nbsp; สยามนิวส์",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "อุตุฯ ประกาศฉบับที่ 6 เตือนหลายจังหวัด \"อากาศหนาวเย็น\" อุณหภูมิลดลง 4-6 องศาฯ",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oZkdOQXhSNWs4VGpQbFJZQkxZbzB6bEg4SHJ1LVdVbERacnJ6UHVPSlNKWTlPVUdENjVfVXd5SXA3QldxVTZqYkFGTFBqdHBtd3R5TnY2YnA?oc=5",
+   "published": "2026-12-19T01:50:42.000Z",
+   "source": "Thairath.co.th",
+   "summary": "อุตุฯ ประกาศฉบับที่ 6 เตือนหลายจังหวัด \"อากาศหนาวเย็น\" อุณหภูมิลดลง 4-6 องศาฯ &nbsp;&nbsp; Thairath.co.th",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "มวลอากาศเย็นจากจีนบุกไทย เจอฝนปะทะก่อนหนาวฮวบ อีสานลดลง 4 องศาฯ",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50UG9GR1BvYUx6WnN5T09IMUV4YzUyUDRhb01KQzdyT2RoRVB4cUszYzFMM2l1Qk1URGhlNHA1a0lRTDN4U3JnTHpOdUNxbHJOaEVfUTNueDNkaXcxRnBmVVgweV9kdw?oc=5",
+   "published": "2026-12-19T01:02:00.000Z",
+   "source": "bangkokbiznews",
+   "summary": "มวลอากาศเย็นจากจีนบุกไทย เจอฝนปะทะก่อนหนาวฮวบ อีสานลดลง 4 องศาฯ &nbsp;&nbsp; bangkokbiznews",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
   {
    "title": "สภาพอากาศวันนี้ -24 ธ.ค.ไทยตอนบน กทม.ฝนฟ้าคะนอง อุณหภูมิลด อากาศเย็นตอนเช้า",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhbUR4WjBzOERZcFVoaTQyRGhteHU0X3hOaFRCMnIyQ1VKR2dxcEdyWmVrcEs2cDJOM1NKTHVOXzNwZkFwNUtPSlJ2YlBxT3lOMzRtT3dkc1ZnaXY1?oc=5",
@@ -145,6 +185,20 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "กรุงเทพธุรกิจ. . ‘นิวซีแลนด์’ เตือนประชาชน เตรียมของจำเป็น รับมือโจมตีไซเบอร์ | กรุงเทพธุรกิจNEWS . ในยุค AI ภัยไซเบอร์กำลังน่ากลัวขึ้นแบบก้าวกระโดด จนหลายประเทศ ทั้ง สิงคโปร์ อังกฤษ แคนาดา และล่าสุดนิวซีแลนด์ ต้องออกคำเตือนให้ประชาชนเตรียมของจำเป็นรับมือหากระบบโครงสร้างพื้นฐานล่ม ทั้งน้ำ อาหาร กระดาษชำระ และโดยเฉพาะเงินสด . Announcer | Thananan Yoktham Editor | Parama Tangjarukij . . #ภัยไซเบอร์ #AI #เงินสด #สังคมไร้เงินสด #นิวซีแลนด์ #ออสเตรเลีย #ข่าวต่างประเทศ #ความปลอดภัยไซเบอร์ #เทคโนโลยี #กรุงเทพธุรกิจNEWS #กรุงเทพธุรกิจ #InsightforOpportunities",
+   "link": "https://news.google.com/rss/articles/CBMi0wdBVV95cUxPODBfeGlQTFdFZTJzMmtlV0ZKd1dwdk0xY0VPZXJ1SmJrci1MZFp0d3JlVWtDUXlBZU4zSHY4dHNxR3E1bVlBV3lYVDU5SkhDMGRIcEtqXzZRUlFOZ09uOUh6OTZKVTBfR21YYXVHbUxGdmlGbkl1NjdLZEJzOVJRMGhhWE1fcElLd2RtZDhzOE9rTFBUdmVhTWdYZ19scVRYYWFXbERFZGl3cnZ5cFZmSUlFcWRYNUI4REdra3hOaVNfZmRTZ1BvY3RrN0ZJVEw0VFdwZGp0amdnbXUwaktzMWhLcmlfbEVaVEgySnpfSXlGVW45TlBuRkhJdUxyUkZiVTMyQldYN1NlZEtJWk9jUDZYb3pUWFh1RTRIY1Y0N3haSDFOclRlalNrWkphdmZOWVE0bEJrNWV2a3dGQ2xmUUJobzAwTHI2M0FYU2YxZzlIOEh2LWRBVVI3TDdySUFjU2VyRGFlMDVnWWxibmpPRzdtOHFWc0o1VElVYWVVTUlkV1BScGI3aXNqRzlMWlA4UjAzYl9vT3ltZHBlQ2ZzNlpOaVBPLVlIc21xUFdHNDM5bWJnck1adTBZa1VEeUhuMVVBVmdWVWJfMzFQN3VnNS02UnFHQ3Z6ejZWT0lObU9pc2RTTVRRNzlkcHl2bkZpUWxVcTNrSThVX2ozV01KZnZIajZodFlaUy1CNVI1c2g4d09nNHh1aG1Ja1o0ZFoyb1BIeTgyaGlQNHozSy1OQlU0cHp4SjBIeTN5REdCNWFqTUhkZUt6NS1HamVmSkNCTnpHVWZZWWRNeUZpOXRDazVQNExwejlPQVk3elNkVW9vS2hOVnN2Wlg5X19LcHMzQmVjQnlvWHJUQ1NETHUtbjZ0LVkxNHREakR5cmVwRFh6NGxyQVJCM21OdHhEVVRWN1l1YXdjSmgzTHZ4M0xSY1MzVndIY0tYdnJGSFZpWHhXZjNEZkEyWDBfN0E0MVczQnQyOXE3YkxBdnpiaUlqQW5JV0N6NTBMNURjTnl0RDEtTW1oRjhhdXFxQm1Cb2x1RXBRaGg0S2F6VmxTRUZ3OVhIb1VmZWhjX24teUw1cHpITGxLSGstR09jWUpvX0Myb284aU04VVlmUmVQMy01SW9DZllaUEhPTmtaU3VhTGtWd3hLOHpRR3ZoNWtRVklCdVJyY3g4MEFNWUV6bG51VXVvMURYQWRRLTFjWTh4enhMaUc5ZDY5TjJMSGJEd0lBVXM4QzlVSUtDQXBqcTBpTFR3SWhQREhUOG5sRDFaQmZzb0xkYXpoYm04SGI1RHBtaVVV?oc=5",
+   "published": "2026-12-18T10:45:16.000Z",
+   "source": "Facebook",
+   "summary": "กรุงเทพธุรกิจ. . ‘นิวซีแลนด์’ เตือนประชาชน เตรียมของจำเป็น รับมือโจมตีไซเบอร์ | กรุงเทพธุรกิจNEWS . ในยุค AI ภัยไซเบอร์กำลังน่ากลัวขึ้นแบบก้าวกระโดด จนหลายประเทศ ทั้ง สิงคโปร์ อังกฤษ แคนาดา และล่าสุดนิวซีแลนด์ ต้องออกคำเตือนให้ประชาชนเตรียมของจำเป็นรับมือหากระบบโครงสร้างพื้นฐานล่ม ทั้งน้ำ อาหาร กระด",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
   },
   {
    "title": "สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน",
@@ -282,7 +336,7 @@
    "published": "2026-12-18T03:28:03.000Z",
    "source": "Thai PBS",
    "summary": "สุวรรณภูมิเปิดจอดรถฟรี 4 วัน โซน C รับปีใหม่ 2570 31 ธ.ค.69 - 3 ม.ค.70 &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [
     "parking"
    ],
@@ -2121,55 +2175,6 @@
    ],
    "depthCm": null,
    "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "สภาพอากาศวันนี้ 12 ธ.ค. 6 จังหวัดใต้ เจอฝนหนัก ‘ไทยตอนบน’ ยังมีฝนเล็กน้อย | The Bangkok Insight",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfQlExbEo0NlBTV0ZKZE5vVzJEclA2WDNiOXdKRVFGUC1vNlZ2RXQ4QmljWUphNi1yZDF1SGRuT24yUFVzTXoxVko5WERKUk5xNmw5WlBB?oc=5",
-   "published": "2026-12-12T01:22:49.000Z",
-   "source": "LINE TODAY",
-   "summary": "สภาพอากาศวันนี้ 12 ธ.ค. 6 จังหวัดใต้ เจอฝนหนัก ‘ไทยตอนบน’ ยังมีฝนเล็กน้อย | The Bangkok Insight &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "Man walks on stilts to navigate Thailand’s floodwaters",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YczlfNmRhdWZpdlBPV0YyWHBWQkw2RHFnUU92NVBIYm9TTG1MQzNoX0psbW1FMUZrRmUxZS1FLUVTNUY2ME5sZ1ZOdUJPemFCQkdGWkMyMk5kbTdfc1E?oc=5",
-   "published": "2026-12-12T01:17:50.000Z",
-   "source": "The Straits Times",
-   "summary": "Man walks on stilts to navigate Thailand’s floodwaters &nbsp;&nbsp; The Straits Times",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "คนกรุงต้องฟัง! ดร.พี่หมี เตือนภัยสารพิษไหลจากลำห้วยสู่เจ้าพระยา แหล่งน้ำดิบหล่อเลี้ยงมหานคร! ดร.ยุทธิยง ลิ้มเลิศวาที หรือ ดร.พี่หมี กล่าวบนเวทีแนวร่วมปฏิวัติประชาชนปกป้องแผ่นดิน เตือนถึงความน่ากังวลของปัญหาสารพิษปนเปื้อนในสิ่งแวดล้อม ซึ่งไม่ได้จำกัดวงอยู่เฉพาะชุมชนที่ได้รับผลกระทบโดยตรง แต่สามารถแพร่กระจายผ่านระบบแหล่งน้ำธรรมชาติไปสู่พื้นที่อื่นได้ โดยตั้งคำถามให้ประชาชนตระหนักว่า สารพิษที่ปนเปื้อนอยู่ในแผ่นดินนั้นเดินทางไปที่ใดบ้าง เมื่อสามารถซึมลงสู่แหล่งน้ำ ไหลไปตามลำห้วย หนอง คลอง บึง ก่อนลงสู่แม่น้ำสายหลักอย่างแม่น้ำเจ้าพระยา ประเด็นสำคัญที่ ดร.ยุทธิยง ต้องการให้ประชาชนในกรุงเทพมหานครตระหนัก คือแม่น้ำเจ้าพระยาบริเวณจังหวัดปทุมธานีเป็นแหล่งน้ำดิบสำหรับผลิตน้ำประปาหล่อเลี้ยงประชาชนในพื้นที่กรุงเทพมหานครฝั่งตะวันออกของแม่น้ำเจ้าพระยา “อย่าลืมว่าสารพิษเหล่านั้นไปที่ไหนอีก ไปตามลำห้วย คลอง บึง ซึมกันตามแหล่งน้ำ ไหลไปตามแม่น้ำลำธาร” คำเตือนดังกล่าวสะท้อนให้เห็นถึงความเชื่อมโยงของระบบนิเวศและแหล่งน้ำ ซึ่งทำให้ปัญหาการปนเปื้อนสารพิษในพื้นที่ต้นทางไม่ใช่เรื่องไกลตัวของประชาชนที่อาศัยอ",
-   "link": "https://news.google.com/rss/articles/CBMiighBVV95cUxPX2tDckh6MXZZY19WVXRyQWVtS1R1R0Q3ZmRRbXI4R2h4QXctQy1NZGJEQWh2V1JjY3hlbUtYVVQ5V2dTclA3d3VzaWJxVEY3Y3NoOTBVbnFTVnJwaGRrNzhLTmVJcWpYd29waUNJVlVvNWw1a21WVllQVHNRQ3lzTFNUVTlHd25oQmxTdnNzcUZGTmVqZlp2VUxCemE3S1p4Z1lwbExNNUF5Y3d5S05qZzc5VUJqdjVDTjhNNDJ5RlMwRE1fWUhvQW9ZNi1tZTh4dHZJWVZhRGp2YjFUeDNEb0xza3VPM1UxNUxpeXZYYzVaUUFVQ3hIdUVHdm9PZXNQNEJhOVhMZklYUTZOWXZvSDB4aDdRTF80M2FadmxpT0NKV016X3hmU3Mxc2VXNnBHUzVUZnNQajBhSFpzWm5GVTFEUlMtTFQ5dzVIaXBTUmhBdjE5aTJZRnNlOWhSTm5OTEtPb194Q0ktQzJDYW1OTTZtNG5PUFpQT2I5ZHNNbUVBZFRSVTI5R0NuMUd6TjJFbnJ3el9NVXZKRmJwSjJBQ3JKeGhnQXNKQkVhQ3JOenF0c05QX3F4VElqNU9XWVN2ZERBbGpXQmxuX2xUZWhqZGhhUGxXeTJrcmJOZFB2ejk1YlJYWDdtUkFSTmoyV3Uwb2IzRlhKVHRUU1lrZ1duc1RrY2RzaVhMdnhZZmFtNnVVdnc0ay0yaDNvMnlaYzBsMGJfbVY0dERGRGpZRXBfMEdSUDBsRDJxbVM5c3laMWdQNVpTWTBJY0Zvek4yTGRhUFR5MmdoNTV1djBVX2JjSWtJT0dYUllpVV9iTlRuY25YbDJoRExJZThDazA1ZFU3Wk0xaWxNMWFEdWxZdzN3akVrSXVvMUIxQkZZU1lWd0w0ZXJBemRIWk1mNEZlelUtNlY1MFl4MzFmb1p4RXBickNTNy1aczdvem9QVHA5UXZ5V3JFeE00eE9XREEyaVBqTWJ0SUg3eFNET1ptUXV1QmIxcUwxWTY4enlEbkV2WGtJMDdKUXZ5MU1YdVdQdkNtZFNXeTdyZFpiSHUxek1FcXdsUjJjak4yS3M4LW9ka2xwcGtPVl9SOGJMWTVEMlZIRU02VWxSVkJqcE1fQ0dYWm03MjJxYmZNWHJvWnpqaG9qVFJJSnJoOFBRWTlFTVR0dVlvVXBOSjVDQkVET0MxZVNSanRIX2I0V3ZtWlcwMmgzU21HQTJYaWUyT25QODdsU3BUYmtxbS1yUDBveEdQcEcwTTgtbjVSQmhfR2pTZk5HeWFjSjZ4N01wd2c5cXNSekw5Q01CWDdYdURTVHdjV2x6TmJOODRJemxqRFRGaV9rV2R0cU9YU3lCcmU3NnViaEJGWUVWN1hDUQ?oc=5",
-   "published": "2026-12-12T01:06:46.000Z",
-   "source": "Facebook",
-   "summary": "คนกรุงต้องฟัง! ดร.พี่หมี เตือนภัยสารพิษไหลจากลำห้วยสู่เจ้าพระยา แหล่งน้ำดิบหล่อเลี้ยงมหานคร! ดร.ยุทธิยง ลิ้มเลิศวาที หรือ ดร.พี่หมี กล่าวบนเวทีแนวร่วมปฏิวัติประชาชนปกป้องแผ่นดิน เตือนถึงความน่ากังวลของปัญหาสารพิษปนเปื้อนในสิ่งแวดล้อม ซึ่งไม่ได้จำกัดวงอยู่เฉพาะชุมชนที่ได้รับผลกระทบโดยตรง แต่สามารถแพร",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "categories": [
-    "river",
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [
-    {
-     "name": "ปทุมธานี",
-     "lat": 14.02,
-     "lon": 100.53,
-     "kind": "landmark",
-     "outside": true
-    }
-   ],
    "bangkok": true
   },
   {
