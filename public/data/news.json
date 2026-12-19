@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T08:28:18.001Z",
+ "generatedAt": "2026-12-19T14:32:24.282Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
@@ -14,17 +14,17 @@
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "ok": true,
-   "count": 16
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
@@ -39,12 +39,12 @@
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "Google News (EN): Bangkok flood",
@@ -58,6 +58,48 @@
   }
  ],
  "items": [
+  {
+   "title": "อุณหภูมิต่ำสุดวันนี้ (19 ธ.ค.) ส่วน 20 -24 ธ.ค. ไทยตอนบนจะมีฝนบางพื้นที่ ก่อนที่อากาศจะเย็นลงพร้อมลมแรง 🥶 ภาคอีสาน อุณหภูมิลดลง 4–6°C 🌡️ ภาคเหนือ ภาคกลาง ภาคตะวันออก และ กทม. ลดลง 2–5°C อย่าลืมดูแลสุขภาพกันด้วยนะคะ #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ",
+   "link": "https://news.google.com/rss/articles/CBMilgdBVV95cUxQYlJtTjQxdndPYjNWNzR0X0lZTHBiX3dfbjAwa3lQMUFIN2twVnFaRlZtaEFGMFZ1TDBvZWlIM0NPNFdRTElSVkllN0ZvbDlPdklZeEpUcW1NMmp0QzRWcGwzSVVuNVBwZW9vR1JLYUhZSmRWZG9raDVhSWs2RkNTcTBzVjJGb1E4VzZjVmFZeHJLdmpEdXVMMU90V1NtQjJPaTdmQ0ExcHprS18wR0o0Z1Y2SU1TMm5OYldodm1zQzEyYlFsZV9fcGlLd1NCMTVBWkowbFZlYWNsejZzQ3d1VUEyZnREVVBtaE5KU3pjUUtxMGVIN2I0aU0zN085QWdXY2N0S01oV1Y4X3QzOC1HVjhqSlZubTNhNTQtVllWTlZpdW1CS0FVaXRDMEFkb1V6ZDJnR3NvUExkTUxta2did2VNekxKLWw0R2E0djRjd013alVJRWhJbnpSYlllRzdhdkU5QmVFeXVnZFpsMW5fM1gzMmYwcFhsYlBFaG1EdkZ6d0oyTk1mWGRDc2VIME9iVmxiYnZRSTNUclB2M1Q1VDkzNV85SkdRN21KT0phTGRIaHVSaWJoZVBkU0JXaXBTM0o3RjN6R0l0NzFCYkZmSzFHYWZFQnNsX2h3bFlySjFoZVdPUEllT0xRdVYxX3diYVZQNDE5c2x2aXhxRXV0NEpvUXdfbVg1OE5GWnMydUsyaUMzS0RHSTFQMUVKQmVPM20zeVZSUkRmWkZVU0x4Vk1BUTlHY1pkeXFaSndZT082TUN3Y3R0TzdpOFZzWmxwYks4Q1BKVzNNdW5BOW0zWHNLUDYzaHcwMkF1SjQtdnVyby1yWEZrZXkyRXl2TnN4VzUwQWd2RC1lY2Z0aThXQWxtZ0o5M2RoLXFhc0VTZm02bkRZcEFFV0pPeVNublhsNDZLdWE4ZE1oTnZOWlI0dUxMME9zczdzWm1nb1FsRG5ZbGllSThCUDBRMXRDTDY0SWtwUm5PQjFtdVV1dzhRM3gtaFVrVHo3eGFhUWxxbjNtU3ItenlCVWtDNUItdFhOYnBsRVprN3ZzaUFBa1c5dlNWMHNPajlIWTlqS1ZvVWRnRUtUSlVNMnVVYndnNzNYbEJ0bXpVMDZKdzNxTmxsTWdEQkxlcGJRY29qUFRONnJZTnFMaGJqUExfY3oxOThuVDZrY0FCUVVzeE16R2oxVVVwQ3BLUVc0eHJNNnc5U3lDdUE5Mmc?oc=5",
+   "published": "2026-12-19T06:05:43.000Z",
+   "source": "Facebook",
+   "summary": "อุณหภูมิต่ำสุดวันนี้ (19 ธ.ค.) ส่วน 20 -24 ธ.ค. ไทยตอนบนจะมีฝนบางพื้นที่ ก่อนที่อากาศจะเย็นลงพร้อมลมแรง 🥶 ภาคอีสาน อุณหภูมิลดลง 4–6°C 🌡️ ภาคเหนือ ภาคกลาง ภาคตะวันออก และ กทม. ลดลง 2–5°C อย่าลืมดูแลสุขภาพกันด้วยนะคะ #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ &nbsp;&nbsp; Facebook",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "ประสาน กสทช. เร่งหาสาเหตุ รีโมตรถขัดข้อง พร้อมกันหลายคันในลานจอดรถห้างฯ",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04Z2JQdHpiOGJtTGZCOWJBeXRaNWUwbU53UWN6SFNYSHN6NGc2bDc1eXpoNjE4eUZzME5OWkpfajM3ZmtCZ3NYVXlpdw?oc=5",
+   "published": "2026-12-19T05:22:52.000Z",
+   "source": "ช่อง 7",
+   "summary": "ประสาน กสทช. เร่งหาสาเหตุ รีโมตรถขัดข้อง พร้อมกันหลายคันในลานจอดรถห้างฯ &nbsp;&nbsp; ช่อง 7",
+   "feed": "Google News: จอดรถหนีน้ำ",
+   "categories": [
+    "parking"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "❄️ มาแล้ว 20 - 24 ธ.ค.69 อากาศจะเย็นลงกับมีลมแรง 🌧️ วันนี้มีฝนบางพื้นที่แต่ไม่รุนแรง อากาศจะเริ่มเย็นลงและมีลมแรง เนื่องจากมวลอากาศเย็นกำลังแรง แผ่ลงมาปกคลุมไทยตอนบน 📌 เริ่มจาก ภาคตะวันออกเฉียงเหนือ ตามด้วย ภาคเหนือ กลาง ตะวันออก กรุงเทพฯปริมณฑล ใต้(ตอนบน) #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "link": "https://news.google.com/rss/articles/CBMiqwdBVV95cUxPa2lnUVN0VlFHZUdmdWNnR0k0ZTZORkdLTU1ZX2hST2VzdVVqMUpsenc5SXRhSUlHbVFtQ2lIVDNRNmlhX1ktRWREUFJBSjNwTFFRanN3VjJBU2t3czBGdHA5OXR1T1djTU1RTjdsUzg2T1dKZUpaMDJOYkZwVXI5aUVLeHc1S1dmb1h3MXVKeDJ1Nl9meS1TRld2V2N1R1o2X054dnZyeW1BUkIzUmVWQkdIOHEyZ19raVR3NkFFUG1JYW1VTXhUUXdmYUZmeVp5YlNqRVhGVzlXWENiNkdzQnJ5anBtc0pHcTNoQ2ZwRnMzYWF4dGJZb3pycmpYQ0hvZURGRU9rRUVncGNyUVVPMEg4amhVWmx0cjRVa0JKclg3d2k5RUhKOWQ1bWtCX09sNW14WTk1MFhtYS1OWE5tNGdPVTlJMWtMQV9DempJeHJ2UE4zMm9JVGRudG5qVjU1UVE2ZUVObEhsREEzZ1JrUnBNSVpkbGVlVkRaTUJJWjdHcW5rV19JRjMxZmc4VnRzbXpqVVNXTUZxVlpfXzZSMmZYNFJ2Smk1Qm1RaU82cWlYRGJ1dlBsTVl6c1JZYlJqYU1mOF9CdFphdldXc0s3eHZxdlliczZNSHBzTG15NjE3TG5rdlpZNUdNRDBOTVlYQXZjSDctNlMxOGhzS2haNkhfam92cGhOWldxcldTX3lMcUw3dC16WGoySHlVWGFlZ2lsSXVOVnJwQldFU0hFWGlGNFZqV0ZTU2FRbk5mSWphTV9nTjg3TXlGVFphaDNuNzc5eFBwMC1tSWZjTUZSNGowRHNNWUhCVHZURmd4SzRMN3BVUmRPOUZPVGE5dWRWZUx0RzFPaW1qSVdweHVLX1p4aHpkZTZHUXYzQ1M4YndhMnNYbk85S0djeHpxQVVDNVlBMXU0X29wY2ZRaWJMaUFNMVN6Y2R2UnJrSVdGYWhySldjUGxrQnN6S3BMbkZxakdQTlRUS05YUUVxbG9BanVpTWlPYndkMkpxTkRRaDY1ZjRqWWJqWVBIT3JGMFpXRDdXdWdRUFdqWGJTZTU2M1hULUNFVFhFNXIyQzF2eGJKU3BiYVNpcEhObHNNMVh0TERKT19INUdnV0JPWkwtQWNsNUhGUDB5UDZaWUg1ZHJmWVQ3WU4wUm1jUjRXdXNSVlJtZkZObVZ6UDZCR0hSeXBPOEFCQnRKcXp2THQ0cEhBMEdVR0xnaE9iSE12REZ6RlpZWVZTZkZscTg?oc=5",
+   "published": "2026-12-19T04:48:16.000Z",
+   "source": "Facebook",
+   "summary": "❄️ มาแล้ว 20 - 24 ธ.ค.69 อากาศจะเย็นลงกับมีลมแรง 🌧️ วันนี้มีฝนบางพื้นที่แต่ไม่รุนแรง อากาศจะเริ่มเย็นลงและมีลมแรง เนื่องจากมวลอากาศเย็นกำลังแรง แผ่ลงมาปกคลุมไทยตอนบน 📌 เริ่มจาก ภาคตะวันออกเฉียงเหนือ ตามด้วย ภาคเหนือ กลาง ตะวันออก กรุงเทพฯปริมณฑล ใต้(ตอนบน) #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเ",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
   {
    "title": "กรมอุตุนิยมวิทยา. . ❄️ มาแล้ว 20 - 24 ธ.ค.69 อากาศจะเย็นลงกับมีลมแรง 🌧️ วันนี้มีฝนบางพื้นที่แต่ไม่รุนแรง อากาศจะเริ่มเย็นลงและมีลมแรง เนื่องจากมวลอากาศเย็นกำลังแรง แผ่ลงมาปกคลุมไทยตอนบน 📌 เริ่มจาก ภาคตะวันออกเฉียงเหนือ ตามด้วย ภาคเหนือ กลาง ตะวันออก กรุงเทพฯปริมณฑล ใต้(ตอนบน) #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
    "link": "https://news.google.com/rss/articles/CBMirgdBVV95cUxOV3pHeHhIWkJta1JWOWJoNV9KOUg5MVBYbzlzQkp2RUZKSTRCYk5IWjVuUzBHYUZab2FHWDRPeEcyLU85TVlwaU5VQWVZcG5tT3ZaWE16akRhd1RDX3ZBWlU2RXhMenVXbV84WlBRak9DUjZuMFpqLTMtVW5uUVQ1TXc3SEdkY1B6dmNKUjBQdWpqanJkRkVxczVLeDh5TWdqTkhhTlQ3eWFDd0NHQTVQOGJ0ZW5ibGM5Z3o5TV9DRmJ3WHcydmtCa0lCdHMtRGhMWC1DSjJyTl9oWkt3TUtQa1FSeExrd2hYWVpPeXA4cm8za3gyNFZPSUlLWDNySk83YVJRaTdFcjhNT2tucTZseVdpR2VJZnJpTE1ORGRKclhYZHdSUUN5X1JwNTgtVXJhTjJvOV9HNFF4Vi1FUmUyZmJreHVtTV90YXhIcGFLR1Z3YndXcUJ0SDB3UG53dG9VUVN2ZVJKR3Jpa2J0TW13NjVDOGw2QjB3MWsxYjVKdUFCdDJtMzlDakZDcmR6VXo3OU1BaFNCWnFnek9ZbXpYb21lS0ZqbEtwTU5sMnlsYmxIb2Y2dzhsMzJVYXRzNS1UZUJjTTJXN0phRlRYS1hEcXo2RkJmU0p6VUI1ZzNDTVBFNzlmWUxDcE5UU1VmY3VIOFdqWEMzVlJaMFhwb2dFcFB3YVYyRm9Qb3JFLWQ1TXFVS0x0U01kbk1OYU1tdkEtUjZMWWpfZHl5V1Z1eTZTTUxIT0tER01wUlBwMnpIZEVkMVpnMHRrTFZDWGdpd0xYQmlZWHo1WC0xbzMtSGp2RTdVX0wyNTd4Z3lLZktjTG5HRnJ6RHRZNHlzZWJqczNYTDhJT3VqVlhScXFGUG1KN1ZCUmRqZ0xZWFpnVTVuVmpkd3l0TkRyekF1RUdNVGE1SkJWdS1BXzBQTTNZenJwWHJJaFhBRWpPT3FEVEY3T0M4ckItZXBwSzhOZGVLOFQ4WE4tYTBJanZSUjdXNWFqdDZCNkpaTkk2NFBNUVQ5dHA2UDdWLUtGR1RuZ2pwek5uUHBGOUdTZEdLSUgzYlFnWjZuNVlTcWl4NUNULUsxczd5eG8tUzQ4T1EzbW4zM2Z6bXd1NUNLOXk3SF9QOVQ3YWFPSVZ5U3p5cXU5dFNzcXdXUWtrUmNYRWZ6UHJSRWtMOE50Qng3aGdreEdseWRIZW83TWlBN0s0a2RGQ3Y0NUluNk1MVy0zdVVDRExjRTBBYlFVX1c1ZEkxS0l3c1E?oc=5",
@@ -282,7 +324,7 @@
    "published": "2026-12-18T10:15:36.000Z",
    "source": "TNN",
    "summary": "ของขวัญปีใหม่ 2570 \"สุวรรณภูมิ\" เปิดให้จอดรถฟรี 4 วัน เช็กเลยที่นี่! &nbsp;&nbsp; TNN",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [
     "parking"
    ],
@@ -296,13 +338,40 @@
    "published": "2026-12-18T09:09:00.000Z",
    "source": "เดลินิวส์",
    "summary": "อสังหาวูบ Q3 ยอดโอนดิ่ง 10.1% หลังเร่งโอนครึ่งปีแรก-น้ำท่วม &nbsp;&nbsp; เดลินิวส์",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [
     "flood"
    ],
    "depthCm": null,
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "15.47 น. \"ย่านพระโขนง\" ล่าสุด มีฝนกำลังตกในพื้นที่ เส้นทางสุขุมวิท ยังไม่มีเหตุรถชน หรือคราบน้ำมันอย่าง เมื่อวานนี้ #ฝนตก #พระโขนง",
+   "link": "https://news.google.com/rss/articles/CBMixwdBVV95cUxQejFjTGN5dkM5dldkMzlYdjFlcnN1YWpEYXU5cE9oOHRSUmttbTFSWk1CQzJpV0M3eTI5eWFSX0hsejRNUjIzTFBTaGZ0NUFXckR4eC1Yb3otX1M3M0tGQ3VCclJoQTNGZEZjcURyMERZWjdhTXhBbTVYbTlqa2VBanAwMzhMSjJ5Rk5wTlNkYVd0b3E4aTF3YTdtbXg1TGdyRXRQd3ZWblVrNlVVVXg3Q2xibVYxOFV3aG5nYjYwZm9Hc2hkSFFqTTNqMENJYXRMUk1hbFVTOVJMWk5mLXdIanlDazNPZW80c3o1SWVsanZYdUlncXNVV0JCQWd0SXN0NVRjc0ZndjY3R3lRWGpOdW5ZSl9SeXNoWFhIVVhGSUNUQzNSZjJQYlNJQlVNRExnNmZhTXhnQl9FU2tzZnFWTmFJUHF5SUgwalpLTTZvZElMZUMzbkpUa2FtVW9wWEl3Vl9yMDFnVGZhNWpuamh0ZUt3X0VvRXA2cUdGQ095SU1sNFN6OXJrNG9oT0RxR2E5YWZVN2V0aG5MZVJTUmRLRF9YYTREX0VpSlJRU1lHM1BFaEJ1dkdya0xqTm1KUFBvM2dmRHpIVmtlaTlUSnRkelc1OEFlWGtxTFdwZmYzVENLcjU1UmNib2kxX3FudVVWdkVZcXl1ODdNRGVBbDVUbHNnVmRIb0ZfaExBd0JUMDRkS2w3am9neWVFUU84Ylo0UWV2S0RBczdhdlBJNm5pVF9nMjFwd0txZ1FRNzJVTzFjVTZVV1JmTUVrX0ZTQ0FwRmV6cnE5NVY0aEhYUGZuU25VbGlGRldKLUdDWlNqLW94V21RbmNrQ1UwdWVWV0ttYzFsTTJyOGllZEJsMzBfcVlYLUx2LUc2RWYwZXRzVVlFbkRtMURwZ3dlN3BuLUw2Q1dUTU4zTnRCMG1ETXZINnJYV3lodW85eXBha1pXM2NGTzNtMXRYVXhIWU9PMXViZFBPV1VMWnZDWjhwdEFVdldjcjlscUZmTlM3R0JRaXh4RXF1amphTTNuaGtxQUx6R1FUTHJKVGg0U0lBeFUxUTVIbG1ZSjJKN3FXekl5R1JhcVE2TmQ1aDVZOU9QaTBrTUVtNW80MTZ1aXFiWUREUUVwdE53TjM5VzhZTmZDcFRoQ0kzeDVZN3VMT3F3MlFhTUFtYndlSGJ5R01pMHAxT3pKbW1DQy0zdzNDVUNwY2Jpd2JuNW1HLUw5V1p1b1h6WUFlaW1JcHFweXBCYUd0eTN6ZkdMMHVRM0xaVGlPQ01zRk9Nck5R?oc=5",
+   "published": "2026-12-18T08:49:00.000Z",
+   "source": "Facebook",
+   "summary": "15.47 น. \"ย่านพระโขนง\" ล่าสุด มีฝนกำลังตกในพื้นที่ เส้นทางสุขุมวิท ยังไม่มีเหตุรถชน หรือคราบน้ำมันอย่าง เมื่อวานนี้ #ฝนตก #พระโขนง &nbsp;&nbsp; Facebook",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [],
+   "depthCm": null,
+   "places": [
+    {
+     "name": "ถ.สุขุมวิท",
+     "lat": 13.73,
+     "lon": 100.58,
+     "kind": "landmark",
+     "outside": false
+    },
+    {
+     "name": "พระโขนง",
+     "lat": 13.702,
+     "lon": 100.601,
+     "kind": "district",
+     "outside": false
+    }
+   ],
+   "bangkok": true
   },
   {
    "title": "บ่ายนี้มีฝน เตือนวันศุกร์สุดสัปดาห์ กทม. หลายพื้นที่มีฝนเล็กน้อยถึงปานกลาง",
@@ -547,6 +616,20 @@
    "bangkok": false
   },
   {
+   "title": "อุตุฯ เตือนฝนฟ้าคะนอง 32 จังหวัด 'เหนือ-อีสาน' อากาศเย็นถึงหนาว",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PWjVjMnJtOXQ4Mmc0UmowMTBNOGV6UkNfSVMwUDZNQzkteU1Vd2Q1aTlQMEdWUy10S1ZGaEUyX3V5TUNKTjVlMVZzdHlaWWx5N25KYUI3aWxrZw?oc=5",
+   "published": "2026-12-17T23:35:30.000Z",
+   "source": "Thaipost.net",
+   "summary": "อุตุฯ เตือนฝนฟ้าคะนอง 32 จังหวัด 'เหนือ-อีสาน' อากาศเย็นถึงหนาว &nbsp;&nbsp; Thaipost.net",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "สภาพอากาศวันนี้ \"เหนือ-อีสาน\" อากาศเย็น \"ใต้\" ฝนฟ้าคะนองบางแห่ง",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VUXU2VExqZkVaaks1SGxnYWJzYlloeFpiU2YyeUJCZHM3RktJXzVhWktxbVROcmYwOWxCSGVjcDNxU19JM3JxRGJxNVNBRmxoUE4tWGxSYng?oc=5",
    "published": "2026-12-17T23:13:46.000Z",
@@ -742,7 +825,7 @@
    "published": "2026-12-17T00:36:09.000Z",
    "source": "Vietnam.vn",
    "summary": "การปรับปรุงระบบระบายน้ำในเขตเมือง &nbsp;&nbsp; Vietnam.vn",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [],
    "depthCm": null,
    "places": [],
@@ -2079,92 +2162,6 @@
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "categories": [
     "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "รุกตลาดอาเซียน เปิดตัว 4 ชุดตรวจโรคเขตร้อนฝีมือคนไทย รู้ผลไว แม่นยำ . ในพื้นที่เขตร้อนชื้นอย่างประเทศไทย โรคติดเชื้อประจำถิ่นอย่าง ไข้เลือดออก โรคฉี่หนู สครับไทฟัส (ไข้รากสาดใหญ่) และโรคไข้ดิน (เมลิออยโดสิส) เป็นภัยสุขภาพใกล้ตัวที่พบผู้ป่วยจำนวนมากในแต่ละปีและมักระบาดหนักในช่วงฤดูฝน ความท้าทายที่สำคัญของแพทย์และผู้ป่วยคือ อาการระยะเริ่มต้นของโรคเหล่านี้คล้ายคลึงกันจนแยกได้ยาก ทั้งไข้สูง ปวดศีรษะ และปวดเมื่อยตามตัว แต่สาเหตุและการรักษากลับแตกต่างกัน หากวินิจฉัยล่าช้าหรือคลาดเคลื่อน ผู้ป่วยเสี่ยงอาการทรุดหนักและเกิดภาวะแทรกซ้อนรุนแรง โดยเฉพาะโรคไข้ดินที่หากเชื้อลุกลามเข้าสู่กระแสโลหิต อัตราการเสียชีวิตอาจสูงถึง 40% . เพื่อแก้ปัญหาดังกล่าว กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) ร่วมกับ มหาวิทยาลัยมหิดล โดย คณะเวชศาสตร์เขตร้อน และ คณะเทคนิคการแพทย์ ได้เปิดตัว “4 นวัตกรรมชุดตรวจโรคเขตร้อน ผลงานวิจัยไทย ขับเคลื่อนนวัตกรรมสู่อนาคต” เมื่อวันที่ 9 ธันวาคม 2569 ในงานประชุมวิชาการนานาชาติด้านโรคเขตร้อน ประจำปี 2569 (JITMM 2026) ตอบโจทย์ทั้งการคัดกรองเบื้องต้นและการตรวจยืนยันในห้อ",
-   "link": "https://news.google.com/rss/articles/CBMi5wdBVV95cUxPVmwyNVVDcm81MlNiQTlBX1BEdlZvRkh3NzBBeUxpTWJzMDdubDRrM3FjaWs0bnphakhiUkRDQWZ2OC1sbkJQeVlHdnd6UXNIX09yY3NLMlhOUDNNYnlsUHlWVjdadGxhYmpwM2Joc19xeUpSR3ZjdWJUU3hvQmx4REIySVpWMVJrQ2hvSmUyYUh6bFh2cm9NdGpLbXNva3RJa0dTVVlXbDJ0UjBxMkdtRFQtdjh1UWJoRmZXVmt0bDJvb2dfSVVXUmhGUWRoUUxnT1FrWWV1YmFRY2w1V01NQXN1aUdtM3JjY3FBNlVTX1pxTWdtajhZVzVFZWhTdmlFMkQ5bnRMaXdHZTZ1Tk83N2dVNUZQMVk2bEtOWW9fSUViVkx0UVRuZlpnSXRuS1FJOXFhNjkxcmNINGxZTDhuQllOTzA4cjJKZ1RmS2gyWVpJNjFyWkUtUGc3N0Q0SjJDNXBweFdLMG54Q3NEalNrWlFKVEt3U3FIR21RQlVUbEVfQlQzWkJFQnRQbVVuakdwSm42eVJCSkxfNVlxOEhVMHBvR0h5UVp6X3oyVFA0akI3MzgxYkI5dzNnbURtMGhpX2lwb245Nkp1UEl6THJJTEFRcThXZzZURVVWMl9SbkQtQmUzYldfbFVreVFLUTVVaXgySHVZMHhZd3NmaS1ZTVlIc2lieFAtOVJfVzFyeC15bnhJTlhlMGZ2a3FDekNTUWZDMFZLUnc5aHpVZ0tqRkR1ZzEyT1d5TUdfUHdEVGRVQ2NVa0lvMDQ4WGVfWnNXUkVJbkJPdUZJZlVnVDN2XzJ1WEtFV2xVcHpjVjYzYUsxYzBoSHd6bW9FZVdhYXgxWVZoVnVNQkJTcEFIUDR5RkdiSGdsdzFGcVBPczZCc2VtMDZUQmVuQ01lMlI5MUZuR2wtaGxTTnpXNk84S0NrSnpOYVF5UzVmYW5iN0E2ZGZLb1dDZlVQSE5CMVk3LVJvUzJ4SWZLSzFCMThyRDVNUEdFTnVlVXdLMUxwREhDQkRYVVRhcFc3bFI5cF9DMzljaUQ5NW10MzExUzBCN3BQTFBQZHU0ZlZSVnA1NUpwemV5MHVUSzhHdm5fdFc3U2hVcmtSMll2Z2tGV3RkRVNQakRHbGlzT3VaRmZqMHc5TE9hbnBISnVXREczempnZU5xRkFRWXM1dklpaFZUYjlzNWRPR19aclhkZlhWSk90dnMyT2FRU1hHSWV1UGpkcHZJeHNValUzTTAzSTV2bWptU3AzRGxMcF9pWTRjSGJqbm9kVzlrVVN6bHFKR1RCcmJqa1JUNE1TTWE0OXEwMExjM054ZXp4bzg?oc=5",
-   "published": "2026-12-12T14:02:02.000Z",
-   "source": "Facebook",
-   "summary": "รุกตลาดอาเซียน เปิดตัว 4 ชุดตรวจโรคเขตร้อนฝีมือคนไทย รู้ผลไว แม่นยำ . ในพื้นที่เขตร้อนชื้นอย่างประเทศไทย โรคติดเชื้อประจำถิ่นอย่าง ไข้เลือดออก โรคฉี่หนู สครับไทฟัส (ไข้รากสาดใหญ่) และโรคไข้ดิน (เมลิออยโดสิส) เป็นภัยสุขภาพใกล้ตัวที่พบผู้ป่วยจำนวนมากในแต่ละปีและมักระบาดหนักในช่วงฤดูฝน ความท้าทายที่สำค",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "อัฟกานิสถานอ่วม! น้ำป่าถล่มบาดัคชาน ซัดเหมืองทองเสียหายหนัก | The Bangkok Insight",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56aFA0RWZuVEkwMTVGZWxuTTg2RW1rakdBN0dqd1BLbUZUU3pnOU00SjFyQTJ4ZWVUa2VucTdHQzd4ZENmcnh1UVBCU0d1N0cwNVJxQWR3?oc=5",
-   "published": "2026-12-12T12:12:18.000Z",
-   "source": "LINE TODAY",
-   "summary": "อัฟกานิสถานอ่วม! น้ำป่าถล่มบาดัคชาน ซัดเหมืองทองเสียหายหนัก | The Bangkok Insight &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "คาหนังคาเขา รถบรรทุก ลอบปล่อยของเหลวต้องสงสัย ลงท่อระบายน้ำริมถ.ศรีนครินทร์ หวั่นเป็นสารพิษ",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9BYVBsUmpySm1PRGxxQXlGQ2JTTHZNc2huejFOQXhrV3QyZTUtN0UwS3JuRW1RbU10Ql9Tem5tOUkzZEt3R2daXzFEUFZfOHgwTXY3dXhPdmZqN1E1TkROU0tOUEppSlFabjdxdjRGRWI?oc=5",
-   "published": "2026-12-12T11:05:49.000Z",
-   "source": "LINE TODAY",
-   "summary": "คาหนังคาเขา รถบรรทุก ลอบปล่อยของเหลวต้องสงสัย ลงท่อระบายน้ำริมถ.ศรีนครินทร์ หวั่นเป็นสารพิษ &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [],
-   "depthCm": null,
-   "places": [
-    {
-     "name": "ถ.ศรีนครินทร์",
-     "lat": 13.7,
-     "lon": 100.645,
-     "kind": "landmark",
-     "outside": false
-    }
-   ],
-   "bangkok": true
-  },
-  {
-   "title": "Floods Force More Than 1,000 People to Evacuate in Malaysia",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQY0FmSXJ3cXdEbjBNaTRQc053NEt1Uk1NS0ZRQk5uY2psTlBuTXdXVFY5cktURW9Wb056c19MMkVQLUJpU19Kd3J3Q3lkcjcyMGgzbUNyUWNXWW5xdmJrVWlJZ2wzdGllR3NWSGxSblVPMTVSTk9HMldVY2RJMHR6WXRGZG1nc1pIamNwWHJZbG5acU5LbzBvWUNIbWs3MFRU?oc=5",
-   "published": "2026-12-12T10:21:41.000Z",
-   "source": "Turkmenportal.com",
-   "summary": "Floods Force More Than 1,000 People to Evacuate in Malaysia &nbsp;&nbsp; Turkmenportal.com",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ปรากฏการณ์ 'ฝุ่นอ้วน' ตัวการบดบังทัศนวิสัย จากลมสงบ-ความชื้นสูง 94% . เช้านี้ตื่นมาพร้อมกับบรรยากาศฟ้าหลัว มองเห็นตึกสูงในระยะไกลไม่ชัดเจน จนหลายคนกังวลว่าค่าฝุ่น PM2.5 พุ่งสูงขึ้นหรือไม่ แต่ข้อมูลกลับพบว่าค่าฝุ่นเฉลี่ยลดลงจากเมื่อวาน! แล้วอะไรคือเบื้องหลังความขมุกขมัวนี้ คำตอบอยู่ที่ \"ลมสงบ\" และปรากฏการณ์ทางวิทยาศาสตร์ที่เรียกว่า \"ฝุ่นอ้วน\" . ข้อมูลจาก กรุงเทพมหานคร (กทม.) ระบุว่า บรรยากาศในช่วงเช้าของกรุงเทพมหานครเต็มไปด้วยความขมุกขมัว ทัศนวิสัยในการมองเห็นระยะไกลลดลงอย่างเห็นได้ชัด อย่างไรก็ตาม จากการตรวจวัดคุณภาพอากาศเวลา 07.00 น. พบว่าค่าฝุ่น PM2.5 เฉลี่ย 24 ชั่วโมง อยู่ที่ 42.5 ไมโครกรัมต่อลูกบาศก์เมตร (มคก./ลบ.ม.) ซึ่งลดลงจากเช้าวานนี้ถึง 3.3 มคก./ลบ.ม. แม้จะยังเกินค่ามาตรฐานในหลายพื้นที่ก็ตาม . คำถามที่เกิดขึ้นคือ ในเมื่อค่าฝุ่นลดลง ทำไมท้องฟ้าจึงยังดูหม่นและมองเห็นตึกไกล ๆ ไม่ชัดเจน? ข้อมูลทางอุตุนิยมวิทยาและคุณภาพอากาศเชิงลึกได้เฉลย 3 ปัจจัยสำคัญเบื้องหลังปรากฏการณ์นี้ . 1. ลมสงบทำพิษ ฝุ่นตีกลับหลังฝนซา . แม้ฝนที่ตกลงมาในช่วงเช้าวานนี้ (10 ธ.ค.) จะช่วยชะล้างฝุ่นให้ลดลงได้ชั่ว",
-   "link": "https://news.google.com/rss/articles/CBMi5wdBVV95cUxNY3hqV1VyZU5WXzNVdFhWMTNBRkZHekxSX0pMNnpnWG1kSVlUcGpwWl9wWEQxSkhjaVp2bVVzMmdtclFRRDRqeEJNZlFPOFlIS1dkWlh6QkNwTUpyUHFIVy1hWGEwNkkxMVVXTHBrZVpnYVJfY2t0NEhMVlJHTy1IOVVTeUdGeFl4VGtUUDluc0c0VGszZGNCNHZ4dDJNMnJEa3pwNW4wbVRaeE1oOU9WeGt4eDZFWVMxU3dHU0lqU1JoeVhkTm1TbGp6U0w1N2ZfNVI5cVgzNzFpdHdRWHp1ZmRrNlRmb3ptUml6N2xYMkNRNk5GSks4dkp6YnVjMWdSTlByVU9IY1FGY2RRdHRubWQzRkl3RWYtQ1pHSC1nOGU2cFliN2tFcnN4QUtWVW9NeHVmSkFzaER2YUNlSjJ2RDNvdXhzdk1aaXZRNGNYc1piUkZVX0pyMk9CQmMwSFJWTkpLb3M1cFJSeDFxQkNkVEhfaFBSSXREbFdmemF6VnNoTkRrMGE3Y19LWllMYjM4SndrejQxTDdsUDRvOXkya21xbTVEUkx5MmI3ZHJCY1FoYUd2NjlGUnNwYm1uLVUwRzlsamlZX2lEWG1mRjdJSUs2UmVBSVc4amltRjEzQ0R6ZWhuM2JySXZ0MFM1aVNOZVhRY1VYRmtoZ2MzeU9UVHNqZVFLV2hEOExFcXBTeXNXMUdtOEEwZmlJX1FRVWxXdTJSMzVlWVVob0wwTURUemxCeXJSWmx4Y2JBYmplTGFuZjV0WTJzS1U3Zlc3d0dqUlc3RnJ1el9KY210alk2dGhUODVQVS15X3puNVpETW0zOXBPY0JvZkRHbkJHWFhLeTRrNnJmSEEzSXZkZWVhWkVKMjg3c0t3Z09OYnpXM0hXYU5nUjV1cnZ5V3p3VkJLSlhmVERreHFtdTRhOFAxSkNVWjNWTlgzanE4QXBoeEJCYmdhVWp3VU9VdlJsU0dnSWxNaEZsLUlzeHh4Mm9JMkNRaHNRaENENlctLVl3NkRHNl9BZXVtTEhkaXJQQ3BEV0hJQ0U5dm9lSGtDQkpmaVk5SUozaHo1RkJWVEo0aG1VY3RrR05ucjN6NVVCXzJnNDdxZHRfckJqeG5lZVdPVkVRREhkTmQ0LXFmZ3hVNmxSTkJ1RlNfT0tNeEc0TmhDWnlpMFF1M0o0Y21ldFB3akdBeEZodDg1aXNoX3h0bl9tM01fbnVGcDI0SVBxSk5Kd0dnbFNncUVsdW5Zdzl0am1ueWNSYlczRlBnWmlMbklXc2g2QWdhV3N0Ui1hQU5FanE3Mll5MDlMUnltRUhiWFhOenozTzg?oc=5",
-   "published": "2026-12-12T09:45:10.000Z",
-   "source": "Facebook",
-   "summary": "ปรากฏการณ์ 'ฝุ่นอ้วน' ตัวการบดบังทัศนวิสัย จากลมสงบ-ความชื้นสูง 94% . เช้านี้ตื่นมาพร้อมกับบรรยากาศฟ้าหลัว มองเห็นตึกสูงในระยะไกลไม่ชัดเจน จนหลายคนกังวลว่าค่าฝุ่น PM2.5 พุ่งสูงขึ้นหรือไม่ แต่ข้อมูลกลับพบว่าค่าฝุ่นเฉลี่ยลดลงจากเมื่อวาน! แล้วอะไรคือเบื้องหลังความขมุกขมัวนี้ คำตอบอยู่ที่ \"ลมสงบ\" และปรา",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "categories": [
-    "river"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jTkhYVGQ3eVpXOU5UdVR2UFlWMDNYYXV1NTZzTDloVy15ZFFBMXRoaWJYdmxvOE5ETGgwOGZhRnlRUzJGSWVTMzdWYUNuYVFSY1hBd2N3?oc=5",
-   "published": "2026-12-12T09:02:35.000Z",
-   "source": "COP'S Magazine",
-   "summary": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "categories": [
-    "flood"
    ],
    "depthCm": null,
    "places": [],
