@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-19T14:32:24.282Z",
+ "generatedAt": "2026-12-19T18:43:37.239Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
@@ -14,17 +14,17 @@
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 18
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
@@ -43,8 +43,8 @@
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 5
   },
   {
    "feed": "Google News (EN): Bangkok flood",
@@ -58,6 +58,75 @@
   }
  ],
  "items": [
+  {
+   "title": "รวมช่องทางบริจาคน้ำท่วมหาดใหญ่ ผ่านหน่วยงานรัฐและองค์กรที่เชื่อถือได้ รูปที่ 6",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nQVhnOVVjdlF4eVptSHFJel91Y1QtUXBTZGU3bUlpRkdyZXFmZ0cxV3dxNkZvRFVzZWJLNEsyMlhKYW4xa3hZV2RhSElXelZtRGJJZS1aZE1ub1JXOGc?oc=5",
+   "published": "2026-12-19T12:51:35.000Z",
+   "source": "kapook.com",
+   "summary": "รวมช่องทางบริจาคน้ำท่วมหาดใหญ่ ผ่านหน่วยงานรัฐและองค์กรที่เชื่อถือได้ รูปที่ 6 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
+   "categories": [
+    "flood",
+    "help"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "“คมนาคม” สั่ง บวท. สนับสนุนภารกิจฝนหลวงรับมือ PM 2.5 กรุงเทพฯ-ปริมณฑล | Khaosod",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41UDB5cms4RkVuN0l5azJFWUl2Vi15ZHB6WFJSRmlWcTFvM1pvWkxuRFlacEpmWkoyR3lUY0xXNGlLeEQ3emxtZUp2M24wOUh0OEFCa2ZB?oc=5",
+   "published": "2026-12-19T11:44:10.000Z",
+   "source": "LINE TODAY",
+   "summary": "“คมนาคม” สั่ง บวท. สนับสนุนภารกิจฝนหลวงรับมือ PM 2.5 กรุงเทพฯ-ปริมณฑล | Khaosod &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "อุตุฯเตือนภัยฉบับ 5ภาคเหนือ-อีสาน-ใต้ ระวังฝนตกหนักและคลื่นลมแรง17-21มิ.ย.นี้",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50YTRxNGZ1VHZSWU5HTzJfLWZ3ZExUYzdFNUNKTGtZYUozUG9OWWFjSGZVNnVGSDBPdTNfd2o2a2pZeEN6T1pBTEc2WlpoRUJ4M0VTQW9DYw?oc=5",
+   "published": "2026-12-19T11:01:38.000Z",
+   "source": "Thai PBS",
+   "summary": "อุตุฯเตือนภัยฉบับ 5ภาคเหนือ-อีสาน-ใต้ ระวังฝนตกหนักและคลื่นลมแรง17-21มิ.ย.นี้ &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "📢 ประกาศกรมอุตุนิยมวิทยา ฉ.7 | 19 ธ.ค. 2569 เวลา 17.00 น. อากาศหนาวเย็นบริเวณประเทศไทยตอนบน และคลื่นลมแรงบริเวณอ่าวไทย ❄️ 20–24 ธ.ค. เตรียมรับลมหนาวระลอกใหม่! มวลอากาศเย็นกำลังแรงจากจีนจะแผ่ลงมาปกคลุมไทยตอนบน ช่วงแรกบางพื้นที่อาจมีฝน ก่อนอากาศจะเย็นลงและมีลมแรง 🌡️ ภาคอีสาน อุณหภูมิลดลง 4–6°C 🌡️ ภาคเหนือ ภาคกลาง ภาคตะวันออก รวมถึงกรุงเทพฯ และปริมณฑล ลดลง 2–5°C ⚠️ ดูแลสุขภาพจากอากาศที่เปลี่ยนแปลงรวดเร็ว ระวังไฟไหม้ในช่วงอากาศแห้งและลมแรง 🌊 อ่าวไทยคลื่นสูง 2–3 เมตร บริเวณฝนฟ้าคะนองสูงกว่า 3 เมตร เรือเล็กควรงดออกจากฝั่ง และประชาชนชายฝั่งอ่าวไทยระวังคลื่นซัดเข้าฝั่ง 👇 เช็กรายชื่อจังหวัดที่คาดว่าจะมีอากาศหนาว 20–24 ธ.ค. ในคอมเมนต์ #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "link": "https://news.google.com/rss/articles/CBMi4AZBVV95cUxQXzBaY0lUVnVTTXdsTGVCTnNDRjdaWmpZXzFjV0hranFwQjFWeFJmU1JSR25fakpGNnVVYzFtZEw5UHV1MFpjMFBmbzNsMWU2dHlMY3IwQTFYOGFWcVRPT01mQXp1bWdkdEFHc1dTTk1PbEowRmlxWEhsZEQ4UDU5emJaRVFLWFptNE5CUk1KVGdPNTZKc0RDd1g4T3dwbUE5MmVhTDUtajdUWkpxRlJhWURpb0tPcktxTGhoLVk4RGhkdmd0UmtGbGRpSDVmOXpiTW12NkV1ZW5tNXo3RzBpbDBRXzM5ZXhjTnJlOEs5Mzk5VUNLYkQ2VEVWcGlnTERXR1ZwLWEzc05YT1FuOWxfTDFqdE5vblFlNkhQOWJFNUxKdE1aUE93S3UwaEoxMDByVjM2dF96Rzc2SDNqRDZCbGVKY05saGtrYlNBSjhSbkNLdE9EQUhkUjNLODkyc3dhSUhrZW94d19sd1VaMHBiaWhuUUI5MkNkdFp1QXlGYk40OXUweXpOOWstTkdjME8zYkpWSm5zUF9CdUJHSVVaaHVWamN2YXE0WDMyX2NRVTd2OGtBbVpxYUF6UGhWOXdHTW5sZzJrWFY0YzhVUzFPTmtwenh0czRUU2xpTnNvWHU0YzZZTHI4SGQ2WTNna0UwM0xTbmxSTkNmZ1hQcmJJSWtEZmROckhaQlNqX3NnZ0NfTFJXVktzeWlXeXVsbHFleTFKVzJ1Q0gyNHl5VWdtcWtFNXptc3BTQVkxMXhDWk5CYnNUMkh0THlQcE5QU1lUY2w5VkI5V0NRSW5zRS03T0t1dzJuUkd2Vzh1dUwwb28wM28zRkg2VE13R2x5MW04VlhNQWQzVlZWTGcwTHBkQUI5UXNUUFYwb3pvQUNpZVdhdkRfTXdxdVZOU3VRQlA5cHg2Tm9Hb3JvWUV1LWg4MDJ0aUVpYXF1M21kUUo4SV9aZGU0eWRnd1pCTHdIRHpkNVIzajFObDhiZm45cDNIRVEwLXZINDV0YndUcWcxR3VkYTB4LUtFdFRnTUpBMEZJSmZyUThDWEFVS2VybmV0UjhKcVRhbncxcjVfdHNsajQ5OTRMWHprdjVzanBUazBtRDFDN2l2dmxwQWJybHlQTGQ2N1RtMk4yNmlvbk1lYnQ?oc=5",
+   "published": "2026-12-19T10:35:18.000Z",
+   "source": "Facebook",
+   "summary": "📢 ประกาศกรมอุตุนิยมวิทยา ฉ.7 | 19 ธ.ค. 2569 เวลา 17.00 น. อากาศหนาวเย็นบริเวณประเทศไทยตอนบน และคลื่นลมแรงบริเวณอ่าวไทย ❄️ 20–24 ธ.ค. เตรียมรับลมหนาวระลอกใหม่! มวลอากาศเย็นกำลังแรงจากจีนจะแผ่ลงมาปกคลุมไทยตอนบน ช่วงแรกบางพื้นที่อาจมีฝน ก่อนอากาศจะเย็นลงและมีลมแรง 🌡️ ภาคอีสาน อุณหภูมิลดลง 4–6°C 🌡️ ภ",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "\"กสทช.\" พร้อม รับมือระบบสื่อสารช่วงน้ำท่วมได้แน่นอน",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zX05Xb0dUeUZsTTI2TUlLWmNjNXp6cnEtR1VrMEtLUlVRTzVPT2h1SGI0aHdxRGE5cFc0UWZjVFUyRDBzOTNvMHg5aVByYjN0WGttd3V1WQ?oc=5",
+   "published": "2026-12-19T06:20:17.000Z",
+   "source": "Thai PBS",
+   "summary": "\"กสทช.\" พร้อม รับมือระบบสื่อสารช่วงน้ำท่วมได้แน่นอน &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "อุณหภูมิต่ำสุดวันนี้ (19 ธ.ค.) ส่วน 20 -24 ธ.ค. ไทยตอนบนจะมีฝนบางพื้นที่ ก่อนที่อากาศจะเย็นลงพร้อมลมแรง 🥶 ภาคอีสาน อุณหภูมิลดลง 4–6°C 🌡️ ภาคเหนือ ภาคกลาง ภาคตะวันออก และ กทม. ลดลง 2–5°C อย่าลืมดูแลสุขภาพกันด้วยนะคะ #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ",
    "link": "https://news.google.com/rss/articles/CBMilgdBVV95cUxQYlJtTjQxdndPYjNWNzR0X0lZTHBiX3dfbjAwa3lQMUFIN2twVnFaRlZtaEFGMFZ1TDBvZWlIM0NPNFdRTElSVkllN0ZvbDlPdklZeEpUcW1NMmp0QzRWcGwzSVVuNVBwZW9vR1JLYUhZSmRWZG9raDVhSWs2RkNTcTBzVjJGb1E4VzZjVmFZeHJLdmpEdXVMMU90V1NtQjJPaTdmQ0ExcHprS18wR0o0Z1Y2SU1TMm5OYldodm1zQzEyYlFsZV9fcGlLd1NCMTVBWkowbFZlYWNsejZzQ3d1VUEyZnREVVBtaE5KU3pjUUtxMGVIN2I0aU0zN085QWdXY2N0S01oV1Y4X3QzOC1HVjhqSlZubTNhNTQtVllWTlZpdW1CS0FVaXRDMEFkb1V6ZDJnR3NvUExkTUxta2did2VNekxKLWw0R2E0djRjd013alVJRWhJbnpSYlllRzdhdkU5QmVFeXVnZFpsMW5fM1gzMmYwcFhsYlBFaG1EdkZ6d0oyTk1mWGRDc2VIME9iVmxiYnZRSTNUclB2M1Q1VDkzNV85SkdRN21KT0phTGRIaHVSaWJoZVBkU0JXaXBTM0o3RjN6R0l0NzFCYkZmSzFHYWZFQnNsX2h3bFlySjFoZVdPUEllT0xRdVYxX3diYVZQNDE5c2x2aXhxRXV0NEpvUXdfbVg1OE5GWnMydUsyaUMzS0RHSTFQMUVKQmVPM20zeVZSUkRmWkZVU0x4Vk1BUTlHY1pkeXFaSndZT082TUN3Y3R0TzdpOFZzWmxwYks4Q1BKVzNNdW5BOW0zWHNLUDYzaHcwMkF1SjQtdnVyby1yWEZrZXkyRXl2TnN4VzUwQWd2RC1lY2Z0aThXQWxtZ0o5M2RoLXFhc0VTZm02bkRZcEFFV0pPeVNublhsNDZLdWE4ZE1oTnZOWlI0dUxMME9zczdzWm1nb1FsRG5ZbGllSThCUDBRMXRDTDY0SWtwUm5PQjFtdVV1dzhRM3gtaFVrVHo3eGFhUWxxbjNtU3ItenlCVWtDNUItdFhOYnBsRVprN3ZzaUFBa1c5dlNWMHNPajlIWTlqS1ZvVWRnRUtUSlVNMnVVYndnNzNYbEJ0bXpVMDZKdzNxTmxsTWdEQkxlcGJRY29qUFRONnJZTnFMaGJqUExfY3oxOThuVDZrY0FCUVVzeE16R2oxVVVwQ3BLUVc0eHJNNnc5U3lDdUE5Mmc?oc=5",
@@ -115,6 +184,20 @@
    "bangkok": true
   },
   {
+   "title": "เปิดภาพมุมสูง ร่องรอยมหันตภัยน้ำท่วมเนปาล ทิ้งความเสียหายทั่วหุบเขา รูปที่ 8",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VdWxxREY4OEhTX1dyeEtyZFpKWXhxMWJUalU0NnRycDhmYmlZeWs3dUpGVnhMQzNRVm5zaTdtbTZsYnM3dWotUmVsbElaQ3c3Qy1aODBFaklDY0ZHMFE?oc=5",
+   "published": "2026-12-19T03:19:19.000Z",
+   "source": "kapook.com",
+   "summary": "เปิดภาพมุมสูง ร่องรอยมหันตภัยน้ำท่วมเนปาล ทิ้งความเสียหายทั่วหุบเขา รูปที่ 8 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "El Nino flooding displaces thousands in Paraguay",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV2FqbmlMVnBzaGVnck5CaU1FMEI5bU1QRTI3VDRWY3hPVmdQLTFFSWkwN25BQkhVeWFLLWNyLWZncEFKTnZ5c1htLU9mUTlmZDRPbzJEZXFORHJjWUV2R1RicW5zdk9aeUR3YjBIX0NLUjVfS0wwM2plOTdWek92eW1uTUpmX2o4YkJJWmxoLV9oVHJF?oc=5",
    "published": "2026-12-19T02:49:39.000Z",
@@ -151,6 +234,20 @@
    "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [
     "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "แน็ก ชาลี โอนช่วยน้ำท่วมเชียงราย 5 แสน ขอไม่แท็กชื่อ แต่ ก้อง ห้วยไร่ ไม่ยอม ! รูปที่ 8",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qU2ptc2JQeWJZRDBsR0duTjlCYXRLNDFWV0l4VnZ5cnZpNFhFWUljdUpsQnZjR2lmVG9SSmN4YkNlakhqR1Z5YVdfTWJHNThEeEc0OFJWY1NaUQ?oc=5",
+   "published": "2026-12-19T01:58:47.000Z",
+   "source": "kapook.com",
+   "summary": "แน็ก ชาลี โอนช่วยน้ำท่วมเชียงราย 5 แสน ขอไม่แท็กชื่อ แต่ ก้อง ห้วยไร่ ไม่ยอม ! รูปที่ 8 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
    ],
    "depthCm": null,
    "places": [],
@@ -324,7 +421,7 @@
    "published": "2026-12-18T10:15:36.000Z",
    "source": "TNN",
    "summary": "ของขวัญปีใหม่ 2570 \"สุวรรณภูมิ\" เปิดให้จอดรถฟรี 4 วัน เช็กเลยที่นี่! &nbsp;&nbsp; TNN",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [
     "parking"
    ],
@@ -338,7 +435,7 @@
    "published": "2026-12-18T09:09:00.000Z",
    "source": "เดลินิวส์",
    "summary": "อสังหาวูบ Q3 ยอดโอนดิ่ง 10.1% หลังเร่งโอนครึ่งปีแรก-น้ำท่วม &nbsp;&nbsp; เดลินิวส์",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [
     "flood"
    ],
@@ -825,7 +922,7 @@
    "published": "2026-12-17T00:36:09.000Z",
    "source": "Vietnam.vn",
    "summary": "การปรับปรุงระบบระบายน้ำในเขตเมือง &nbsp;&nbsp; Vietnam.vn",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [],
    "depthCm": null,
    "places": [],
@@ -2152,20 +2249,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
-  },
-  {
-   "title": "รัฐบาลแจงการบริหารจัดการน้ำ ยืนยันมีการเตรียมความพร้อมและติดตามสถานการณ์ต่อเนื่อง ชี้ใช้กลไกบูรณาการหน่วยงานที่เกี่ยวข้อง คาดการณ์และแจ้งเตือนล่วงหน้า | สวพ.FM91",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BTVUwcXNlYjhuOU9DZG1xZXFLNUpJRVJlQW9tOEtlekMyS0NLVDFXbXp3Sk9fYlhJa002b0ZwVmpfTjUxaThGdHM5WkVDaGh3dmY1M21B?oc=5",
-   "published": "2026-12-12T16:15:27.000Z",
-   "source": "LINE TODAY",
-   "summary": "รัฐบาลแจงการบริหารจัดการน้ำ ยืนยันมีการเตรียมความพร้อมและติดตามสถานการณ์ต่อเนื่อง ชี้ใช้กลไกบูรณาการหน่วยงานที่เกี่ยวข้อง คาดการณ์และแจ้งเตือนล่วงหน้า | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
   },
   {
    "title": "น้ำมันขึ้นเล็กน้อย! ซาอุลดกำลังการผลิต-ทองร่วงต่อเนื่อง",
