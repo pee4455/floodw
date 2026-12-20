@@ -1,63 +1,131 @@
 {
- "generatedAt": "2026-12-20T11:58:59.230Z",
+ "generatedAt": "2026-12-20T17:10:25.255Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 13
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 7
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 4
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 24
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 13
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 0
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 8
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 24
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 6
   },
   {
    "feed": "Google News (EN): Bangkok flood",
-   "ok": false,
-   "error": "HTTP 503"
+   "ok": true,
+   "count": 5
   },
   {
    "feed": "จส.100",
-   "ok": true,
-   "count": 2
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อนล่าสุด",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNGZxdUtuZFhtbmxyNEdIaGVNQ2JrcXByR3dzc2gzczBzaDRIeHFZQUdiWGVoMmdpR2tqQVRvVElVZDBXNWdvbDNWMmJIaWlkd05uLVZCaU5wdjNILUFfTnNHTEVlUQ?oc=5",
+   "published": "2026-12-20T13:41:00.000Z",
+   "source": "bangkokbiznews",
+   "summary": "จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อนล่าสุด &nbsp;&nbsp; bangkokbiznews",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [
+    "river",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "ลมหนาวมาแล้ว! กรมอุตุฯเตือนอีสานลด 4-6 องศา กทม.เย็นลง อ่าวไทยคลื่นแรง",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13a2RaTk9VV2pGWFdlWXZTdG5peXJLNGotci1iOHhnTWZQeGFQMkJ2TEJFb3BJUWthTlM4cEIxVGVUTmRocEdEMkZkbkNzLV9senQwaV9B?oc=5",
+   "published": "2026-12-20T11:58:00.000Z",
+   "source": "อมรินทร์ทีวี ช่อง 34",
+   "summary": "ลมหนาวมาแล้ว! กรมอุตุฯเตือนอีสานลด 4-6 องศา กทม.เย็นลง อ่าวไทยคลื่นแรง &nbsp;&nbsp; อมรินทร์ทีวี ช่อง 34",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "The Langham, Custom House, Bangkok มรดกประวัติศาสตร์ริมแม่น้ำเจ้าพระยา สู่โรงแรมสุดหรู เปิดประตูต้อนรับโลกปัจจุบัน",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KX25LM1gxV0F3WFk2UDdKMlhIWDZJMHY0TV96SGs0T2JqNXR5cWY5M2NzdmJfWklBYklyVm10RE1DdElKNWxZdVlKc2ZaRG9VLVVGekNsVnBxSmRfTXc?oc=5",
+   "published": "2026-12-20T11:09:00.000Z",
+   "source": "ผู้จัดการออนไลน์",
+   "summary": "The Langham, Custom House, Bangkok มรดกประวัติศาสตร์ริมแม่น้ำเจ้าพระยา สู่โรงแรมสุดหรู เปิดประตูต้อนรับโลกปัจจุบัน &nbsp;&nbsp; ผู้จัดการออนไลน์",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [
+    "river"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "ตร.ปากพนังเร่งล่าหนุ่มใหญ่ก่อเหตุข่มขู่ชาวบ้าน ก่อนขี่รถจักรยานยนต์พุ่งลงสระน้ำหลบหนี",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fcXlSVGluTW5FbDNkcDhZRmtGWGRfdXZna01URVFsd0JpZi1YS0ZwTDZhWHV6UG1iZlVMUS15TTVzWUdCcTZuR21yMkJ4SEE?oc=5",
+   "published": "2026-12-20T11:01:35.000Z",
+   "source": "www.topnews.co.th",
+   "summary": "ตร.ปากพนังเร่งล่าหนุ่มใหญ่ก่อเหตุข่มขู่ชาวบ้าน ก่อนขี่รถจักรยานยนต์พุ่งลงสระน้ำหลบหนี &nbsp;&nbsp; www.topnews.co.th",
+   "feed": "Google News: จอดรถหนีน้ำ",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "Jakarta Floodwaters Recede Within Four Hours, Governor Says",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYTUzY2Zka0FhbEdDV2tTMGZUMHZXbWhTTlcxSFp6QTdRRjVIOHlFN19WWkJVLVB1NW8tSHhURVFHZ19NNzFVanM0M3F0T01lSkhrZDkxZXJFQ3ZyVERuVXdPNTNVeW8zQ25nSzdYcVB1djJHQ0hBRHpiYldCaHJkWGVVSUgwQ3lTSjVXRUZpeXl2eXZPNFE?oc=5",
+   "published": "2026-12-20T09:27:00.000Z",
+   "source": "Tempo.co English",
+   "summary": "Jakarta Floodwaters Recede Within Four Hours, Governor Says &nbsp;&nbsp; Tempo.co English",
+   "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "เรือและเรือยนต์จำนวนมากแล่นข้ามแนวกั้นน้ำขึ้นน้ำลงอย่างไม่ระมัดระวัง ทำให้ตำรวจจราจรนครโฮจิมินห์ต้องออกคำเตือน",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVVUX3dUcy1tdmRJS3BTS0JMOHYxakF1UEFxRFc3N3c1SkdGYzdMUERDWlRFSzAwZ09rS2pDUk93U0t5VERfX2pmMHhRRlVBci01OUJXTW1wQThhYVdOVklEckR1elpwdHpfMmFvMThfVm1kcGpaOFdXS3RNOFIxMEtEM3BzUEtvQjdFQjRja3ZrWGlqUTlPTm94cUd2TzhtaGl4X1NsSzlBZDhjc3MwcGZqUUhDWk4zRnc?oc=5",
@@ -68,6 +136,46 @@
    "categories": [
     "weather"
    ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 2–5 องศาฯ ลมแรง ฝุ่นลดลง",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zbFBzbWJhZloxbEhGaXBpaTRUZDYzR3JrMklpNUJwajlPWkNKc3lDdnE3eVUwSDFINHp4Z0kzTU5DVVQyQzVVelNWOGx4bVcyS1pjaTRaRnc?oc=5",
+   "published": "2026-12-20T04:47:52.000Z",
+   "source": "มติชนออนไลน์",
+   "summary": "กรมอุตุฯ เตือน 20–24 ธ.ค. กทม.-ปริมณฑล อุณหภูมิลด 2–5 องศาฯ ลมแรง ฝุ่นลดลง &nbsp;&nbsp; มติชนออนไลน์",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "แมท ภีรนีย์ เดือด ! ฟาดรัฐบาลปมน้ำท่วมภาคใต้ ถามผู้นำ ทำอะไร-รออะไรอยู่ ? รูปที่ 9",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKRTBiRDQ0TU5ZQ2dIanA2UkExVFpsWno1OWpoSlVtUnBuTWZhYWlhTUVYNUJfQWd2UHNpeDFyOFpOQ1lJaEFPRDkycXFKcWVyRmx2djZJM1hkLTg?oc=5",
+   "published": "2026-12-20T04:45:16.000Z",
+   "source": "kapook.com",
+   "summary": "แมท ภีรนีย์ เดือด ! ฟาดรัฐบาลปมน้ำท่วมภาคใต้ ถามผู้นำ ทำอะไร-รออะไรอยู่ ? รูปที่ 9 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ดูให้รู้ Dohiru - Mega Project 100 ปีมีครั้งเดียว ชิบูยาเมืองที่น้ำจะไม่ท่วมอีก",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IQXVlUnJ6M2NLYmJ6YXBkU0tDWDQySWJWRDg5QkUxYlI3MWc0UDF2Vzg1MWdZVzhwQlpPMUdkeHFhR3l6YjJib2t3N0tWMzE0ck5SMTBlQ1ZzNl9XTGdvTnhHNmZlbE0?oc=5",
+   "published": "2026-12-20T04:00:00.000Z",
+   "source": "Thai PBS",
+   "summary": "ดูให้รู้ Dohiru - Mega Project 100 ปีมีครั้งเดียว ชิบูยาเมืองที่น้ำจะไม่ท่วมอีก &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [],
    "depthCm": null,
    "places": [],
    "bangkok": false
@@ -85,6 +193,48 @@
    "bangkok": true
   },
   {
+   "title": "เริ่มแล้ว! อากาศหนาวระลอกใหม่ อุตุฯ เตือนอุณหภูมิลดฮวบ 4-6 องศาฯ 20-24 ธ.ค.นี้ ขอประชาชนดูแลรักษาสุขภาพ เหตุสภาวะอากาศที่เปลี่ยนแปลงอย่างรวดเร็ว #อากาศหนาว #กรมอุตุ #อุณหภูมิลด อ่านข่าวต่อ https://fm91bkk.com/newsarticle/83949",
+   "link": "https://news.google.com/rss/articles/CBMihwdBVV95cUxOMFJrN0JPX3MwTUFXMnBnY29FbGh3ekRYejlyMlRXdkhNMHp5TXMxRlQ0c1V1WE8xZzBMbDB3SDFPcG5ETXNqMllPVFlOZmxZOUo0OXpuanZPOExRUUpyWURPNlhuR1Q1UEZYYTA1YW4zbHhRZ2VsYUVaaUZIRkFyZnhUSUlzcEVBaE5aMW9RZlM0UllZd1VaV2s0bHhGUXRKclBFcnl1M3VUcDV3b1lqRXB3YW9PQUM2UzUyaDF2R0JQNDZnMU5XZFlueUxxYVAxZ0lnal9BbER5MmRLTXpnbUhhUHpYUGk2a3czdi1ZRVdPeVNuc0NpWTk0aTA3Y1dFREpMX0p3ajBYRHpsSi11MGhWaEl5WmhoVWk5MGtjcDVvdVB0T3pRNjFRUXMtdk1aRmhGM3NkNnRpMnF1TnNpQWt0cXdwa29QVndnZXN6TXhZN2xVLU1NaGJQaC1lZUJuYjg3Zng4Q2pUR196amdfb19qYUFCcHo4WE9IemlNdm1PMVNCZUZ6eWU4Rmkzb0ZGdXdPQlg2WjZTRDVVcExZR1VtMkJTVWVpZHN3b1NPTEkyZGJYREtQdk5aMDd3X2ZBTkJoS2pEak1vWnlaR1BQQU8wdmdraXk2Y2U2TFpxVnl2cG84REZpU3FrUmVVMXpZdHgxbm52WFJxbkI4ZTlLYk1PbkFTOEN1TFVKVTItbXk4dDFlRENWODl5VFkycWlkNUdBRmpJNXpGZGJkMHhTTW9YVk9vQWQzRTNFY0tTVW1ROTh4VGdjRGVZQm5nVnpuUHpKSkZzdDRsMnVHcU9vWEgxdmlQLUk0Sm43WWpLMXFHaFp5RFlaQTk1UDdjSHhibU9FZG1aZlM4ZlVzWEpEZ2tsVnRkVjF2V0M4N2daSU1BMTVoNFVRODFHbnNtRngxRklPZHNhbWlfU09ic0x5RE5iYmw3MmN6N1F2eWNTR25qNEJjbHFnMzd6eldESWpEVVF5NXdUY2JacnhBal9yTWMzT2Y2bWt0TlhaVGVQTG9McU01X0V5cjZFVWw3bmdxTkpVSFJRaEd2aTVvMTRQUVB2Y1I2ZUF4YWYtal9uVkNlOXlkU2w2NU9aQ2JkZ3NWNEhMaVU3VV9Qc0hjSVNEQWhQdzM1Y0FGN1hBU3pJeDk0Z2ZNek9OSC1VTER4Wk5PU0Y2bEFPaGV6THVlNm10dmRvc3pkSDQ?oc=5",
+   "published": "2026-12-20T02:18:19.000Z",
+   "source": "Facebook",
+   "summary": "เริ่มแล้ว! อากาศหนาวระลอกใหม่ อุตุฯ เตือนอุณหภูมิลดฮวบ 4-6 องศาฯ 20-24 ธ.ค.นี้ ขอประชาชนดูแลรักษาสุขภาพ เหตุสภาวะอากาศที่เปลี่ยนแปลงอย่างรวดเร็ว #อากาศหนาว #กรมอุตุ #อุณหภูมิลด อ่านข่าวต่อ https://fm91bkk.com/newsarticle/83949 &nbsp;&nbsp; Facebook",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "\"สุขุมพันธุ์\" ร้องรัฐบาลสนับสนุนของบฯน้ำท่วมในกทม.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZDRXdS1PZTRFOXQ4VDFIOExlWU9pMUdYcERrRzVzbWFNR1RDRklCaHI1QUNMLUdaai1SellhTXVqYWFJQWNFLTFOaTYyemRtQWs3WDBwRHk?oc=5",
+   "published": "2026-12-20T01:56:29.000Z",
+   "source": "Thai PBS",
+   "summary": "\"สุขุมพันธุ์\" ร้องรัฐบาลสนับสนุนของบฯน้ำท่วมในกทม. &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "กรมอุตุนิยมวิทยา. . รายการอุตุนิยมวิทยารับใช้ประชาชน วันอาทิตย์ที่ 20 ธันวาคม 2569 เวลา 08.30 - 09.00 น. วิทยากร : สุรจิต จิตอารีย์รัตน์ ผู้ดำเนินรายการ : จิดาภา เพ็งสุข ผู้ควบคุมเสียง/ รับโทรศัพท์ : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ ควบคุม Facebook Live : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "link": "https://news.google.com/rss/articles/CBMi6gVBVV95cUxOTVlqYWNXUy01UURpM0dwNFJyTURmZDh3U0Y4bEY3VUh6cFpIdmg3dlhLdWV2SVhiZFJ4XzNRdmRJcXl5RnZQb2xVN0JnTmFHNXg4R1lSNzdmOXpRUnhXaHliTlI5ZUNmRURrckExdzNqZnZOcDdaeGR2QUxtbE9Da2xNcldZSmRDeDNldkhvb3dRaTJJRkkzckVmOUttTHlDTGotektfc0UycDF0bVZFaERyT2pxRElub1gzNmgwTWQ0Y2ZiQmtTc3RDdFdmQ014TmdGQjJQOUxwWUdhZ0VmbmE1OHlBZFk5cDNrLUdOSDgtSlJFWWE1YzlNdHRVelprUkJZMER3Z3p5UUJ5aUlPTG9ici11aXcwbWl0RVZDNzUtOWw5SVRpWmRicEV2TnNkMXhJNVRmUVZ5M3p6Q3M5bDhScE5ScVF5akJMNHptSkdMRUt0T25JRTlqTktMa0dXY0lOeFNidnRNaUdqakVYOXYxT3NaVVEwdTRhLW9PQnJCZVdpYTV2aE1qcHNvVnNQT2ZuTVV0RDA0Z1pzR2g2bGFLbG40YTM1WTVLRXg4Y29LRXcxSDZkUGdxeTJFOGIwVm91b1NtbnVRQmxxT1lhVUxuUTB1NFMwQXVvQnVXSExzNTREMzVoQXRLendnSWRRcy1OZEtIcDU2dEpvTmxYbXBwWXZJQnZmVkJEMzhybUZYSWl0MjhTUG00OU1OYjBtV1oxU2tXbWx1M1lwLV9xVDdBc2YwcTAxczl2WW1SSFFRUEZYSS1SZUlEOHVDRGZiTjFKVEhteHB2LWQ2NFJNcldZUks2bDVLSHpiRy1HS2NrV1l3Zm4ycmEyb3FjNXAwbzI5dWk0dVUwekJCaUluT01YUEFUQjBpbjc4ejNUTXFUMTA1WWNnZF9SNzB4MndWaWNhUWxtTVMxUDFMWXE3czBqUi1vWEFtSjhFX0xRNHI2dmZqMnZFNk1RYTB6TllTX1VTeGdTQThlUQ?oc=5",
+   "published": "2026-12-20T01:41:35.000Z",
+   "source": "Facebook",
+   "summary": "กรมอุตุนิยมวิทยา. . รายการอุตุนิยมวิทยารับใช้ประชาชน วันอาทิตย์ที่ 20 ธันวาคม 2569 เวลา 08.30 - 09.00 น. วิทยากร : สุรจิต จิตอารีย์รัตน์ ผู้ดำเนินรายการ : จิดาภา เพ็งสุข ผู้ควบคุมเสียง/ รับโทรศัพท์ : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ ควบคุม Facebook Live : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ #กรมอุตุน",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "อากาศหนาวเย็นมาแน่ อุตุฯ เตือนฉบับ 8 หลายพื้นที่มีฝน กทม.-ปริมณฑล อุณหภูมิลด 2-5 องศา",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTN0E1a2pOUXc4MzVUaW5rWlA1WnAzV3ZYMm5lRVM5akwwUkZGZDFxdEpiOG94T3lraVl3aHdENU51MThuenBSblRpT3ZLcnpJcWNydmVkd2E?oc=5",
    "published": "2026-12-20T01:08:36.000Z",
@@ -99,11 +249,11 @@
    "bangkok": true
   },
   {
-   "title": "แผนรับมือน้ำ ‘ไทย-เทศ’ (10)",
+   "title": "แผนรับมือน้ำ 'ไทย-เทศ' (10) - มติชนสุดสัปดาห์",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwNFFzSjMzeFo3VTUzWUhSVWNNTlRVdzFDVHQ0QnpnajQ2eTBRZ05wZGZUUkRieXVSdHNOYy02NVVjS1d1Q29NNUpYWmYydTVZNHh1YnE0My14UnNKTzM0ZzZsdmpoMXh5bmJMSHNmM1llNjVvVmNF?oc=5",
    "published": "2026-12-19T23:28:14.000Z",
    "source": "มติชนออนไลน์",
-   "summary": "แผนรับมือน้ำ ‘ไทย-เทศ’ (10) &nbsp;&nbsp; มติชนออนไลน์",
+   "summary": "แผนรับมือน้ำ 'ไทย-เทศ' (10) - มติชนสุดสัปดาห์ &nbsp;&nbsp; มติชนออนไลน์",
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [],
    "depthCm": null,
@@ -151,6 +301,18 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "กรุงเทพธุรกิจ. . ข้อมูลดาวเทียมล่าสุดเผยภาพที่น่ากังวลว่า อาร์กติกไม่ได้เต็มไปด้วยพื้นที่สีขาวของน้ำแข็งอีกต่อไป แต่ “พื้นที่สีเขียว” กำลังขยายตัวเพิ่มขึ้นอย่างที่ไม่เคยเป็นมาก่อน ท่ามกลางอุณหภูมิที่พุ่งสูงขึ้นจนนำไปสู่ “วงจรอุบาทว์ของสภาพอากาศโลก” . Announcer | Thananan Yoktham Editor | Parama Tangjarukij . #อาร์กติก #ภาวะโลกร้อน #สิ่งแวดล้อม #กรุงเทพธุรกิจNEWS #กรุงเทพธุรกิจ #InsightforOpportunities",
+   "link": "https://news.google.com/rss/articles/CBMi8gZBVV95cUxOWENhR0NRNkhrUV9Ld0l1b2M5ZFR6VTFjRmZUaEs1MmhQUTdpZ0FjOHZsTGVHUWtYR3pQODdOZWpiLXM1eE1QTWNQMHdhRHB5OWxEdXRlcHdULW1BV0ZuNHJmTkhIQ2tfM25PN2hELXQzcGJFOGtkcUdvbERoSC1OalZoZS1aT0cyUm42TkpsVzNnSVVTUUpPMkNKc1VxaDNuVHNUbllTbWZNZUdFeVI4TU44UFFjME9JMURJYW1OaUNrMHNZX0s4emxFREVTSXlwN2t2NXNuNGFRMUhaSXk4N1VJWHlnRENtREpobEJZcUFLSDNnZzVSSVJMY2lxclhRZzFSRnlnRllUVmF5R0ttUW5EY1pzQ2NjY0t6akpuc3hudzFMXzZoRm5ZU01iNWplc0tiWEQxUzZfZWRaLXNsZHhLRV9jZjFBYW0tMTBxNU5kaExqQ2NDeWJhUzlmNFZNWi1wX1FocWtaelFsaHFsMWV5VDMyRThMZ29NSUE1dWdoM3ZXZ3gyMDB5TDQ0VFhCbUVid1VKeEVFbEFNWXBXMTN0RVJoYmxuajBqdXMtRlB3aU83SHoyZnlLYnNEX2tGbGJ5MGZWOEhaeW1tcm04VkliWTFjekg5SFRfMmhIcGFMM2JxbktFREVtd0JqUnNLdTFyYW9TQVFMYUVEZGVlWkVEaEVvRUZFWE04VnBtWG1FWnNTYVJaTVdROC1laDZ3QlI2eGpLeXVCTk9OMTktVzJhNWlyOU9kSWM1S0ZRaEJJd0FMcXpnTngzTnJPMFlSZEpaeUNkWUdDUk1tdzhJZHRDSDNYV21kTXdwQ2Z2SVYxdmxWTk9kbjhQaXNKdUxHRkpiTThiVUJoZjhhN3FsVEUxVGFGVnFRdFlVODBITXdQSEhSRmpuOXZsOHdMZ3JjV0xzZUlzZkYwbGlNUEtBTUwwVUl0dkRkMmhMenQ4U3ZGR2hiSjlLZ0YxX2k2NFBSTTlxYi1UZEJsaURNdzd0ZEFtbzctNjdQbkhLWDFtU2dBcl85N2hsSHppUjJUQ2tmTHRIR2hhbC1oVGNaNDZmWm1Ddk9tckpUaGlrMGFYeU5vZ2c0dGszbnZubV9SNFptTEZVV3RGMFNrSmNCeTJtSHcxUzByUlBHbG9XdUhybVktN2VKSGE5aTdESEpDa1RvdXc?oc=5",
+   "published": "2026-12-19T17:25:51.000Z",
+   "source": "Facebook",
+   "summary": "กรุงเทพธุรกิจ. . ข้อมูลดาวเทียมล่าสุดเผยภาพที่น่ากังวลว่า อาร์กติกไม่ได้เต็มไปด้วยพื้นที่สีขาวของน้ำแข็งอีกต่อไป แต่ “พื้นที่สีเขียว” กำลังขยายตัวเพิ่มขึ้นอย่างที่ไม่เคยเป็นมาก่อน ท่ามกลางอุณหภูมิที่พุ่งสูงขึ้นจนนำไปสู่ “วงจรอุบาทว์ของสภาพอากาศโลก” . Announcer | Thananan Yoktham Editor | Parama Tang",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
   },
   {
    "title": "ปัญหาบ้านเช่าเพิ่งจบ ! นุ๊ก สุทธิดา เครียดอีก นิติฯ ทำน้ำท่วมคอนโดหรู ข้าวของพัง รูปที่ 6",
@@ -260,6 +422,20 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "\"พล.ต.อ.สำราญฯ\" ลงพื้นที่เปิดโรงครัวพระราชทานช่วยประชาชนประสบภัยน้ำท่วม กทม.",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JQ3ZNMlJNdTJvdTB6UjU1WVlMNFh3dWFUckE1LWNrS2RpVXJ3T0RFQXlLRW5PdnMzSXhWSmt0a2hWYjY4RjZveVFYb1FDSmN3MS1Mckxn?oc=5",
+   "published": "2026-12-19T06:29:29.000Z",
+   "source": "COP'S Magazine",
+   "summary": "\"พล.ต.อ.สำราญฯ\" ลงพื้นที่เปิดโรงครัวพระราชทานช่วยประชาชนประสบภัยน้ำท่วม กทม. &nbsp;&nbsp; COP'S Magazine",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
   },
   {
    "title": "\"กสทช.\" พร้อม รับมือระบบสื่อสารช่วงน้ำท่วมได้แน่นอน",
@@ -2226,20 +2402,6 @@
    "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [
     "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "Hyderabad startup develops street-level flood forecasting and early warning system",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUzhMakZJS1JYSXRpclNyOWJtUm90ZHZzaFRsMWJVUkVPZXhMUFFMa2RacUFBMkgwc0hwdUpfaU1Rc3piUmNES3I5T0ZEX3BXNWhnMWd0UEx2ejlDem5NWHNtUUdyU1l0U3pZencwYkoxMWRIenVPY0xKVGxoLUpRS0J1VHh4TEk2OEI4YTNfdGo3Z28xdm9PUWZQWEhEZzJiaVNnX3B6cEtCTERvTGtlUThBX3ZjcmE0UHdEUUxSZ0I4d0s2Q2c3dFZ2bDZfTEZDZklxSHBKaDJiUU1TZkZNeHkyQdIB6gFBVV95cUxNV195ZS1oTGFjaXpHTlBJZVJTREtRczBrN2dfVE50NUh5Q0tCQm1NRzUxQk0xX1NGdUtZYWVaeklfN2tpRnZNOEVVNEMxZ0gyOWxCSjZhWl9hV1Q5ZDhPSUMzVEp1ZmhaR20wRF8tMHdpcnhycllRWFZ3OHZPZ1VVYm1fUFlvQmZfMThlbXFVaGh0NlNaM3ZRU1YzOG0xWVFkblJuakt5bXJmajl0WENJcnhDdnl4bGNWR2g2angxSDlFUVlyLUNZcFlaSmtiTVloN3B2aFlkdUJmcWlBSGUwZVRtRm5Qd19PcGc?oc=5",
-   "published": "2026-12-13T14:27:45.000Z",
-   "source": "The Hindu",
-   "summary": "Hyderabad startup develops street-level flood forecasting and early warning system &nbsp;&nbsp; The Hindu",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood"
    ],
    "depthCm": null,
    "places": [],
