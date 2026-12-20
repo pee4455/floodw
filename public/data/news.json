@@ -1,55 +1,55 @@
 {
- "generatedAt": "2026-12-20T06:04:23.456Z",
+ "generatedAt": "2026-12-20T11:58:59.230Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "ok": true,
-   "count": 15
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "ok": true,
-   "count": 25
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "ok": true,
-   "count": 5
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "Google News (EN): Bangkok flood",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "feed": "จส.100",
@@ -2238,106 +2238,6 @@
    "source": "The Hindu",
    "summary": "Hyderabad startup develops street-level flood forecasting and early warning system &nbsp;&nbsp; The Hindu",
    "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "\"พล.ต.อ.สำราญฯ\" ลงพื้นที่เปิดโรงครัวพระราชทานช่วยประชาชนประสบภัยน้ำท่วม กทม.",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JQ3ZNMlJNdTJvdTB6UjU1WVlMNFh3dWFUckE1LWNrS2RpVXJ3T0RFQXlLRW5PdnMzSXhWSmt0a2hWYjY4RjZveVFYb1FDSmN3MS1Mckxn?oc=5",
-   "published": "2026-12-13T11:33:29.000Z",
-   "source": "COP'S Magazine",
-   "summary": "\"พล.ต.อ.สำราญฯ\" ลงพื้นที่เปิดโรงครัวพระราชทานช่วยประชาชนประสบภัยน้ำท่วม กทม. &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "พล.ต.อ.สำราญ ลุยน้ำท่วมเคหะร่มเกล้า ลาดกระบัง แจกข้าว 4,000 กล่อง พร้อมตั้งโรงพัก สน.ร่มเกล้า เป็นศูนย์พักพิง",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kSzh5VHU4c0hPTmVJLVotWERNTndfSlV3REZOdERxQmxCSjNXZUg2cTRndW04bDlWLVRIellmWkxhM2otZ3A1QUxDd05SRGtZTmtOb1lB?oc=5",
-   "published": "2026-12-13T11:33:29.000Z",
-   "source": "COP'S Magazine",
-   "summary": "พล.ต.อ.สำราญ ลุยน้ำท่วมเคหะร่มเกล้า ลาดกระบัง แจกข้าว 4,000 กล่อง พร้อมตั้งโรงพัก สน.ร่มเกล้า เป็นศูนย์พักพิง &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "flood",
-    "help"
-   ],
-   "depthCm": null,
-   "places": [
-    {
-     "name": "ถ.ร่มเกล้า",
-     "lat": 13.78,
-     "lon": 100.73,
-     "kind": "landmark",
-     "outside": false
-    },
-    {
-     "name": "ลาดกระบัง",
-     "lat": 13.722,
-     "lon": 100.76,
-     "kind": "district",
-     "outside": false
-    }
-   ],
-   "bangkok": true
-  },
-  {
-   "title": "ผกก.สน.มักกะสัน นำทีมลุยน้ำเร่งเคลียร์รถกีดขวาง เปิดช่องทางจราจร เผยสถานการณ์เริ่มคลี่คลายระดับน้ำลดลง",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Nb1pXMk9NaWJZVFhTRUNadDhlOVAzZmY2NVhUWGxKV2NvOUxlb2U1WjgwbGtJNnpBVl9DNDRYUXFjZWlVSmpsN0NGQmI2NHA5bTZwS0Nn?oc=5",
-   "published": "2026-12-13T11:33:29.000Z",
-   "source": "COP'S Magazine",
-   "summary": "ผกก.สน.มักกะสัน นำทีมลุยน้ำเร่งเคลียร์รถกีดขวาง เปิดช่องทางจราจร เผยสถานการณ์เริ่มคลี่คลายระดับน้ำลดลง &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "river"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "พยากรณ์อากาศ 13 ธ.ค. 69 เตือนใต้ฝนหนัก กรุงเทพฯ เฝ้าระวังฝุ่น PM2.5",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zX2hhVzQwa0ZqR2dFbDZPb1Y1dVhfUlJBZjc0NXY3a3hEUE1VTXdxODdsbDBzNGRCMGItLTBNd0l5cG1SLUNnNEpHQ3BZc3dGeThoNkxOWU42eGJCclNJcmZsdjBaaXJzeUw0WTJn?oc=5",
-   "published": "2026-12-13T11:29:00.000Z",
-   "source": "Head Topics",
-   "summary": "พยากรณ์อากาศ 13 ธ.ค. 69 เตือนใต้ฝนหนัก กรุงเทพฯ เฝ้าระวังฝุ่น PM2.5 &nbsp;&nbsp; Head Topics",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "รมช.ภัทรพงศ์ ลงพื้นที่นครสวรรค์-พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน ชูประชาชนมีส่วนร่วมพัฒนาพื้นที่",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWDdXN1hnYmJyQXNCUGlzVXYzanlDaTN1ZXJuMkVsMERJRGxSRWc3dTg1dmNTdEpJcjM4MTlkdFV2MnhzUUUyUGt2VQ?oc=5",
-   "published": "2026-12-13T11:11:56.000Z",
-   "source": "ภูมิใจ ไทย",
-   "summary": "รมช.ภัทรพงศ์ ลงพื้นที่นครสวรรค์-พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน ชูประชาชนมีส่วนร่วมพัฒนาพื้นที่ &nbsp;&nbsp; ภูมิใจ ไทย",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "“ภัทรพงศ์” ลงพื้นที่นครสวรรค์ - พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน มุ่งส่งเสริมการมีส่วนร่วมของประชาชนในโครงการทางหลวง สอดรับกับความต้องการของคนพื้นที่ | สวพ.FM91",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Kei01WWlZUS1pN1BGZUNiYmt4XzFqS1lTaFVoanVhQjd1RDJtR0JMb0E4Vm85NlFmTU96VDJsbTg5ZGlSYTFrZFp3YW1DQ3d4TUNqZERzQVVqMzJCRGdKSUZYSEgwQUwxMEdKaUgzQ3dDdw?oc=5",
-   "published": "2026-12-13T08:00:00.000Z",
-   "source": "LINE TODAY",
-   "summary": "“ภัทรพงศ์” ลงพื้นที่นครสวรรค์ - พิจิตร เดินหน้าแก้ปัญหาเส้นทางคมนาคมและน้ำท่วมอย่างยั่งยืน มุ่งส่งเสริมการมีส่วนร่วมของประชาชนในโครงการทางหลวง สอดรับกับความต้องการของคนพื้นที่ | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood"
    ],
