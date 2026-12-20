@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-20T17:10:25.255Z",
+ "generatedAt": "2026-12-20T20:41:08.683Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 13
+   "count": 16
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
@@ -19,7 +19,7 @@
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 24
+   "count": 23
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
@@ -34,12 +34,12 @@
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 24
+   "count": 25
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
@@ -53,10 +53,23 @@
   },
   {
    "feed": "จส.100",
-   "ok": false
+   "ok": true,
+   "count": 2
   }
  ],
  "items": [
+  {
+   "title": "แผนรับมือน้ำ 'ไทย-เทศ' (10) - มติชนสุดสัปดาห์",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwNFFzSjMzeFo3VTUzWUhSVWNNTlRVdzFDVHQ0QnpnajQ2eTBRZ05wZGZUUkRieXVSdHNOYy02NVVjS1d1Q29NNUpYWmYydTVZNHh1YnE0My14UnNKTzM0ZzZsdmpoMXh5bmJMSHNmM1llNjVvVmNF?oc=5",
+   "published": "2026-12-20T18:48:13.000Z",
+   "source": "มติชนออนไลน์",
+   "summary": "แผนรับมือน้ำ 'ไทย-เทศ' (10) - มติชนสุดสัปดาห์ &nbsp;&nbsp; มติชนออนไลน์",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อนล่าสุด",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNGZxdUtuZFhtbmxyNEdIaGVNQ2JrcXByR3dzc2gzczBzaDRIeHFZQUdiWGVoMmdpR2tqQVRvVElVZDBXNWdvbDNWMmJIaWlkd05uLVZCaU5wdjNILUFfTnNHTEVlUQ?oc=5",
@@ -119,6 +132,34 @@
    "source": "Tempo.co English",
    "summary": "Jakarta Floodwaters Recede Within Four Hours, Governor Says &nbsp;&nbsp; Tempo.co English",
    "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ไผ่ พาทิศ รีวิวน้ำท่วมสุดแหวก ซูมดูบนถนน จะเจออะไร เป็นไวรัลคืนเดียว 2 ล้านวิว รูปที่ 7",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95ekY0cndSNmUweGF3X3JlajhaemlXMHY5T19RbGhIM014UzhJS1B2WFUycmhsTThPX0tRdFhfRWZBdnBMQUpNdl82amY3Q1hVUnhqVGJWU1g1UQ?oc=5",
+   "published": "2026-12-20T07:47:25.000Z",
+   "source": "kapook.com",
+   "summary": "ไผ่ พาทิศ รีวิวน้ำท่วมสุดแหวก ซูมดูบนถนน จะเจออะไร เป็นไวรัลคืนเดียว 2 ล้านวิว รูปที่ 7 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ริท เรืองฤทธิ์ เล่าเหตุการณ์ น้ำท่วมบ้านร้อยเอ็ด จนที่บ้านไม่ได้นอน ทยอยเก็บของออก รูปที่ 6",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tTTVLYmNtaE1aWG5JRENsaHVVSV9NbzZUNEIyT2Fkd3ZXOS0ydDJQUV90Tjh6Z1kwWkFWSER3YkMxSjRPVmp0SmtDbEU5amoxM1EzOEVJY2RlQQ?oc=5",
+   "published": "2026-12-20T06:31:46.000Z",
+   "source": "kapook.com",
+   "summary": "ริท เรืองฤทธิ์ เล่าเหตุการณ์ น้ำท่วมบ้านร้อยเอ็ด จนที่บ้านไม่ได้นอน ทยอยเก็บของออก รูปที่ 6 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "flood"
    ],
@@ -207,6 +248,20 @@
    "bangkok": false
   },
   {
+   "title": "อุตุฯ เตือน 26-28 เม.ย. ระวังพายุฤดูร้อน เริ่มภาคอีสานก่อน",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YY2UtR25RaEVFRnNtdTQzdUl1bGdoeFp6OFdadW1tUHo3U3N1Z1BBX3V5VTdsN3ROczZQYVZ0YUFQVXJSS29Db2dmOFZXdXhtZ3JwU29iNA?oc=5",
+   "published": "2026-12-20T01:56:29.000Z",
+   "source": "Thai PBS",
+   "summary": "อุตุฯ เตือน 26-28 เม.ย. ระวังพายุฤดูร้อน เริ่มภาคอีสานก่อน &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "\"สุขุมพันธุ์\" ร้องรัฐบาลสนับสนุนของบฯน้ำท่วมในกทม.",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UZDRXdS1PZTRFOXQ4VDFIOExlWU9pMUdYcERrRzVzbWFNR1RDRklCaHI1QUNMLUdaai1SellhTXVqYWFJQWNFLTFOaTYyemRtQWs3WDBwRHk?oc=5",
    "published": "2026-12-20T01:56:29.000Z",
@@ -249,18 +304,6 @@
    "bangkok": true
   },
   {
-   "title": "แผนรับมือน้ำ 'ไทย-เทศ' (10) - มติชนสุดสัปดาห์",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwNFFzSjMzeFo3VTUzWUhSVWNNTlRVdzFDVHQ0QnpnajQ2eTBRZ05wZGZUUkRieXVSdHNOYy02NVVjS1d1Q29NNUpYWmYydTVZNHh1YnE0My14UnNKTzM0ZzZsdmpoMXh5bmJMSHNmM1llNjVvVmNF?oc=5",
-   "published": "2026-12-19T23:28:14.000Z",
-   "source": "มติชนออนไลน์",
-   "summary": "แผนรับมือน้ำ 'ไทย-เทศ' (10) - มติชนสุดสัปดาห์ &nbsp;&nbsp; มติชนออนไลน์",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
    "title": "ประมวลสถานการณ์น้ำท่วมหาดใหญ่ หลังน้ำเริ่มลดลงแล้ว รูปที่ 16",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GQ29hSGhlalVza3Z2bkNjMldhWi03MVhIUWFmVEkySEhBNjhHYUx6U3FjSGRtLXlPRlpvbnVnWnh1T3dmd3JmVlZRaVhpZmxZMVVLLUh3TGhUdTNXd3c?oc=5",
    "published": "2026-12-19T23:03:33.000Z",
@@ -289,12 +332,40 @@
    "bangkok": false
   },
   {
+   "title": "ความคิดเห็น ตั๊ก มยุรา เผยสภาพบ้านหลังน้ำท่วมขัง ประตูรีโมตพังจนออกจากบ้านไม่ได้",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrdVNfM0JhTVdhclp3UzdVVm9wY0dHLXNmOVBXdkdhbGstazhobnJPUkx4YlFia2dQeFRoYjgzamNfVTNubmhLMi1aVEZJWlQt?oc=5",
+   "published": "2026-12-19T21:34:31.000Z",
+   "source": "kapook.com",
+   "summary": "ความคิดเห็น ตั๊ก มยุรา เผยสภาพบ้านหลังน้ำท่วมขัง ประตูรีโมตพังจนออกจากบ้านไม่ได้ &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "น้ำท่วมบ้านณเดชน์ คูกิมิยะ ที่ขอนแก่น แฟน ๆ แห่ส่งกำลังใจ รูปที่ 6",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9BTGN3UmNNSmY0c090V005dU5Rd0FfRXZkX3hrSWVTVko3TkVOLXVzVmlRWWhhWVVVdTJfNlZEOWttM0Y1ajl6VDNEd2pqa0d4aDFDMldzelhULVk?oc=5",
    "published": "2026-12-19T20:37:20.000Z",
    "source": "kapook.com",
    "summary": "น้ำท่วมบ้านณเดชน์ คูกิมิยะ ที่ขอนแก่น แฟน ๆ แห่ส่งกำลังใจ รูปที่ 6 &nbsp;&nbsp; kapook.com",
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ต้อม ณหทัย น้ำท่วมบ้านอยุธยา สูงระดับอก สุดช้ำ.. บ้านเรือหรูหลักล้าน ล่มไปต่อหน้า รูปที่ 7",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1anBtdGd4Q3FYNFBremJKc2xOSlBVdGR4X3E5anlFSk9FUmdjTHcwS3BKNGZubExWUko4SGIzX0lObk5JWkdEaTNfX2gzeTlRNmszdlZsUEVYQQ?oc=5",
+   "published": "2026-12-19T19:12:37.000Z",
+   "source": "kapook.com",
+   "summary": "ต้อม ณหทัย น้ำท่วมบ้านอยุธยา สูงระดับอก สุดช้ำ.. บ้านเรือหรูหลักล้าน ล่มไปต่อหน้า รูปที่ 7 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "flood"
    ],
@@ -338,6 +409,20 @@
    "categories": [
     "flood",
     "help"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "คาร่า พลสิทธิ์ ขอบ่นน้ำท่วมหน้าบ้านไม่ลดสักที ปีก่อนก็ท่วมแต่ลดเร็ว เซ็งเกือบทำเสียงาน รูปที่ 7",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtV056YU9FaHctVGsxYk5teVlkcVJtdjYxOC1QdHRmVHB2NFNjYTNyaWdyanQzd2JMeXFONkxxejFxVXFwTTMwajc1andBVGtDNnhwSGRSOGVfZw?oc=5",
+   "published": "2026-12-19T12:33:54.000Z",
+   "source": "kapook.com",
+   "summary": "คาร่า พลสิทธิ์ ขอบ่นน้ำท่วมหน้าบ้านไม่ลดสักที ปีก่อนก็ท่วมแต่ลดเร็ว เซ็งเกือบทำเสียงาน รูปที่ 7 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
    ],
    "depthCm": null,
    "places": [],
@@ -394,34 +479,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
-  },
-  {
-   "title": "ต้อม ณหทัย น้ำท่วมบ้านอยุธยา สูงระดับอก สุดช้ำ.. บ้านเรือหรูหลักล้าน ล่มไปต่อหน้า รูปที่ 9",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YZGg5bGpNNy0wWGZMZGoyMDBON3hlMzlST0xCVWx3UzQxSjkwZThfTDJuR2kwd0k4c3hQVThSMTlHQXpJeWRkVXV4SHM3eDBXZWFfVVpkckhUZw?oc=5",
-   "published": "2026-12-19T09:38:18.000Z",
-   "source": "kapook.com",
-   "summary": "ต้อม ณหทัย น้ำท่วมบ้านอยุธยา สูงระดับอก สุดช้ำ.. บ้านเรือหรูหลักล้าน ล่มไปต่อหน้า รูปที่ 9 &nbsp;&nbsp; kapook.com",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ไผ่ พาทิศ รีวิวน้ำท่วมสุดแหวก ซูมดูบนถนน จะเจออะไร เป็นไวรัลคืนเดียว 2 ล้านวิว รูปที่ 8",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpRjJDUHA2NTZMaHpEdXJvSFhlYzRnWUtFcTltRUhydUU0czNfZmx5dWJlZWw5T0hWbW11bmVnVGJEYVR6WGtiSy1DdnMwOVIydGpMQ3R5RDM1Zw?oc=5",
-   "published": "2026-12-19T07:47:08.000Z",
-   "source": "kapook.com",
-   "summary": "ไผ่ พาทิศ รีวิวน้ำท่วมสุดแหวก ซูมดูบนถนน จะเจออะไร เป็นไวรัลคืนเดียว 2 ล้านวิว รูปที่ 8 &nbsp;&nbsp; kapook.com",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
   },
   {
    "title": "\"พล.ต.อ.สำราญฯ\" ลงพื้นที่เปิดโรงครัวพระราชทานช่วยประชาชนประสบภัยน้ำท่วม กทม.",
@@ -918,7 +975,7 @@
    "published": "2026-12-18T03:28:03.000Z",
    "source": "Thai PBS",
    "summary": "สุวรรณภูมิเปิดจอดรถฟรี 4 วัน โซน C รับปีใหม่ 2570 31 ธ.ค.69 - 3 ม.ค.70 &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [
     "parking"
    ],
@@ -2392,20 +2449,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
-  },
-  {
-   "title": "กรมอุตุนิยมวิทยาเตือนฝนฟ้าคะนองทั่วไทย 17-19 ธ.ค. 69 ภาคใต้ฝนหนัก",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrUmRZUVg2N0psZmxicjZ3VHNSOTU1SDJGWnNYUmNYTmZSNmZBSUszdU9UZlNzNXlFVUFmZGRpbnFkd1BsMndndXBVN25vd0U1a3FkOF9IMHQ1NWhRS00wZlJTamdaSVFqSG9rU0l3?oc=5",
-   "published": "2026-12-13T17:39:00.000Z",
-   "source": "Head Topics",
-   "summary": "กรมอุตุนิยมวิทยาเตือนฝนฟ้าคะนองทั่วไทย 17-19 ธ.ค. 69 ภาคใต้ฝนหนัก &nbsp;&nbsp; Head Topics",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
   },
   {
    "title": "น้ำมันขึ้นเล็กน้อย! ซาอุลดกำลังการผลิต-ทองร่วงต่อเนื่อง",
