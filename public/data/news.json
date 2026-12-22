@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T18:12:04.310Z",
+ "generatedAt": "2026-12-22T23:29:04.299Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
@@ -9,42 +9,42 @@
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
-   "ok": true,
-   "count": 8
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 16
+   "count": 17
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
    "ok": true,
-   "count": 1
+   "count": 3
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 32
+   "count": 33
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "feed": "Google News (EN): Bangkok flood",
@@ -58,6 +58,20 @@
   }
  ],
  "items": [
+  {
+   "title": "นครโฮจิมินห์กำลังศึกษาความเป็นไปได้ในการสร้างคอมเพล็กซ์ที่จอดรถใต้ดินและพื้นที่เชิงพาณิชย์ที่สวนสาธารณะเลอ วัน ตัม",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOVVKT1I4WjZOUEtzSFd6ZnZkNDlRS0RLQjNOVVFIam1YTm5NRVZDYlJtaFRXRHNKd1RvOHZqdUJ1Yk1EbGgxOGJ4TWw2QkdKM2tBaWVTUWJBS1Y5bmpSS3R6YkdKNDRZdzJTSWRtbkRPc0h1M2VGbERpbmZtMllCXzJKdjhUMnE0QVFjdFVubTNBUUdVd25hZ1NWdFdwQ3FTcTdF?oc=5",
+   "published": "2026-12-22T17:20:51.000Z",
+   "source": "Vietnam.vn",
+   "summary": "นครโฮจิมินห์กำลังศึกษาความเป็นไปได้ในการสร้างคอมเพล็กซ์ที่จอดรถใต้ดินและพื้นที่เชิงพาณิชย์ที่สวนสาธารณะเลอ วัน ตัม &nbsp;&nbsp; Vietnam.vn",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "parking"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNjU2emZ4ZXR3V1phUFc4dkVPa0N1Vk9mZF90U0hHcFFkbkRzUHUzQVlVMXRJRGU1RlROWkVYUFRWMDFQUmg1SWVGZEpISXF1c29XZXRORXQwQQ?oc=5",
@@ -115,6 +129,34 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "พลัส พร็อพเพอร์ตี้ คว้ารางวัลระดับภูมิภาค รับมือวิกฤตน้ำท่วมหาดใหญ่ ย้ำภารกิจ “ไม่ทิ้งใครไว้ข้างหลัง”",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tVUt0cXlmOHVCbFdLUlEwZ25rSEp4dzItRF9KTUxCamV4TlRxVkN3NnpBVlRFOWFRRnV6N2E5SGtDODZVTmRuV3E4VF9veHlMUDdxeGRn?oc=5",
+   "published": "2026-12-22T11:11:26.000Z",
+   "source": "LINE TODAY",
+   "summary": "พลัส พร็อพเพอร์ตี้ คว้ารางวัลระดับภูมิภาค รับมือวิกฤตน้ำท่วมหาดใหญ่ ย้ำภารกิจ “ไม่ทิ้งใครไว้ข้างหลัง” &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "กรมอุตุฯ เตือนอากาศหนาว อ่าวไทยคลื่นสูง 22-24 ธ.ค. 69",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VWEN2MVAzYU5KUVNvODMya0o2U29DT21KTzRKV2ZJeW9xcmFmR1RDbF9keE5ja1hBMjZyWnNCakZDQnBmMmlxQmNzNWhtWmZXZkNVb3l2OA?oc=5",
+   "published": "2026-12-22T11:11:24.000Z",
+   "source": "สยามนิวส์",
+   "summary": "กรมอุตุฯ เตือนอากาศหนาว อ่าวไทยคลื่นสูง 22-24 ธ.ค. 69 &nbsp;&nbsp; สยามนิวส์",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "กรมอุตุฯ ประกาศฉบับที่ 13 อากาศหนาว อ่าวไทยคลื่นสูง 22-24 ธ.ค. 69",
@@ -228,7 +270,7 @@
    "published": "2026-12-22T02:40:00.000Z",
    "source": "Thairath.co.th",
    "summary": "ปภ. เตือน 6 จังหวัดภาคกลาง-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 23 ธ.ค. 69 – 1 ม.ค. 70 &nbsp;&nbsp; Thairath.co.th",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "categories": [
     "river",
     "weather"
@@ -273,6 +315,20 @@
    "summary": "",
    "feed": "จส.100",
    "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "น้ำใจงาม... เบลล่า ช่วยน้ำท่วมภาคใต้ 1 ล้าน ผจก. เล่าโมเมนต์วันโอน เพิ่งรู้ยอด จากพี่บุ๋ม รูปที่ 7",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XRzJIUWh1ZDFYVnctazdacTg5QlpsbXVJUDlaT1BLaU9EeEJUWlU2M2M0YXN2Sl9ySXV5d3ZJcXkxZHE2QUxIa09ud0dUSmE2UGNwb2NaUldkUTQ?oc=5",
+   "published": "2026-12-21T18:42:18.000Z",
+   "source": "kapook.com",
+   "summary": "น้ำใจงาม... เบลล่า ช่วยน้ำท่วมภาคใต้ 1 ล้าน ผจก. เล่าโมเมนต์วันโอน เพิ่งรู้ยอด จากพี่บุ๋ม รูปที่ 7 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
    "depthCm": null,
    "places": [],
    "bangkok": false
@@ -1103,6 +1159,20 @@
    "published": "2026-12-20T01:56:29.000Z",
    "source": "Thai PBS",
    "summary": "อุตุฯ เตือน 26-28 เม.ย. ระวังพายุฤดูร้อน เริ่มภาคอีสานก่อน &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "“กรมอุตุฯ” ประกาศฉบับที่ 8 เผยไทยตอนบนอากาศหนาวเย็น เตือนฝนฟ้าคะนองบางแห่ง 20-24 ธ.ค. ระวังลมแรง คลื่นสูงกว่า 3 เมตร",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XWnFDR2hDcHFGd0FrdS1wWm1ONktLajVpT0ZBY2N3SkhRSjR1a3ZnQjBTTEVIUXItMnB1UTNzM2FKY1JRTFhZb2h5VUljZkE?oc=5",
+   "published": "2026-12-20T01:52:32.000Z",
+   "source": "www.topnews.co.th",
+   "summary": "“กรมอุตุฯ” ประกาศฉบับที่ 8 เผยไทยตอนบนอากาศหนาวเย็น เตือนฝนฟ้าคะนองบางแห่ง 20-24 ธ.ค. ระวังลมแรง คลื่นสูงกว่า 3 เมตร &nbsp;&nbsp; www.topnews.co.th",
    "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [
     "weather"
