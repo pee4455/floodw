@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-24T17:38:19.826Z",
+ "generatedAt": "2026-12-24T22:44:05.794Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 18
+   "count": 19
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -19,22 +19,22 @@
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 17
+   "count": 19
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
@@ -49,15 +49,27 @@
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "feed": "จส.100",
    "ok": true,
-   "count": 5
+   "count": 4
   }
  ],
  "items": [
+  {
+   "title": "กปน. แจ้งหยุดจ่ายน้ำ-น้ำไหลอ่อน 25–27 ธ.ค. 69 เช็กเวลาก่อนสำรองน้ำ",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zc1FrX1VVbDZyTWFhbXRiWFBhWGhhOE1yaWVQdUkwVXcwbTU3YXR2RjVmYzlrSHBCUm9BcWVldUZyZmJfeFhKd1pBdmtrQXZrVFhBUm0wOXd5Szky?oc=5",
+   "published": "2026-12-24T20:00:00.000Z",
+   "source": "thansettakij",
+   "summary": "กปน. แจ้งหยุดจ่ายน้ำ-น้ำไหลอ่อน 25–27 ธ.ค. 69 เช็กเวลาก่อนสำรองน้ำ &nbsp;&nbsp; thansettakij",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "สภาพอากาศวันนี้ -30 ธ.ค.กรมอุตุฯเตือนไทย รับมือหนาว อุณหภูมิลดฮวบ 3-8 องศา",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zaHRMQmVPd2NFX1BNUVZvcVlYUkc4b09UV2pKY3NGLTNyaGVobUpMRnRDWkt2aVZlalJ0REVXN1IxV3hXVjZuSFNrQnVpWkhDOGZSTVZMeFJTNUR6?oc=5",
@@ -101,6 +113,20 @@
    "bangkok": true
   },
   {
+   "title": "แอ๊ด คาราบาว เตรียมแต่งเพลงรำลึกถึงเพื่อนแท้ที่ด่วนจากไป 'พี่แดง' รองประธาน Immortals ดับสลดน้ำท่วมปากช่อง คว้า Harley คู่ใจตั้งไว้อาลัย เพื่อนพ้องแห่ส่งแน่นวัด",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qYkJnYktINzUyeElzTlY0Z0QyU3RTeVpxZ2VNVmVURU1sTUdNb2N5TTR1U3RZQjNFWUNic1pDeWVReDJCUDNYYWhUQk9ETHJnZVI2THJR?oc=5",
+   "published": "2026-12-24T11:52:51.000Z",
+   "source": "COP'S Magazine",
+   "summary": "แอ๊ด คาราบาว เตรียมแต่งเพลงรำลึกถึงเพื่อนแท้ที่ด่วนจากไป 'พี่แดง' รองประธาน Immortals ดับสลดน้ำท่วมปากช่อง คว้า Harley คู่ใจตั้งไว้อาลัย เพื่อนพ้องแห่ส่งแน่นวัด &nbsp;&nbsp; COP'S Magazine",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jTkhYVGQ3eVpXOU5UdVR2UFlWMDNYYXV1NTZzTDloVy15ZFFBMXRoaWJYdmxvOE5ETGgwOGZhRnlRUzJGSWVTMzdWYUNuYVFSY1hBd2N3?oc=5",
    "published": "2026-12-24T11:52:51.000Z",
@@ -118,13 +144,27 @@
    "title": "กทม. กางแผนฟื้นคลองเกาะรัตนโกสินทร์ ตั้งเป้าลดน้ำเสียกว่า 99% เร่งสูบสิ่งปฏิกูลให้เสร็จ 30 ม.ค.70",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pSzdZZHJ3WGlnQWpqdEVCOGhraGYzWXRPU0pDOGRSc0FYdmpSMTUtRmFOaTdrN0ZYN2g3Z0ExUUN2ejJsN0RKVjNRN2VvX1dJTGs5NU9ETDk?oc=5",
    "published": "2026-12-24T10:52:20.000Z",
-   "source": "มติชนออนไลน์",
-   "summary": "กทม. กางแผนฟื้นคลองเกาะรัตนโกสินทร์ ตั้งเป้าลดน้ำเสียกว่า 99% เร่งสูบสิ่งปฏิกูลให้เสร็จ 30 ม.ค.70 &nbsp;&nbsp; มติชนออนไลน์",
+   "source": "Matichon Online",
+   "summary": "กทม. กางแผนฟื้นคลองเกาะรัตนโกสินทร์ ตั้งเป้าลดน้ำเสียกว่า 99% เร่งสูบสิ่งปฏิกูลให้เสร็จ 30 ม.ค.70 &nbsp;&nbsp; Matichon Online",
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "categories": [],
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "พายุ \"คัลแมกี\" ใน thailand: เมื่อข่าวปลอมสร้างความตื่นตระหนก",
+   "link": "https://news.google.com/rss/articles/CBMikwVBVV95cUxPY2xvY0FLdXpwN3dzOE5XcXpHa1BwY3B1TG92WG5pN2ZfOE85SGwtMzAxMF9iVm5YYm9MQUVmdkE4VGRSbTlULXRDLWhtcjVpejE1OUlLbWo0LXk4dVBVWExQRVlkVmtsU19VMWxEbHpvbHRZWlA5Tm4tZ1dXdWotSjgyVzhuSjNrSnZPcFdLMlBNNElvQTJZYmtBck1wSFRlTUItbVJNX29DMkQ1b0ViY1FKeHhrbE12R1djT09iMWRJSWtUNWNsVXlHNHozNXMxLTh2RE9DV2lKcVBTZEotV0pMbUJYTDM2TmhrQ2NrS0hnUnQ4WGNtWl95R21jVzZDNnQ4azJCcUtQWkRpWERRWXRkUzFlQUNwdWJrMnJsODN1U3hPVktYUmdyMEhfekJoLUVpNlpZNEZLckNBb0dJVDRFVDVmV0N1QnlmQzZaSzRnZzFGZ0Vhby1tT2tnMVpPY1ktVHZaZlpnMUM1d0dUc0NOMWd0SFVPTDhNTURjWjIycjdzM0hhRDBkTjE5MUJIQ21OcVVlWjZHclRqYmppNjZ4eWJ1d0VhQXJ4VUx2bm1IM1Z1Ym85Wkg2SlNhSWwyY2czNlBzVHRFanNTZkRhQ0ljblg4U0JrZWx5ZWhnblJxRGdraGtCSHJlZGdnZ0M1MDRWYWhrLTdKRk5MWE5lU0pYVnY1UW53NDlHS1FscUFGZkZITW5ZQUd4ZnQzZklIaGF4ZGJxWUVKam1wNFdaMDVGNWtqTWJfUUw1NkpiUGRhMnpvSXN1NDVjS0ZlZVRDelg0dllNNUFVTlpaamo5VW1zVzdDUUZvTFJEWFczSnA1RlZaTjY0aF9UaDZaRXB6dFpuOFNaQXJKSC1LUXpic3Vibw?oc=5",
+   "published": "2026-12-24T10:29:09.000Z",
+   "source": "TrueID InTrend",
+   "summary": "พายุ \"คัลแมกี\" ใน thailand: เมื่อข่าวปลอมสร้างความตื่นตระหนก &nbsp;&nbsp; TrueID InTrend",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "พบน้ำจากท่อไหลลงถนน ซอยอุดมสุข 11",
@@ -181,6 +221,20 @@
    "bangkok": false
   },
   {
+   "title": "กรมอุตุนิยมวิทยา. . รายการอากาศบ้านเรา ประจำวันที่ 24 ธันวาคม 2569 เวลา 12.30-13.00 น. วิทยากร : มนูญ โดะโอย ผู้ดำเนินรายการ : วนิดา ทุมมัย ผู้ควบคุมเสียง : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ ผู้ควบคุม Facebook Live : สุพัตรา โคตรสวรรค์",
+   "link": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxOMlNuOEptRDY1QmZZTnhyWXp1WWxJdTJQbHdOVFBSV1NqbEszZjlURXF5c0NkYzlkamthTXB2ZndmS2xLTjA4N1hFR0tMTklJaGE2QXZ1Z3J1bGs5dE1LanNoTGtYdlRYNlI4M3hreVVxWW5aRzJzclJtVnZZSVlXUXFSV3pRZVppX1hRLVBrWkdFdGdhYVRWTGhKT0pjWDQ2QTJMWjVCd2pPYlpYbXB0ZmV1MWI0d1lqeWFobTNHam04SWxENURzNGdKenNlQ2h6OFRySFNNa09OQlVVSmpLMzlIYkFwNFI4RHNjNll6Tkt5SUN1eHdWUk1taTN4Z216YWVrREEwNURObWpId1U1dm1Mc1BXR2RSQzNNdzdUeUR0UXY3QXR0RlA5WlJueENCTExnczcxVUxaUHExa3MzMGoyWGpMdHFJMUpWUVk5bXFPWWNHd0pzRUlxRGpDSDR3VjN6aUtYaXpWZFYxNmFVbmRFR0RnMTZDMzR5eFVuYmZ0MlQ5a21hUHJIR1pWQkVuclhnOXpMLTBzUENybklLOHVCczdWLWRmVWwwZFVfb0ZYajNoZlRfaTIyX09xTHBnSlE4YVhfYXY5UnhRclhCbFlhS2tnbXNOZUdmZl9VVVJNdF85ZnROWVVnVzd2OFAzQkVTMlNpOWFtdFlRRjNJUWU2NzJHS0VLcTRseTRXXzNMM0t4QXhab3hKRG84NER5MkZBaDU3NW5lZw?oc=5",
+   "published": "2026-12-24T05:30:37.000Z",
+   "source": "Facebook",
+   "summary": "กรมอุตุนิยมวิทยา. . รายการอากาศบ้านเรา ประจำวันที่ 24 ธันวาคม 2569 เวลา 12.30-13.00 น. วิทยากร : มนูญ โดะโอย ผู้ดำเนินรายการ : วนิดา ทุมมัย ผู้ควบคุมเสียง : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ ผู้ควบคุม Facebook Live : สุพัตรา โคตรสวรรค์ &nbsp;&nbsp; Facebook",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdkJUZ1RGak1RcUZBaHlfdHROLTM5WFl0T201NGxfSzNNYVBlRXJQX0U2dlFfZnlXQkVvVWc0RDhhRHNuT0xkajV5Y3dhc2xnYU85U09yZDVGVVlRUkZJM1h4Z0RqRFlaczVpQWI5WjBYMHQwTzVoMEJXNW5EcGU3MWFXSVFqWTQ3NVlVdklUVEtxcUZzMnoxNjBScTdSd0V1ZXM0ZUExRXdTYVFUS04wZXZGMHB4WlFTZXhRY3RxOWQ3azlnZWVUdjE0aThJdXNTU3fSAdIBQVVfeXFMTlZNdWRvQUZ3WDZ3WXV2RGFFejRRNFJWTWdKdzMwNnNwaC1tYkhwT0FXajFjalFNNDRBZW1JaU96clh0akNiVG9wd0htMHNPSHh2VUJsNkJKVjQ4QWZocXlpa1hQcVk5akFZRk5id3lIc3FFSnhWdVNYSlpFMkJnSXFJNjVBUE9kLVFSYmxOMGcxWmQxVXpzNnE5OUVmeDM4MDlndVh3dGNFVmpCYVE0MVhWcTdmWGcwRGliQkc0QW9UdVNOZkVNLXdXRWcwSjVxTC1R?oc=5",
    "published": "2026-12-24T05:00:09.000Z",
@@ -207,6 +261,21 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "ผบช.สอท. นำทีมลุยน้ำท่วมฉะเชิงเทรา มอบถุงยังชีพ 300 ชุด พร้อมน้ำดื่ม ถึงมือชาวบ้านผู้ประสบภัย",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ed1MyMHlETUlFT0NWNzVFaGV1cklVR1RmdDJoUnBZMXMxSVlDV0lILVJ6UC1BWnFpUnhKVjhWZW8xYjU3MUtxcUZZZnRrS0NiT3d1ZE1R?oc=5",
+   "published": "2026-12-24T01:33:10.000Z",
+   "source": "COP'S Magazine",
+   "summary": "ผบช.สอท. นำทีมลุยน้ำท่วมฉะเชิงเทรา มอบถุงยังชีพ 300 ชุด พร้อมน้ำดื่ม ถึงมือชาวบ้านผู้ประสบภัย &nbsp;&nbsp; COP'S Magazine",
+   "feed": "Google News: ฝากรถหนีน้ำ",
+   "categories": [
+    "flood",
+    "help"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "หนาวส่งท้ายปี 26–29 ธ.ค. อุณหภูมิลดฮวบ 7 องศาฯ ใต้รับมือฝนหนัก–คลื่นแรง",
@@ -317,8 +386,8 @@
    "title": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม.",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VWnpTOW1NLXlMUHNRSm5uR3QzTDRjUUdJVzBWOUc5akc5SU5EZmFCTmhDTW5wdHVFM0s4NzBOR08xQjlicUM1MEdrNzNiWEY3N1hDb1pyTS1HMUhmYVRlNFpIOA?oc=5",
    "published": "2026-12-23T15:21:27.000Z",
-   "source": "Thairath",
-   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath",
+   "source": "Thairath.co.th",
+   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath.co.th",
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "river",
@@ -348,7 +417,7 @@
    "published": "2026-12-23T11:52:00.000Z",
    "source": "bangkokbiznews",
    "summary": "น้ำท่วม อ.สุคิริน-อ.แว้ง นราธิวาส คลี่คลายแล้ว ปภ. เร่งสำรวจเยียวยาผู้ประสบภัย &nbsp;&nbsp; bangkokbiznews",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "flood",
     "help"
@@ -886,8 +955,8 @@
    "title": "ปภ. เตือน 6 จังหวัดภาคกลาง-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 23 ธ.ค. 69 – 1 ม.ค. 70",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mM1JIWk80ajliR0U5R1FWMThXLUJiMTRKV0tVRFBjQjE0T3pQZlZ0dzU4NTI2Rl9FMjdsS05MYVVRVV9GOG0yWGxkeG5iLWlkZW84TTdwTTk?oc=5",
    "published": "2026-12-22T02:40:00.000Z",
-   "source": "Thairath.co.th",
-   "summary": "ปภ. เตือน 6 จังหวัดภาคกลาง-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 23 ธ.ค. 69 – 1 ม.ค. 70 &nbsp;&nbsp; Thairath.co.th",
+   "source": "Thairath",
+   "summary": "ปภ. เตือน 6 จังหวัดภาคกลาง-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 23 ธ.ค. 69 – 1 ม.ค. 70 &nbsp;&nbsp; Thairath",
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "categories": [
     "river",
@@ -1741,35 +1810,6 @@
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [
     "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "แอ๊ด คาราบาว เตรียมแต่งเพลงรำลึกถึงเพื่อนแท้ที่ด่วนจากไป 'พี่แดง' รองประธาน Immortals ดับสลดน้ำท่วมปากช่อง คว้า Harley คู่ใจตั้งไว้อาลัย เพื่อนพ้องแห่ส่งแน่นวัด",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qYkJnYktINzUyeElzTlY0Z0QyU3RTeVpxZ2VNVmVURU1sTUdNb2N5TTR1U3RZQjNFWUNic1pDeWVReDJCUDNYYWhUQk9ETHJnZVI2THJR?oc=5",
-   "published": "2026-12-20T05:08:52.000Z",
-   "source": "COP'S Magazine",
-   "summary": "แอ๊ด คาราบาว เตรียมแต่งเพลงรำลึกถึงเพื่อนแท้ที่ด่วนจากไป 'พี่แดง' รองประธาน Immortals ดับสลดน้ำท่วมปากช่อง คว้า Harley คู่ใจตั้งไว้อาลัย เพื่อนพ้องแห่ส่งแน่นวัด &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ผบช.สอท. นำทีมลุยน้ำท่วมฉะเชิงเทรา มอบถุงยังชีพ 300 ชุด พร้อมน้ำดื่ม ถึงมือชาวบ้านผู้ประสบภัย",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ed1MyMHlETUlFT0NWNzVFaGV1cklVR1RmdDJoUnBZMXMxSVlDV0lILVJ6UC1BWnFpUnhKVjhWZW8xYjU3MUtxcUZZZnRrS0NiT3d1ZE1R?oc=5",
-   "published": "2026-12-20T05:08:52.000Z",
-   "source": "COP'S Magazine",
-   "summary": "ผบช.สอท. นำทีมลุยน้ำท่วมฉะเชิงเทรา มอบถุงยังชีพ 300 ชุด พร้อมน้ำดื่ม ถึงมือชาวบ้านผู้ประสบภัย &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ฝากรถหนีน้ำ",
-   "categories": [
-    "flood",
-    "help"
    ],
    "depthCm": null,
    "places": [],
