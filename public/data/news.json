@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-24T10:51:35.906Z",
+ "generatedAt": "2026-12-24T17:38:19.826Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 21
+   "count": 18
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 19
+   "count": 17
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
@@ -34,30 +34,98 @@
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 18
+   "count": 20
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 37
+   "count": 35
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "feed": "Google News (EN): Bangkok flood",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "count": 20
   },
   {
    "feed": "จส.100",
    "ok": true,
-   "count": 6
+   "count": 5
   }
  ],
  "items": [
+  {
+   "title": "สภาพอากาศวันนี้ -30 ธ.ค.กรมอุตุฯเตือนไทย รับมือหนาว อุณหภูมิลดฮวบ 3-8 องศา",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zaHRMQmVPd2NFX1BNUVZvcVlYUkc4b09UV2pKY3NGLTNyaGVobUpMRnRDWkt2aVZlalJ0REVXN1IxV3hXVjZuSFNrQnVpWkhDOGZSTVZMeFJTNUR6?oc=5",
+   "published": "2026-12-24T17:30:00.000Z",
+   "source": "thansettakij",
+   "summary": "สภาพอากาศวันนี้ -30 ธ.ค.กรมอุตุฯเตือนไทย รับมือหนาว อุณหภูมิลดฮวบ 3-8 องศา &nbsp;&nbsp; thansettakij",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "สรุปสถานการณ์น้ำในเขื่อน ภาพรวม 78% ยันน้ำพอใช้ตลอดฤดูแล้ง",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HZHZZbEhMWkhvQXNoNVVGOEhpS3lvTDNzZTB3RGt5SWlFX1ZEYktsamx4clk3SHg3ejVhSnlFUEgyaHdYYk0tVGplYVpIcnNXQlFDTXNSeUpMQkVyYmk1ZjBtNVM4Zw?oc=5",
+   "published": "2026-12-24T15:21:00.000Z",
+   "source": "bangkokbiznews",
+   "summary": "สรุปสถานการณ์น้ำในเขื่อน ภาพรวม 78% ยันน้ำพอใช้ตลอดฤดูแล้ง &nbsp;&nbsp; bangkokbiznews",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "river"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNjU2emZ4ZXR3V1phUFc4dkVPa0N1Vk9mZF90U0hHcFFkbkRzUHUzQVlVMXRJRGU1RlROWkVYUFRWMDFQUmg1SWVGZEpISXF1c29XZXRORXQwQQ?oc=5",
+   "published": "2026-12-24T13:20:36.000Z",
+   "source": "Workpoint TV",
+   "summary": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง &nbsp;&nbsp; Workpoint TV",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jTkhYVGQ3eVpXOU5UdVR2UFlWMDNYYXV1NTZzTDloVy15ZFFBMXRoaWJYdmxvOE5ETGgwOGZhRnlRUzJGSWVTMzdWYUNuYVFSY1hBd2N3?oc=5",
+   "published": "2026-12-24T11:52:51.000Z",
+   "source": "COP'S Magazine",
+   "summary": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า &nbsp;&nbsp; COP'S Magazine",
+   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "กทม. กางแผนฟื้นคลองเกาะรัตนโกสินทร์ ตั้งเป้าลดน้ำเสียกว่า 99% เร่งสูบสิ่งปฏิกูลให้เสร็จ 30 ม.ค.70",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pSzdZZHJ3WGlnQWpqdEVCOGhraGYzWXRPU0pDOGRSc0FYdmpSMTUtRmFOaTdrN0ZYN2g3Z0ExUUN2ejJsN0RKVjNRN2VvX1dJTGs5NU9ETDk?oc=5",
+   "published": "2026-12-24T10:52:20.000Z",
+   "source": "มติชนออนไลน์",
+   "summary": "กทม. กางแผนฟื้นคลองเกาะรัตนโกสินทร์ ตั้งเป้าลดน้ำเสียกว่า 99% เร่งสูบสิ่งปฏิกูลให้เสร็จ 30 ม.ค.70 &nbsp;&nbsp; มติชนออนไลน์",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
   {
    "title": "พบน้ำจากท่อไหลลงถนน ซอยอุดมสุข 11",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kUFptQ29qM29oMXZ1dUgxdVowNV9mRmV1Ulp3ZEM5T1NlRU52cHdGLWEzTjdEVVR4QS1RbV90clBQTUIyYjVZeUhHSkdhVGVBWmVnUklIbVhlcUxaellxaUhJVGw?oc=5",
@@ -66,6 +134,20 @@
    "summary": "พบน้ำจากท่อไหลลงถนน ซอยอุดมสุข 11 &nbsp;&nbsp; INN News",
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "From wildfires to flash floods: disasters that shaped 2026 | The Disclosed Ep. 36",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ULTRQZW5kOExDQldLWVNRRnFkVkRSS0czaHQzZ29WMFkwaXhwUEFEMDVrb0ItN2paUFc0dVBjandXeDVQOHZjWGZJZGgyWDdfMnJicGJBd29Ob3pVUWI3ZXp0WG9KU29m?oc=5",
+   "published": "2026-12-24T07:38:00.000Z",
+   "source": "Nation Thailand",
+   "summary": "From wildfires to flash floods: disasters that shaped 2026 | The Disclosed Ep. 36 &nbsp;&nbsp; Nation Thailand",
+   "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "flood"
+   ],
    "depthCm": null,
    "places": [],
    "bangkok": false
@@ -99,6 +181,20 @@
    "bangkok": false
   },
   {
+   "title": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdkJUZ1RGak1RcUZBaHlfdHROLTM5WFl0T201NGxfSzNNYVBlRXJQX0U2dlFfZnlXQkVvVWc0RDhhRHNuT0xkajV5Y3dhc2xnYU85U09yZDVGVVlRUkZJM1h4Z0RqRFlaczVpQWI5WjBYMHQwTzVoMEJXNW5EcGU3MWFXSVFqWTQ3NVlVdklUVEtxcUZzMnoxNjBScTdSd0V1ZXM0ZUExRXdTYVFUS04wZXZGMHB4WlFTZXhRY3RxOWQ3azlnZWVUdjE0aThJdXNTU3fSAdIBQVVfeXFMTlZNdWRvQUZ3WDZ3WXV2RGFFejRRNFJWTWdKdzMwNnNwaC1tYkhwT0FXajFjalFNNDRBZW1JaU96clh0akNiVG9wd0htMHNPSHh2VUJsNkJKVjQ4QWZocXlpa1hQcVk5akFZRk5id3lIc3FFSnhWdVNYSlpFMkJnSXFJNjVBUE9kLVFSYmxOMGcxWmQxVXpzNnE5OUVmeDM4MDlndVh3dGNFVmpCYVE0MVhWcTdmWGcwRGliQkc0QW9UdVNOZkVNLXdXRWcwSjVxTC1R?oc=5",
+   "published": "2026-12-24T05:00:09.000Z",
+   "source": "South China Morning Post",
+   "summary": "Choking haze, deadly floods and failed talks: how 2026 pushed Asia to the brink &nbsp;&nbsp; South China Morning Post",
+   "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "กรมอุตุนิยมวิทยา. . 📢 เตือนภัย! หนาวลง ลมแรง คลื่นสูง** 🥶🌊 27–30 ธันวาคม 2569 🌡️อุณหภูมิลดลง • ภาคอีสาน ลดลง 3–7°C • ภาคเหนือ กลาง ตะวันออก กรุงเทพฯ และปริมณฑล ลดลง 2–5°C • ยอดดอย ยอดภู หนาวถึงหนาวจัด 4–14°C อาจมีน้ำค้างแข็งบางแห่ง 🌊 อ่าวไทยคลื่นแรง • คลื่นสูง 2–3 เมตร บริเวณฝนฟ้าคะนองสูงกว่า 3 เมตร • เรือเล็กในอ่าวไทยควรงดออกจากฝั่ง • ชาวเรืออ่าวไทยและอันดามันเดินเรือด้วยความระมัดระวัง • ภาคใต้ฝั่งตะวันออก ระวังคลื่นซัดเข้าฝั่ง ✅ เตรียมตัวรับมือ • รักษาร่างกายให้อบอุ่น • ดูแลเด็กเล็ก ผู้สูงอายุ ผู้ป่วย ผู้พิการ และกลุ่มเปราะบาง • ระวังอัคคีภัยจากอากาศแห้งและลมแรง • เกษตรกรเตรียมป้องกันผลผลิตเสียหาย 📞 ติดตามประกาศล่าสุดได้ที่ www.tmd.go.th หรือโทร 1182 ตลอด 24 ชั่วโมง ที่มา: ประกาศกรมอุตุนิยมวิทยา ฉบับที่ 1 วันที่ 24 ธ.ค. 2569 เวลา 05.00 น. #เตือนภัย #อากาศหนาว #คลื่นลมแรง #กรมอุตุนิยมวิทยา",
    "link": "https://news.google.com/rss/articles/CBMiwgZBVV95cUxNSjlVeWhpanIyRF9SdUY4dEcxMnFKek1OV1RtaUZrYW9KVGtPR2dKUkY3anZKTDNYelNsOW9VcVRsWFR1TDlNSmtIazZiUzhoOGlDN2FOY1hTSDIzYi0weks2QnFObU13V2NTWVBnTDJON3plNlpGX09lNGhpMHJfbEduS0llS0g2X0dibEFONUlRbDlxSTUxVFFDd05neDBWekdfZWR2TEtCVHc0aGdVWTVONy1kOW9QdGdfZ1djTlgxN1NERXpHSHpuTjFzWHU4RnVUd2d6dEo5ZUlQa1R2b05USGQ5UmhSaVZaR3FBem5ybVpTS29tUmxBa05DMk5GTnRmdGR2amxLQ1d2MVU0eGQ4cTlVc1k3dFVXVUpuWUIzZXJuZE1SS3BzZ21kT3diN3JUSXhwazVWUlk2bHlVVEVSR0dobzJiS0VJb0xpeW5hNUt5TnlmTEhnT1VYQnBhdWlRd2ozTGRJR1l0WkxiazlpUE51WWdmV1hTWGZEMkpuNVdSSkp3SFN3RWNqS3h3bjNNMGlfUW5HZmkwbjVOMHZqVzZXRHBKU25rVzlQb01IcjBsdGNSQ1hUSTMwUjZxTVA1U3c1MzlxUTdNeloxZGROZlJ3RHkzeVRCaHVwOGhsVWkyb1pVZDQwa2RoWEF1eF9KTnItQjdUbThpelZUMGdPWXJVTTZuQzlTMHp6QmpmUGlUVENxN24tUnNVN3NJTzZDT1JPU24yQVM2alVTcC1pWjFJbXhfaFNoM3ptVHJxeXQ4V2JuTG9PbUFnNGdEVWFfQlUwQm52YXVJeGh1QWEwN1JyeGNBbnQyNnMycENNRm1RTXRyMkRFc3VQdEpfZnBmcHNyQVcycjlrbW5obVk3WXJEWHZ4MDdIMHdoVURiTHQ4TnhKdkZpRzlTY2MyckJoRnQxc2tZcUxaUWExNmFLd3JIcThfZ3BhN3JUeElmZTZYVkZlNlVVdERyQjJKencxZlVEQXZiaWRZdGMwaHZlZDJySkVqam1pS1FfYXdrXzhfQWU0UmppQkFlQkw5c2hEc25vd2hINl9famxYSDRfWUdyRHdoVE9nWkN1djZySi0yc1BlbWJ5ME1PNmozRGc?oc=5",
    "published": "2026-12-24T02:08:41.000Z",
@@ -126,10 +222,10 @@
   },
   {
    "title": "เตือนพื้นที่เสี่ยงริมน้ำ 7 จังหวัด-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 24-29 ธ.ค.",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPYVVYcXV2Nzh6RGlVY3NaMFNIOXo1NDJfSXFicTRKakRRakhiSlFxci1yTzhtZWNJTldXbXFDd1R1a3d2SzVpek9EX0htM3V6ZFlTMm9R?oc=5",
-   "published": "2026-12-24T01:31:00.000Z",
-   "source": "TrueID",
-   "summary": "เตือนพื้นที่เสี่ยงริมน้ำ 7 จังหวัด-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 24-29 ธ.ค. &nbsp;&nbsp; TrueID",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DTWxJdVdBUndUOUJsZlB5RklKUlhfLTlCYWhUME9jYkRlTnprZVRPQzI5VGxpQ09DOEQ4OUZpNXg0RVJJc1NiekhHbHIxdXA3WXVR?oc=5",
+   "published": "2026-12-24T01:31:08.000Z",
+   "source": "TNN Thailand",
+   "summary": "เตือนพื้นที่เสี่ยงริมน้ำ 7 จังหวัด-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 24-29 ธ.ค. &nbsp;&nbsp; TNN Thailand",
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "categories": [
     "river",
@@ -138,6 +234,18 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "ทรัมป์ย้ำ ยังไม่โจมตีอิหร่านช่วงนี้ – คุมเข้มส่งชิบไปจีน ปัจจัยบวกตลาดน้ำมัน-หุ้น",
+   "link": "https://www.js100.com/en/site/news/view/166740",
+   "published": "2026-12-24T01:16:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "กรมอุตุฯ ประกาศฉบับที่ 1 ไทยตอนบนอากาศหนาวเย็น ลมแรง อุณหภูมิลดลงฮวบ",
@@ -152,6 +260,20 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "สหรัฐอเมริกา เผชิญสภาพอากาศแปรปรวนรุนแรง ตั้งแต่พายุทอร์นาโดจนถึงพายุหิมะ กระทบเดินทางช่วงคริสต์มาส",
+   "link": "https://www.js100.com/en/site/news/view/166739",
+   "published": "2026-12-24T01:14:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "กรมอุตุฯ ประกาศ ฉ.1 อีสานอุณหภูมิจะลดลง 3-7 องศาฯ 27-30 ธ.ค.นี้",
@@ -195,8 +317,8 @@
    "title": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม.",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VWnpTOW1NLXlMUHNRSm5uR3QzTDRjUUdJVzBWOUc5akc5SU5EZmFCTmhDTW5wdHVFM0s4NzBOR08xQjlicUM1MEdrNzNiWEY3N1hDb1pyTS1HMUhmYVRlNFpIOA?oc=5",
    "published": "2026-12-23T15:21:27.000Z",
-   "source": "Thairath.co.th",
-   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath.co.th",
+   "source": "Thairath",
+   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath",
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "river",
@@ -205,6 +327,20 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "ข้อเสนอให้เปิดประมูลคัดเลือกนักลงทุนสำหรับโครงการที่จอดรถใต้ดินเลอวันตัม มูลค่ากว่า 4.3 ล้านล้านดองเวียดนาม",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnRBVU83T3FlYjNiV0hFbXNJNXhUSzFJamNucFQyLVVEV3NDWkIxSXlPOW84Z2lONVlOVk4tSXpsZG5lVEdia0xXQjhVd1RXSVVjZXpPSGlPaTZmYktEOU95enk2SWFZQ2ZDSEVnY3dRZEtCQXYyTHduU0NqdlpDbGNKcGJpLXlTWUo1amVDYUZTN2xSRmplOWlTbVN0aTJJYkE?oc=5",
+   "published": "2026-12-23T14:26:30.000Z",
+   "source": "Vietnam.vn",
+   "summary": "ข้อเสนอให้เปิดประมูลคัดเลือกนักลงทุนสำหรับโครงการที่จอดรถใต้ดินเลอวันตัม มูลค่ากว่า 4.3 ล้านล้านดองเวียดนาม &nbsp;&nbsp; Vietnam.vn",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "parking"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "น้ำท่วม อ.สุคิริน-อ.แว้ง นราธิวาส คลี่คลายแล้ว ปภ. เร่งสำรวจเยียวยาผู้ประสบภัย",
@@ -315,20 +451,6 @@
    "categories": [
     "river",
     "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง | Shorts",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNjU2emZ4ZXR3V1phUFc4dkVPa0N1Vk9mZF90U0hHcFFkbkRzUHUzQVlVMXRJRGU1RlROWkVYUFRWMDFQUmg1SWVGZEpISXF1c29XZXRORXQwQQ?oc=5",
-   "published": "2026-12-23T07:53:50.000Z",
-   "source": "Workpoint TV",
-   "summary": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง | Shorts &nbsp;&nbsp; Workpoint TV",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
    ],
    "depthCm": null,
    "places": [],
@@ -766,7 +888,7 @@
    "published": "2026-12-22T02:40:00.000Z",
    "source": "Thairath.co.th",
    "summary": "ปภ. เตือน 6 จังหวัดภาคกลาง-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 23 ธ.ค. 69 – 1 ม.ค. 70 &nbsp;&nbsp; Thairath.co.th",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "categories": [
     "river",
     "weather"
@@ -853,6 +975,20 @@
    "categories": [
     "flood",
     "help"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "บุ๋ม ปนัดดา ผัดข้าวให้ชาวบ้านน้ำท่วม โดนจับผิด ทำไมไม่เปิดเตาแก๊ส เจ้าตัวมาตอบเอง ! รูปที่ 11",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LLXpXRDNwdGRuYTFFbV9sZUFXT0dESUxOcDN0TEMwZmx3WjVPUlJ0Wkw0WndVeEJXQ2dVNkZYR2pTMUpNTnVsZmFzTFhUeVh0cEVRTHRRcVJHZw?oc=5",
+   "published": "2026-12-21T17:51:17.000Z",
+   "source": "kapook.com",
+   "summary": "บุ๋ม ปนัดดา ผัดข้าวให้ชาวบ้านน้ำท่วม โดนจับผิด ทำไมไม่เปิดเตาแก๊ส เจ้าตัวมาตอบเอง ! รูปที่ 11 &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
    ],
    "depthCm": null,
    "places": [],
@@ -2614,74 +2750,6 @@
    "summary": "สภาพอากาศวันนี้ \"เหนือ-อีสาน\" อากาศเย็น \"ใต้\" ฝนฟ้าคะนองบางแห่ง &nbsp;&nbsp; Thai PBS",
    "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "วิธีเช็กน้ำท่วมออนไลน์ ไว้เตรียมขนของก่อนน้ำมา รูปที่ 9",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YTlA0WXM4MFVLNUlWazUtajJIZ25UY1Q0cktqSnFtZkctOFdvX05mcFFSUDlrRk5pSWx3OFVsUXEwVFJjYks2X1E4amtlendvZ2RKanZlQUZ1Zw?oc=5",
-   "published": "2026-12-17T16:07:56.000Z",
-   "source": "kapook.com",
-   "summary": "วิธีเช็กน้ำท่วมออนไลน์ ไว้เตรียมขนของก่อนน้ำมา รูปที่ 9 &nbsp;&nbsp; kapook.com",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "Thailand Keeps Bangkok Airports Open As Flooding Disrupts Travel",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNGpaYXppanQ4MWZvZVo0V0xMbGFDWmFnM3RQZklrYVlPLVlwdEdKR0tYQlAwNF84V0szUU1rZl9iSUhUQXdac3RQVXk5clotSFFRblhWS2lwczNsZUcyN010LXhJcVNOdkVUSnAzMVB1MU9MU2NkNkJUaVo5SVlrdm1ka0M2UG9ZUVVrRjcyVkZ1eUtlTmVxTg?oc=5",
-   "published": "2026-12-17T12:48:51.000Z",
-   "source": "https://www.thetraveler.org/",
-   "summary": "Thailand Keeps Bangkok Airports Open As Flooding Disrupts Travel &nbsp;&nbsp; https://www.thetraveler.org/",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "หนาวมาแล้ว! กรมอุตุฯ ประกาศฉบับที่ 3 (17 ธันวาคม 2569) 20-24 ธ.ค. ไทยตอนบนเย็นลง มีลมแรง อ่าวไทยคลื่นสูง 2-3 เมตร",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tLXhXbzVTTFlScVRoZkdIY2JBV0JidE9EaExpZW9uZF82Zmk4QXpya2N1RUtDWUQ5VVJWT09KaHM2aW5TVW5oWXJmdzY5WDNRUXZrZVN1MA?oc=5",
-   "published": "2026-12-17T11:28:13.000Z",
-   "source": "สยามนิวส์",
-   "summary": "หนาวมาแล้ว! กรมอุตุฯ ประกาศฉบับที่ 3 (17 ธันวาคม 2569) 20-24 ธ.ค. ไทยตอนบนเย็นลง มีลมแรง อ่าวไทยคลื่นสูง 2-3 เมตร &nbsp;&nbsp; สยามนิวส์",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ทรัมป์ย้ำ ยังไม่โจมตีอิหร่านช่วงนี้ – คุมเข้มส่งชิบไปจีน ปัจจัยบวกตลาดน้ำมัน-หุ้น",
-   "link": "https://www.js100.com/en/site/news/view/166740",
-   "published": null,
-   "source": "จส.100",
-   "summary": "",
-   "feed": "จส.100",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "สหรัฐอเมริกา เผชิญสภาพอากาศแปรปรวนรุนแรง ตั้งแต่พายุทอร์นาโดจนถึงพายุหิมะ กระทบเดินทางช่วงคริสต์มาส",
-   "link": "https://www.js100.com/en/site/news/view/166739",
-   "published": null,
-   "source": "จส.100",
-   "summary": "",
-   "feed": "จส.100",
-   "categories": [
-    "weather"
-   ],
    "depthCm": null,
    "places": [],
    "bangkok": false
