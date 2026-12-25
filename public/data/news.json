@@ -1,40 +1,40 @@
 {
- "generatedAt": "2026-12-25T17:21:14.422Z",
+ "generatedAt": "2026-12-25T22:08:16.224Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 38
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 7
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
@@ -44,12 +44,12 @@
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "feed": "Google News (EN): Bangkok flood",
-   "ok": true,
-   "count": 22
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "จส.100",
@@ -84,6 +84,21 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "Maxus MIFA 7 อุบัติเหตุฮ่องกง ลานจอดรถ Old Peak Road ตกถนน Robinson Road กรมการขนส่งฮ่องกงเตือนบริษัทแท็กซี่",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBReldKQTY5UVFrdmRPZFB6TnJSVEJKanBITTZBQ2YzZGxBTi1KU19jNHZJelFzY0lyNVFWV0pkMnp4a1o1TEdjYU9IMGdGc283WVlURDBabzJKZGxjU2pfUw?oc=5",
+   "published": "2026-12-25T12:00:05.000Z",
+   "source": "SiamCar",
+   "summary": "Maxus MIFA 7 อุบัติเหตุฮ่องกง ลานจอดรถ Old Peak Road ตกถนน Robinson Road กรมการขนส่งฮ่องกงเตือนบริษัทแท็กซี่ &nbsp;&nbsp; SiamCar",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "parking",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "‘กรมอุตุฯ’ เตือนลมหนาวระลอกใหม่ 26-29 ธ.ค. อุณหภูมิลดฮวบ 4-8 องศา",
@@ -335,6 +350,18 @@
    "bangkok": false
   },
   {
+   "title": "เช้าวันนี้ ชลบุรี น้ำหนุนสูงมาก",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjRWh6ZkZtLTRnamhZelZZQ0RHZ2hucmRMN28xWUhnYWRmcjhzbFB0VlRXeEJFWnN3dVJCb0pIWTZzUVdENVVKZGttRHYzejh3VXYw?oc=5",
+   "published": "2026-12-25T03:07:53.000Z",
+   "source": "สวพ.FM91",
+   "summary": "เช้าวันนี้ ชลบุรี น้ำหนุนสูงมาก &nbsp;&nbsp; สวพ.FM91",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "เช้าวันนี้ ชลบุรี น้ำหนุนสูงมาก | สวพ.FM91",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTclIxRFRSZDMycFQ0Rm5HTWNUYnRjTFBxT1gxYVlLVVp3ZF9QNEVfem9RLU1CaHFBSGFsWTB5Nm5uSzB6MzY0d2d5M2ZaM1VELTBEOEdR?oc=5",
    "published": "2026-12-25T03:03:22.000Z",
@@ -381,7 +408,7 @@
    "published": "2026-12-25T01:30:41.000Z",
    "source": "Thairath.co.th",
    "summary": "พายุถล่มสหรัฐฯ รับคริสต์มาส ฝนหนักเสี่ยงน้ำท่วม-หิมะตกเกิน 30 ซม. เที่ยวบินป่วน ถนนอัมพาต &nbsp;&nbsp; Thairath.co.th",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [
     "flood",
     "weather"
@@ -750,8 +777,8 @@
    "title": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม.",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VWnpTOW1NLXlMUHNRSm5uR3QzTDRjUUdJVzBWOUc5akc5SU5EZmFCTmhDTW5wdHVFM0s4NzBOR08xQjlicUM1MEdrNzNiWEY3N1hDb1pyTS1HMUhmYVRlNFpIOA?oc=5",
    "published": "2026-12-23T15:21:27.000Z",
-   "source": "Thairath",
-   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath",
+   "source": "Thairath.co.th",
+   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath.co.th",
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "river",
@@ -781,7 +808,7 @@
    "published": "2026-12-23T11:57:05.000Z",
    "source": "COP'S Magazine",
    "summary": "พล.ต.อ.สำราญ ลุยน้ำท่วมเคหะร่มเกล้า ลาดกระบัง แจกข้าว 4,000 กล่อง พร้อมตั้งโรงพัก สน.ร่มเกล้า เป็นศูนย์พักพิง &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood",
     "help"
@@ -1114,7 +1141,7 @@
    "published": "2026-12-23T01:13:00.000Z",
    "source": "Head Topics",
    "summary": "ไทยเผชิญวิกฤตซ้ำซ้อน 2569: น้ำท่วมใหญ่ กทม. Rain Bomb และขยะพิษข้ามชาติ &nbsp;&nbsp; Head Topics",
-   "feed": "Google News: เตือนฝนตกหนัก",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood",
     "weather"
@@ -2730,18 +2757,6 @@
    "categories": [
     "weather"
    ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "สภาพอากาศวันนี้ -24 ธ.ค.ไทยตอนบน กทม.ฝนฟ้าคะนอง อุณหภูมิลด อากาศเย็นตอนเช้า",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhbUR4WjBzOERZcFVoaTQyRGhteHU0X3hOaFRCMnIyQ1VKR2dxcEdyWmVrcEs2cDJOM1NKTHVOXzNwZkFwNUtPSlJ2YlBxT3lOMzRtT3dkc1ZnaXY1?oc=5",
-   "published": "2026-12-18T17:30:00.000Z",
-   "source": "thansettakij",
-   "summary": "สภาพอากาศวันนี้ -24 ธ.ค.ไทยตอนบน กทม.ฝนฟ้าคะนอง อุณหภูมิลด อากาศเย็นตอนเช้า &nbsp;&nbsp; thansettakij",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
    "depthCm": null,
    "places": [],
    "bangkok": true
