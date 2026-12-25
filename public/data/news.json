@@ -1,40 +1,40 @@
 {
- "generatedAt": "2026-12-25T10:12:49.643Z",
+ "generatedAt": "2026-12-25T17:21:14.422Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 21
+   "count": 27
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 10
+   "count": 13
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 18
+   "count": 14
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
@@ -49,15 +49,96 @@
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 20
+   "count": 22
   },
   {
    "feed": "จส.100",
-   "ok": true,
-   "count": 2
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "กรุงเทพธุรกิจ. . ปี 2570 เศรษฐกิจสาหัสกว่าเดิม? ‘ไทย’ โตตามเพื่อนบ้านไม่ทัน | DEEP Talk . จับสัญญาณเศรษฐกิจโลกปี 2027 เสี่ยงแค่ไหน? หลังหลายปัจจัยยังรุมเร้า จับตาสงครามตะวันออกกลางจะจบหรือปะทุรอบใหม่ ซึ่งจะมีผลต่อราคาน้ำมัน เงินเฟ้อ และอัตราดอกเบี้ย ด้านสงครามการค้าแม้สหรัฐ-อิหร่านตกลงขยายเวลาพักรบออกไปอีก 6 เดือน แต่พร้อมปะทุได้ทุกเมื่อ เมื่อสหรัฐเดินหน้าควบคุมการส่งออกชิปไปจีน ทำให้ปักกิ่งจ่อโต้กลับหยุดส่งแรร์เอิร์ธ . พร้อมติดตามความเสี่ยงเม็ดเงินลงทุน AI จะชะลอหรือไม่ กังวล AI เก่งเกินควบคุม ถูกนำไปใช้โจมตีไซเบอร์ อาจทำให้อุตสาหกรรมถูกแตะเบรก . ด้านเศรษฐกิจไทยยังติดบ่วงโตต่ำรั้งท้ายเพื่อนบ้าน การฟื้นตัวแบบ K-Shape มีโอกาสถ่างออกจากกันมากขึ้น จนกลายเป็นบาดแผลเชิงโครงสร้างถาวร . รายการ DEEP Talk ของกรุงเทพธุรกิจ ชวนคุยกับ ดร.อมรเทพ จาวะลา ผู้ช่วยกรรมการผู้จัดการใหญ่ ผู้บริหารสำนักวิจัย ธนาคาร ซีไอเอ็มบี ไทย ดำเนินรายการโดย ไอซ์ อาชวินท์ สุกสี . #เศรษฐกิจไทย #สงครามการค้า #ชิป #AI #DEEPTalk #กรุงเทพธุรกิจ #InsightforOpportunities",
+   "link": "https://news.google.com/rss/articles/CBMivwVBVV95cUxNVk43Q3NYYUFNcktsNGJmQTNjX2NxY205c3RIR09PSGVZc2UwVVdFUDdvOFdSUGNDQ3VRQ2JfLXhJYkdwNGFMR2RNWTk1TFpQSXdMVWQ5dnRULWpUU3dyVG1KYnJHdk9QSkJsSXczS3dBZDdGNkVYQU5SWGtnb3pVN2o3akZQTDU4XzJNeUxRbUg2M19tTTlNc3htVnhmTnlxNmVNZEhMVVR3UC12RHJFamZORzlQdEtNNmgxeExnWEJDRlpiZ1kzM1Nob3hfNDhSWjZVd1hTajl2VzBneW53aEZqbVNVSUtrTEMybWFPSjkwQ1JHMnJfSjVVa2hmR042amkxOGJTSVJJdXdxS2Jxa0d3QU1xSHI0OTNDWVhSa2M1czJLQUFTa3p2SE9IYTROOVRtV1czTWZ6Ry1EeS1xM2lkS0VQLW1RQ05FQkM4cThtY1BOcTNQQmkwQU9Hd0dNN0JuZmJBYUtVRDVJUl8zS2dmN2t5S0lNZ0UtZ083UzZnd0xseFNTWmJJWVJLa01CS2pzM1IxZENGSjNIRXh2OHUzVmVJa0RSTjdLRGpHMTI1ZFVDaF9ubUQwcUtucFpWNVI1YjFyR1k3RE80dVNrREs3ekdvMm42SWhXMVlGZmRvVGZwRGZPQTQ2azgzdGZOVS15czVXSTBYQzVrRmFEaVRFejZ1NnVUZGRONkgyU09maUE1ZzRkckdPUFFlZElKRHYxVnJwV2tEa2hySEQ3V3kyZzNEZE5yblhBaDkyZFhIeFNNN1Q0UjgzUENFNG5tbEdRVmF2LWZVQmNicGh2dXhKdkdrcFkwcldPZmNXU191dzZXTWZCdzhpRkl5VUlhWFUzeVlsQk1QR3dSR2Q4a09uS0pGYlV0V0V2aGVIQzAwcWk3elhDdlB1UkJpNW13X1pnNjNZZlpKYmFnaEJj?oc=5",
+   "published": "2026-12-25T12:55:59.000Z",
+   "source": "Facebook",
+   "summary": "กรุงเทพธุรกิจ. . ปี 2570 เศรษฐกิจสาหัสกว่าเดิม? ‘ไทย’ โตตามเพื่อนบ้านไม่ทัน | DEEP Talk . จับสัญญาณเศรษฐกิจโลกปี 2027 เสี่ยงแค่ไหน? หลังหลายปัจจัยยังรุมเร้า จับตาสงครามตะวันออกกลางจะจบหรือปะทุรอบใหม่ ซึ่งจะมีผลต่อราคาน้ำมัน เงินเฟ้อ และอัตราดอกเบี้ย ด้านสงครามการค้าแม้สหรัฐ-อิหร่านตกลงขยายเวลาพักรบอ",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "คริสต์มาสป่วน พายุถล่มสหรัฐ น้ำท่วม ไฟดับ เที่ยวบินดีเลย์ | กรุงเทพธุรกิจ_InFocus . ฝันสลายรับคริสต์มาส! พายุฤดูหนาวถล่มสหรัฐ ป่วนทั้งประเทศ เที่ยวบินดีเลย์ทะลุ 6,000 เที่ยว ไฟดับกว่า 200,000 หลัง จอร์เจียอ่วม! ประกาศภาวะฉุกเฉิน-เขื่อนพังบางส่วน . #พายุฤดูหนาว #คริสต์มาส2026 #น้ำท่วมสหรัฐ #เที่ยวบินล่าช้า #กรุงเทพธุรกิจ_InFocus #กรุงเทพธุรกิจ #InsightforOpportunities",
+   "link": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxNSkFSa3FnbF9QWkZRUmpmbGh6MXVZYWRoZVNzMGxaLVc2RThZWkFtZUtLekVtLU5mV29hX2M5RzI3S0VJZnEwdXlIaHI5NjZseDhzT2hwdU9Zd251alVoMVU5cURicm5Kb0h0QTRPTmdwQXdmQm1oZkwtWGRDUTRycHdaWnVDYkViZ0VvQ19WNDc1V3lHOF9iY2RQOUFQbGFZbmlOc1N3SUVIVE5vbWxTM1RBQW9mRGl0U3hSekQ0UF91MUtiMzVtUnJXNDgtVUR3elFrdzhPR3IxNlhONXlpaDNLQ0ozSzhYV1ZRU2JwaGVJeVdJMFg0Z1FMOUhQTGNoYWtOU0lYeENYcE1US1JzVTlqTzMwNHFBUzYyTlJPdlVkUFIyZVZwV3pETkNmcWlTUGJPc3I0S2lSMUMteVFJOFNxa2JLNmNRSmtDYjVyb21MaTViQjFPUlV2REFlelNNbzhaTk1wTVhsemVCRGVTZ1FWeEQwUU42V0ZBYTIxeTVYUmEzX1RKRkhERmp5bUk4ZmhOUWpiNWxZbk8xalRWTEc0UjhNNkdQTmhabFl2WVZTS1hMMUN2emFSOHpzQ2ZCT2M4RGxlQ0NzRTIydjl5ZV9iS090eW1rYTBzQXFrOGJ6RjZfTVV5N2ZhZFJicFJFdXo2RnFmbUQxN2FIRENaNTZyYVVwZFV5TzB2SG5DLWVxenpGdUNhalBUMUpNMFRQUlY5R043OFNhaEhOSXlfXzZlNWVCSHh6bGZSQWc2ckZONjBmby1XVENuQXRjS1VsS1Babkh4VmotM2Z1WHZDWGFUR2l0VjZ4NF85bHJBWXpyWG5MZlhuWUtBTTNpbUQzQjNqRTY1cHc3c29KakVQWTNMcURQdHFFRTc2cHNQUXphWXZUOGNqUTdWeVB3TmdzdS1KU0M2RWRoaFNHR0NvTmlmc0g4LXAyOHRDaXlYZkRTaTFJQUp5bEpMdFpYTk9MYzRzVHV5VzVmMV8wR0JGWDAyY21EdVJtUTJGY2RzZ1laQlRhMFF0WjlTWEdnVVRTMFY2ei1XX3NfOUhCODd3b0tFNllBNk9UVUJ5bHJ2cjBEMURpWUJGaFk5dUdMZDBTUGZEQXkwRXQyNzBpQkdUYzNJM2dMekZWRXFhTFFrWDg0MUtMcGdhQzdxX0RpZkpOM1duTlBpcllhQmd5QnhaOUk2eF9kaV9iUXl2Vk1pN2tCdDhpNUl6LTgtTC1JUDV6QnJJR2t4QWI?oc=5",
+   "published": "2026-12-25T12:39:08.000Z",
+   "source": "Facebook",
+   "summary": "คริสต์มาสป่วน พายุถล่มสหรัฐ น้ำท่วม ไฟดับ เที่ยวบินดีเลย์ | กรุงเทพธุรกิจ_InFocus . ฝันสลายรับคริสต์มาส! พายุฤดูหนาวถล่มสหรัฐ ป่วนทั้งประเทศ เที่ยวบินดีเลย์ทะลุ 6,000 เที่ยว ไฟดับกว่า 200,000 หลัง จอร์เจียอ่วม! ประกาศภาวะฉุกเฉิน-เขื่อนพังบางส่วน . #พายุฤดูหนาว #คริสต์มาส2026 #น้ำท่วมสหรัฐ #เที่ยวบิน",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood",
+    "river",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "‘กรมอุตุฯ’ เตือนลมหนาวระลอกใหม่ 26-29 ธ.ค. อุณหภูมิลดฮวบ 4-8 องศา",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XNzliYmVNclk3aVV6aEViV2kzNUxlMVJnSW5GOGx0V1ZhZkF0c3k3U25abS1HaFNWMUszdnozc1RNNUZ3U0oyRHFWd3ZSZjNQZzcwQnNuV1F5SFc0ZDZnRl8tV1E?oc=5",
+   "published": "2026-12-25T11:49:38.000Z",
+   "source": "The Bangkok Insight",
+   "summary": "‘กรมอุตุฯ’ เตือนลมหนาวระลอกใหม่ 26-29 ธ.ค. อุณหภูมิลดฮวบ 4-8 องศา &nbsp;&nbsp; The Bangkok Insight",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "ไอคอนสยาม ผนึกกำลัง สำนักงานตำรวจแห่งชาติ กองบัญชาการตำรวจนครบาล -กทม.-กรมเจ้าท่า ยกระดับคุมเข้มทางบก-น้ำ รับเคานต์ดาวน์ “Amazing Thailand Countdown 2027”",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5vVmZRcE95amhzcTUtZDRLUWtSMDZpWnpFelVJc0RIb3MtZWtPckhrOVFZc1BISzBfdnRWbHhfRHk0Zkl6QWtPOGdaM0hHOWdDYlhNaWZLRnlFaWxUOGZPTGVB?oc=5",
+   "published": "2026-12-25T11:01:10.000Z",
+   "source": "js100.com",
+   "summary": "ไอคอนสยาม ผนึกกำลัง สำนักงานตำรวจแห่งชาติ กองบัญชาการตำรวจนครบาล -กทม.-กรมเจ้าท่า ยกระดับคุมเข้มทางบก-น้ำ รับเคานต์ดาวน์ “Amazing Thailand Countdown 2027” &nbsp;&nbsp; js100.com",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUFHeGh3TE9UdnJtVFJISDU0OVFBNGlyUjVDT3FvMDlVdUQ3STZpb0syYXMwSEdxcU5JWFJYaEg4WUNfOHctQ01UWkh3dklJMW1nWXR1ZTAteHBleHgyTmJPNXBwdG9pRGRFM0FibjIxSDVEc2c4WFRHcjktak40bjYyYVZyMVhwcnE3ZGtkQ2FpWXRXVzU1Y0hMSnF2VXJsYUlYRXhRMTcwUVFzblpFZEc3ZEV3Ukxk?oc=5",
+   "published": "2026-12-25T10:38:01.000Z",
+   "source": "France 24",
+   "summary": "At least 115 people killed in DR Congo after days of flooding in Kinshasa &nbsp;&nbsp; France 24",
+   "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "เช็กพยากรณ์อากาศส่งท้ายปี 2569 อุตุฯ เตือนรับมือ 26-29 ธ.ค. นี้ ลมหนาวจัดเต็ม",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGZUlPN3BJdmpBSzNIbDdaNDduWGJ4YUxwMXotM005TGpvaUNzNWJZcmxqWHJUTjA4dDh5dGEzN2NmNEJRempheWlpWGlnTTE3RlEzejU5a0w?oc=5",
+   "published": "2026-12-25T10:09:53.000Z",
+   "source": "Thairath.co.th",
+   "summary": "เช็กพยากรณ์อากาศส่งท้ายปี 2569 อุตุฯ เตือนรับมือ 26-29 ธ.ค. นี้ ลมหนาวจัดเต็ม &nbsp;&nbsp; Thairath.co.th",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "สุริยา เยาวสังข์ ดาราดังยุค80 วอนเร่งรัดเงินเยียวยาน้ำท่วมแฟลตคลองจั่น",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93ZjFEZnBIeDlmSi1jVzFEd3R1N3FJemE3SG9vYm1maS1TQVNFWExaT3I0cjU2eF9JcmRaSkkyemowQndOTUswVjVFZWRRRzBFRDZsa1F3Z0E3NjdPZWhEV211UQ?oc=5",
@@ -114,6 +195,18 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "Merry Christmas 🎄 ของขวัญที่คนกรุงเทพฯ ได้รับตลอดทั้งปี คือคลองที่มีคนคอยดูแล ขอบคุณ \"พี่เสื้อเขียว\" ที่ลงเรือเก็บขยะ ให้น้ำในคลองไหลสะดวก วันนี้ถ้าเจอพี่ ๆ ริมคลอง ฝากส่งยิ้มและทักทายกันด้วยนะครับ 💚 #พี่เสื้อเขียว #กองระบบคลอง #สำนักการระบายน้ำ #กรุงเทพมหานคร",
+   "link": "https://news.google.com/rss/articles/CBMi4gZBVV95cUxPcWJtZUtwRUVxdFlBTnQ2dUdIc09Na0g5NUs3SnhOOExmdHdhWVNYLXR0eGduOUtiS2hyR3AxSUFwVkxtLXMwTHJvWk9qWGJneFNfd29tVVYyN05BTFJPWmNzdENyNTRfdnd6aml0cG1HMVFSVEJGanZ1b1dFQjhHZlNTZ19DUzRwcHlVU2o2eURWWGw2cWRTNTB3TnRXYlNhc0RrVXBZSUNub2ZxcFhJcjJkdjJYaW9xdENBZ1BaRHprYUFtYmROTHdRUG5uNDVNakN5bmRZNzZBNzc0SzFXZ3FYLW05eGplVnozLUQxUmpoMzRHOGxRVjJaLXRVNUo1bHZxajJQdWZ2bE9JMkZxdHJMMDhQUS1wbGdWejNPU0prYUxKNmxOWU0tVi1CeWJfd0hNN0FpNzhWakF5OUwtRU90bFNtbk1PZERoVGUwYXZNSEJOMi1UMzRzY2tZSDhxWHhYNE9lcmhXWFRxU1EzQ1ZRcFJmVzdIYVhreEFkYmpJS05rS200azhUUGYtNHR3MTdaWE1OdHBNNWJEOWVLTkxPMmYxV0FsVDBjVTFtY1dRRE40eEs1di1wTGtuSkdkV1VPTTYwb1YyVnR2eV81QzZWVF9hV0JrVnJfNjVCQU9ET0RLbm81dVk3ekpDdDE5cmUyZ2RJS3ItOW5YX3hBeFR0WC1lRTVrN3o0ZHdIQV9rQ2RMSm5QdVo1SFZqZGxTb2VJNGgxa2dScWFWd1RyVF93clBjbVg2cXBRc2JpZ3ZNNHFMYzlTTEVWVWlXYzd4bDluQ2dwc0FsNzFyMkxEeHRBQjlyTUhYQndoZGxuRXFXYkI5eVZQMm5iUjQ3V0c5SE1RWVNhTTFXQm93T25qUUtTZ0pSWFFYOXlNT25PWktud3NZXzBtWnZheG5EZmkzcUU0VndXMTU5eWJfMmQ5TnNjXzFEcXA2Wk1Pd2lyOVdWUnM5OXV3UGpBcFJqMXpnX2VzQzQ0c3ZfODlxeGY5WVFzc0Jac0JMdF9vOTk4OGhFSlQzb1BuYkV1cmRKQ0tRUUw5VHF4YTgyOTlUbEotY1RSN2xZTnROMVk1Vk8xSUdUZGZqRllFZ1p3NVk0THZjbjZENUR6MkxxWFRGTDhtdE51XzAxR2lBSDhCTXJOSG5pdw?oc=5",
+   "published": "2026-12-25T06:56:52.000Z",
+   "source": "Facebook",
+   "summary": "Merry Christmas 🎄 ของขวัญที่คนกรุงเทพฯ ได้รับตลอดทั้งปี คือคลองที่มีคนคอยดูแล ขอบคุณ \"พี่เสื้อเขียว\" ที่ลงเรือเก็บขยะ ให้น้ำในคลองไหลสะดวก วันนี้ถ้าเจอพี่ ๆ ริมคลอง ฝากส่งยิ้มและทักทายกันด้วยนะครับ 💚 #พี่เสื้อเขียว #กองระบบคลอง #สำนักการระบายน้ำ #กรุงเทพมหานคร &nbsp;&nbsp; Facebook",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
   },
   {
    "title": "เลี่ยงด่วน! น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด 50 ซม. การจราจรติดขัดหนักทั้งขาเข้า-ขาออก",
@@ -355,12 +448,12 @@
    "bangkok": true
   },
   {
-   "title": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jTkhYVGQ3eVpXOU5UdVR2UFlWMDNYYXV1NTZzTDloVy15ZFFBMXRoaWJYdmxvOE5ETGgwOGZhRnlRUzJGSWVTMzdWYUNuYVFSY1hBd2N3?oc=5",
+   "title": "แอ๊ด คาราบาว เตรียมแต่งเพลงรำลึกถึงเพื่อนแท้ที่ด่วนจากไป 'พี่แดง' รองประธาน Immortals ดับสลดน้ำท่วมปากช่อง คว้า Harley คู่ใจตั้งไว้อาลัย เพื่อนพ้องแห่ส่งแน่นวัด",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qYkJnYktINzUyeElzTlY0Z0QyU3RTeVpxZ2VNVmVURU1sTUdNb2N5TTR1U3RZQjNFWUNic1pDeWVReDJCUDNYYWhUQk9ETHJnZVI2THJR?oc=5",
    "published": "2026-12-24T11:52:51.000Z",
    "source": "COP'S Magazine",
-   "summary": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
+   "summary": "แอ๊ด คาราบาว เตรียมแต่งเพลงรำลึกถึงเพื่อนแท้ที่ด่วนจากไป 'พี่แดง' รองประธาน Immortals ดับสลดน้ำท่วมปากช่อง คว้า Harley คู่ใจตั้งไว้อาลัย เพื่อนพ้องแห่ส่งแน่นวัด &nbsp;&nbsp; COP'S Magazine",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [
     "flood"
    ],
@@ -369,12 +462,12 @@
    "bangkok": false
   },
   {
-   "title": "แอ๊ด คาราบาว เตรียมแต่งเพลงรำลึกถึงเพื่อนแท้ที่ด่วนจากไป 'พี่แดง' รองประธาน Immortals ดับสลดน้ำท่วมปากช่อง คว้า Harley คู่ใจตั้งไว้อาลัย เพื่อนพ้องแห่ส่งแน่นวัด",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qYkJnYktINzUyeElzTlY0Z0QyU3RTeVpxZ2VNVmVURU1sTUdNb2N5TTR1U3RZQjNFWUNic1pDeWVReDJCUDNYYWhUQk9ETHJnZVI2THJR?oc=5",
+   "title": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jTkhYVGQ3eVpXOU5UdVR2UFlWMDNYYXV1NTZzTDloVy15ZFFBMXRoaWJYdmxvOE5ETGgwOGZhRnlRUzJGSWVTMzdWYUNuYVFSY1hBd2N3?oc=5",
    "published": "2026-12-24T11:52:51.000Z",
    "source": "COP'S Magazine",
-   "summary": "แอ๊ด คาราบาว เตรียมแต่งเพลงรำลึกถึงเพื่อนแท้ที่ด่วนจากไป 'พี่แดง' รองประธาน Immortals ดับสลดน้ำท่วมปากช่อง คว้า Harley คู่ใจตั้งไว้อาลัย เพื่อนพ้องแห่ส่งแน่นวัด &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "summary": "\"สุชาติ\" ลุยน้ำท่วมฉะเชิงเทรา! สั่งรับมืออุทกภัยด่วน ผบช.ภ.2-ผู้ว่าฯ ระดมกำลังช่วยชาวบางคล้า &nbsp;&nbsp; COP'S Magazine",
+   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "categories": [
     "flood"
    ],
@@ -401,8 +494,8 @@
    "title": "กทม. กางแผนฟื้นคลองเกาะรัตนโกสินทร์ ตั้งเป้าลดน้ำเสียกว่า 99% เร่งสูบสิ่งปฏิกูลให้เสร็จ 30 ม.ค.70",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pSzdZZHJ3WGlnQWpqdEVCOGhraGYzWXRPU0pDOGRSc0FYdmpSMTUtRmFOaTdrN0ZYN2g3Z0ExUUN2ejJsN0RKVjNRN2VvX1dJTGs5NU9ETDk?oc=5",
    "published": "2026-12-24T10:52:20.000Z",
-   "source": "Matichon Online",
-   "summary": "กทม. กางแผนฟื้นคลองเกาะรัตนโกสินทร์ ตั้งเป้าลดน้ำเสียกว่า 99% เร่งสูบสิ่งปฏิกูลให้เสร็จ 30 ม.ค.70 &nbsp;&nbsp; Matichon Online",
+   "source": "มติชนออนไลน์",
+   "summary": "กทม. กางแผนฟื้นคลองเกาะรัตนโกสินทร์ ตั้งเป้าลดน้ำเสียกว่า 99% เร่งสูบสิ่งปฏิกูลให้เสร็จ 30 ม.ค.70 &nbsp;&nbsp; มติชนออนไลน์",
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "categories": [],
    "depthCm": null,
@@ -657,8 +750,8 @@
    "title": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม.",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VWnpTOW1NLXlMUHNRSm5uR3QzTDRjUUdJVzBWOUc5akc5SU5EZmFCTmhDTW5wdHVFM0s4NzBOR08xQjlicUM1MEdrNzNiWEY3N1hDb1pyTS1HMUhmYVRlNFpIOA?oc=5",
    "published": "2026-12-23T15:21:27.000Z",
-   "source": "Thairath.co.th",
-   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath.co.th",
+   "source": "Thairath",
+   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath",
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "river",
@@ -688,7 +781,7 @@
    "published": "2026-12-23T11:57:05.000Z",
    "source": "COP'S Magazine",
    "summary": "พล.ต.อ.สำราญ ลุยน้ำท่วมเคหะร่มเกล้า ลาดกระบัง แจกข้าว 4,000 กล่อง พร้อมตั้งโรงพัก สน.ร่มเกล้า เป็นศูนย์พักพิง &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "categories": [
     "flood",
     "help"
@@ -1021,7 +1114,7 @@
    "published": "2026-12-23T01:13:00.000Z",
    "source": "Head Topics",
    "summary": "ไทยเผชิญวิกฤตซ้ำซ้อน 2569: น้ำท่วมใหญ่ กทม. Rain Bomb และขยะพิษข้ามชาติ &nbsp;&nbsp; Head Topics",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [
     "flood",
     "weather"
@@ -2652,130 +2745,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
-  },
-  {
-   "title": "ปชป.เสนอ ตั้งบอร์ดสารพิษระดับชาติ แก้ปัญหาน้ำปนเปื้อนจากขยะพิษลุกลามพื้นที่การเกษตร",
-   "link": "https://www.js100.com/en/site/news/view/166635",
-   "published": "2026-12-18T11:59:00.000Z",
-   "source": "จส.100",
-   "summary": "",
-   "feed": "จส.100",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "อุตุฯ ประกาศเตือนฉบับ 5 ไทยตอนบนมีฝน-อุณหภูมิลด กทม.อุณหภูมิลด 2-5 องศาฯ",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSjJCU0FTT05IWlFhTnA5aDJGSUhxX0pnSDhST2tfeGxpVnVSME5GT0NSNk5zbUxZSnFyeS03c1NnVGRrNGowN05LblNkX18xdmJQcF91MGJ4c2FBdV9aXzFCUFdfTWRWUWhWWkMxWUxyQXFXalY5YW94VjFzcWNXMVJJRlVLM011T0E?oc=5",
-   "published": "2026-12-18T11:08:19.000Z",
-   "source": "pptvhd36",
-   "summary": "อุตุฯ ประกาศเตือนฉบับ 5 ไทยตอนบนมีฝน-อุณหภูมิลด กทม.อุณหภูมิลด 2-5 องศาฯ &nbsp;&nbsp; pptvhd36",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "ช้าเข้าไปกันใหญ่! ถ.รังสิตปทุมฯ ฝนตก มีน้ำท่วมขัง เช็กจราจรล่าสุด | สวพ.FM91",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50b0UxNjlFYTR6enAxWUxWMXBPQW5yc09QbTMxVFNSXzJTRnVNTGZVc1V6V04tS2xpX0J6YkNiNnlYTDhQSGVzcm5VekF2WDRseDRQR0ZR?oc=5",
-   "published": "2026-12-18T11:02:58.000Z",
-   "source": "LINE TODAY",
-   "summary": "ช้าเข้าไปกันใหญ่! ถ.รังสิตปทุมฯ ฝนตก มีน้ำท่วมขัง เช็กจราจรล่าสุด | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [
-    {
-     "name": "รังสิต",
-     "lat": 13.99,
-     "lon": 100.62,
-     "kind": "landmark",
-     "outside": true
-    }
-   ],
-   "bangkok": true
-  },
-  {
-   "title": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMjN4bnZ0dDlmbXNlZC1ua3BEUkNvZ0Q5dTBDQUVWeVJ1TUUxR3dCRGpZNl85VTJ2d05MZlZVU2JGZExmZEtic0F5U3lEVXViemxmdWVGenVQYTdTeENfaWd4emF6aWFkZ19wVDU0RGRoalFkWXIzeWtJYXhzRjh6eGd1N0ZKcDZYODBncnNYVEpCZmhEeUE4NWVScldETUI0YjZvT1REYmlrRlFxT1A5YUtmS1NZWm9hbTRhcXhjWFc2eXRZdGduZUVLZXNGQWNTNy02WGx3OTUwZWc?oc=5",
-   "published": "2026-12-18T10:50:00.000Z",
-   "source": "The Star",
-   "summary": "At least 35 Thais recruited in Russia's war with Ukraine, foreign minister says &nbsp;&nbsp; The Star",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "กรุงเทพธุรกิจ. . ‘นิวซีแลนด์’ เตือนประชาชน เตรียมของจำเป็น รับมือโจมตีไซเบอร์ | กรุงเทพธุรกิจNEWS . ในยุค AI ภัยไซเบอร์กำลังน่ากลัวขึ้นแบบก้าวกระโดด จนหลายประเทศ ทั้ง สิงคโปร์ อังกฤษ แคนาดา และล่าสุดนิวซีแลนด์ ต้องออกคำเตือนให้ประชาชนเตรียมของจำเป็นรับมือหากระบบโครงสร้างพื้นฐานล่ม ทั้งน้ำ อาหาร กระดาษชำระ และโดยเฉพาะเงินสด . Announcer | Thananan Yoktham Editor | Parama Tangjarukij . . #ภัยไซเบอร์ #AI #เงินสด #สังคมไร้เงินสด #นิวซีแลนด์ #ออสเตรเลีย #ข่าวต่างประเทศ #ความปลอดภัยไซเบอร์ #เทคโนโลยี #กรุงเทพธุรกิจNEWS #กรุงเทพธุรกิจ #InsightforOpportunities",
-   "link": "https://news.google.com/rss/articles/CBMi0wdBVV95cUxPODBfeGlQTFdFZTJzMmtlV0ZKd1dwdk0xY0VPZXJ1SmJrci1MZFp0d3JlVWtDUXlBZU4zSHY4dHNxR3E1bVlBV3lYVDU5SkhDMGRIcEtqXzZRUlFOZ09uOUh6OTZKVTBfR21YYXVHbUxGdmlGbkl1NjdLZEJzOVJRMGhhWE1fcElLd2RtZDhzOE9rTFBUdmVhTWdYZ19scVRYYWFXbERFZGl3cnZ5cFZmSUlFcWRYNUI4REdra3hOaVNfZmRTZ1BvY3RrN0ZJVEw0VFdwZGp0amdnbXUwaktzMWhLcmlfbEVaVEgySnpfSXlGVW45TlBuRkhJdUxyUkZiVTMyQldYN1NlZEtJWk9jUDZYb3pUWFh1RTRIY1Y0N3haSDFOclRlalNrWkphdmZOWVE0bEJrNWV2a3dGQ2xmUUJobzAwTHI2M0FYU2YxZzlIOEh2LWRBVVI3TDdySUFjU2VyRGFlMDVnWWxibmpPRzdtOHFWc0o1VElVYWVVTUlkV1BScGI3aXNqRzlMWlA4UjAzYl9vT3ltZHBlQ2ZzNlpOaVBPLVlIc21xUFdHNDM5bWJnck1adTBZa1VEeUhuMVVBVmdWVWJfMzFQN3VnNS02UnFHQ3Z6ejZWT0lObU9pc2RTTVRRNzlkcHl2bkZpUWxVcTNrSThVX2ozV01KZnZIajZodFlaUy1CNVI1c2g4d09nNHh1aG1Ja1o0ZFoyb1BIeTgyaGlQNHozSy1OQlU0cHp4SjBIeTN5REdCNWFqTUhkZUt6NS1HamVmSkNCTnpHVWZZWWRNeUZpOXRDazVQNExwejlPQVk3elNkVW9vS2hOVnN2Wlg5X19LcHMzQmVjQnlvWHJUQ1NETHUtbjZ0LVkxNHREakR5cmVwRFh6NGxyQVJCM21OdHhEVVRWN1l1YXdjSmgzTHZ4M0xSY1MzVndIY0tYdnJGSFZpWHhXZjNEZkEyWDBfN0E0MVczQnQyOXE3YkxBdnpiaUlqQW5JV0N6NTBMNURjTnl0RDEtTW1oRjhhdXFxQm1Cb2x1RXBRaGg0S2F6VmxTRUZ3OVhIb1VmZWhjX24teUw1cHpITGxLSGstR09jWUpvX0Myb284aU04VVlmUmVQMy01SW9DZllaUEhPTmtaU3VhTGtWd3hLOHpRR3ZoNWtRVklCdVJyY3g4MEFNWUV6bG51VXVvMURYQWRRLTFjWTh4enhMaUc5ZDY5TjJMSGJEd0lBVXM4QzlVSUtDQXBqcTBpTFR3SWhQREhUOG5sRDFaQmZzb0xkYXpoYm04SGI1RHBtaVVV?oc=5",
-   "published": "2026-12-18T10:45:16.000Z",
-   "source": "Facebook",
-   "summary": "กรุงเทพธุรกิจ. . ‘นิวซีแลนด์’ เตือนประชาชน เตรียมของจำเป็น รับมือโจมตีไซเบอร์ | กรุงเทพธุรกิจNEWS . ในยุค AI ภัยไซเบอร์กำลังน่ากลัวขึ้นแบบก้าวกระโดด จนหลายประเทศ ทั้ง สิงคโปร์ อังกฤษ แคนาดา และล่าสุดนิวซีแลนด์ ต้องออกคำเตือนให้ประชาชนเตรียมของจำเป็นรับมือหากระบบโครงสร้างพื้นฐานล่ม ทั้งน้ำ อาหาร กระด",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtZVNGVHl4QjdEM2xkRjFBSmFNUWxRTWlPNnM4ck9YQ1ZfbzFJRFc3ZElCSnZ2QTExQXlnclpZTXFFS2R6U0FScXpXNFhYdXFXMEVsVUJJdWNldTE5ektzS3dLcXRWZUxiTThBSWRUbFJScGdFanhzYVZEeEU?oc=5",
-   "published": "2026-12-18T10:28:41.000Z",
-   "source": "The Bangkok Insight",
-   "summary": "สภาพอากาศวันพรุ่งนี้ 19 ธ.ค. ภาคเหนือ-อีสาน อากาศเย็นถึงหนาว 31 จังหวัดยังมีฝน &nbsp;&nbsp; The Bangkok Insight",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "ช้าเข้าไปกันใหญ่! ถ.รังสิตปทุมฯ ฝนตก มีน้ำท่วมขัง เช็กจราจรล่าสุด",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50eS1DRk9HVmxYLWFic1ViaWw5ajE5SmpucVNueUZHblRCZVhnNFNHTU5BRjVESUZ4ZDRKVm4yamtUN0NkQml3UC1NOW1QQQ?oc=5",
-   "published": "2026-12-18T10:17:50.000Z",
-   "source": "สว พ. FM 91",
-   "summary": "ช้าเข้าไปกันใหญ่! ถ.รังสิตปทุมฯ ฝนตก มีน้ำท่วมขัง เช็กจราจรล่าสุด &nbsp;&nbsp; สว พ. FM 91",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [
-    {
-     "name": "รังสิต",
-     "lat": 13.99,
-     "lon": 100.62,
-     "kind": "landmark",
-     "outside": true
-    }
-   ],
-   "bangkok": true
-  },
-  {
-   "title": "ของขวัญปีใหม่ 2570 \"สุวรรณภูมิ\" เปิดให้จอดรถฟรี 4 วัน เช็กเลยที่นี่!",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vOXFQRDRoNHctejdHWkR5emh3Y0RubDhuUy10dEk1QnF2R3R3S00ySkQtbmdDQ28wYUEtNHpsVmh3UWVGYzhUa2wzVGx3a0k1WmJxNQ?oc=5",
-   "published": "2026-12-18T10:15:36.000Z",
-   "source": "TNN",
-   "summary": "ของขวัญปีใหม่ 2570 \"สุวรรณภูมิ\" เปิดให้จอดรถฟรี 4 วัน เช็กเลยที่นี่! &nbsp;&nbsp; TNN",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "parking"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
   },
   {
    "title": "เกาหลีใต้เร่งกำจัดคราบน้ำมันรั่วไหล จากเหตุเรือบรรทุกน้ำมันชนกัน",
