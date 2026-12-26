@@ -1,30 +1,30 @@
 {
- "generatedAt": "2026-12-25T22:08:16.224Z",
+ "generatedAt": "2026-12-26T02:34:48.206Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 38
+   "count": 32
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 16
+   "count": 13
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
@@ -34,29 +34,169 @@
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 33
+   "count": 30
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "feed": "Google News (EN): Bangkok flood",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 25
   },
   {
    "feed": "จส.100",
-   "ok": false
+   "ok": true,
+   "count": 2
   }
  ],
  "items": [
+  {
+   "title": "กรมอุตุฯ เตือนหนาวแรง! อีสานอุณหภูมิลด 4–8 องศาฯ",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGxmZV9LS2g4TE5sV2lhTG45QmhZSk1SdE5yblh0bWNpZzFTU0lDSW1QSTA3ZDVueXJoUHNHUkJ1UlJQVGR1ZFQtUnRaQXRYUk1IVmczUlRFblpDTzhFVnNoZTNoUGJLbUZ1eGk5RXQzcTNqMFd1aVdGR1B1WTN0NC1uV1Y?oc=5",
+   "published": "2026-12-26T02:06:00.000Z",
+   "source": "ททบ. 5",
+   "summary": "กรมอุตุฯ เตือนหนาวแรง! อีสานอุณหภูมิลด 4–8 องศาฯ &nbsp;&nbsp; ททบ. 5",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "แด๊กซ์ (อดีต) บิ๊กแอส โพสต์ถาม หลังเคยบริจาค 1.5 แสน ช่วยน้ำท่วมกับ กัน จอมพลัง",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43WHFKbjNaemJhZ3BQMWo5QlJiejNFdTZJRmpQM21rdXNtMUhGRzBxVUFKZXgzVDloblZYYmllbWtRdGhrc09kYlVGNHN2TU9L?oc=5",
+   "published": "2026-12-26T02:01:00.000Z",
+   "source": "Thaiger",
+   "summary": "แด๊กซ์ (อดีต) บิ๊กแอส โพสต์ถาม หลังเคยบริจาค 1.5 แสน ช่วยน้ำท่วมกับ กัน จอมพลัง &nbsp;&nbsp; Thaiger",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood",
+    "help"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "พยากรณ์อากาศวันนี้ 26 ธันวาคม 2569 ไทยตอนบนอากาศหนาวลงอีก ภาคใต้ฝนหนัก",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qWWo5QmtuNGRLLVJTSWVRbWhRTkQwZFdQZENkSzQ3Mm1VOFhUTzFXZ2lHRDZsWFlwM2lGdFJuNURMVHU0OWZmNElpaHZERkVxdFFwc1M2RVdhd0NwbVNxYnpSbGpzM3A3RkdJei1n?oc=5",
+   "published": "2026-12-26T01:50:00.000Z",
+   "source": "Head Topics",
+   "summary": "พยากรณ์อากาศวันนี้ 26 ธันวาคม 2569 ไทยตอนบนอากาศหนาวลงอีก ภาคใต้ฝนหนัก &nbsp;&nbsp; Head Topics",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "อุตุฯ เตือนมวลอากาศเย็นระลอกใหม่ อีสานหนาวลง 3-5 องศาฯ ใต้ระวังฝนหนัก-คลื่นสูง",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yVHJVdUNjaUZ1OExRQVBBQ2thWE41dEpGTDhNY1VYMXFRZEEtVENINk5DMWh6M3Z5QlhEajFWTE1Cd2RGNnBhU0R6aklLdw?oc=5",
+   "published": "2026-12-26T01:15:38.000Z",
+   "source": "สยามรัฐ",
+   "summary": "อุตุฯ เตือนมวลอากาศเย็นระลอกใหม่ อีสานหนาวลง 3-5 องศาฯ ใต้ระวังฝนหนัก-คลื่นสูง &nbsp;&nbsp; สยามรัฐ",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "สภาพอากาศวันนี้ 26 ธ.ค. มวลอากาศเย็นระลอกใหม่ปกคลุมไทย! อีสานหนาวลง 3-5 องศา ใต้ฝนหนัก-คลื่นสูง 4 เมตร",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tNGdKcEI2T0JMUXlOeDd1RWF2SzhZNEJCYzFCNUtNcEE1WE1SRFZwanktZlhRNWdCdXRxSjVRc0RibU85Q19lZzlnbmFta2xkSzBCR2VGTGMwdHhTRmJJYTd0bzNtdXJoUVhBRDQwRUd3UmdxUDRMV0hyVUo?oc=5",
+   "published": "2026-12-26T01:06:58.000Z",
+   "source": "The Bangkok Insight",
+   "summary": "สภาพอากาศวันนี้ 26 ธ.ค. มวลอากาศเย็นระลอกใหม่ปกคลุมไทย! อีสานหนาวลง 3-5 องศา ใต้ฝนหนัก-คลื่นสูง 4 เมตร &nbsp;&nbsp; The Bangkok Insight",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "หนาวส่งท้ายปี! อุตุฯ เตือน 26-29 ธ.ค. ยอดดอยหนาวจัด 2 องศาเซลเซียส",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qOXlFUTRWaFdmTGJnOU9CS25OcURMdzU5dFRadm1FTEV6Q09pSVZsenlWVEtReG4yY2l6TjFQLWMyYTBfM21xSVp5TTVBaE5kY3RwQzV4Mjk?oc=5",
+   "published": "2026-12-25T23:58:09.000Z",
+   "source": "Thai PBS",
+   "summary": "หนาวส่งท้ายปี! อุตุฯ เตือน 26-29 ธ.ค. ยอดดอยหนาวจัด 2 องศาเซลเซียส &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง | Shorts",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNjU2emZ4ZXR3V1phUFc4dkVPa0N1Vk9mZF90U0hHcFFkbkRzUHUzQVlVMXRJRGU1RlROWkVYUFRWMDFQUmg1SWVGZEpISXF1c29XZXRORXQwQQ?oc=5",
+   "published": "2026-12-25T23:54:10.000Z",
+   "source": "Workpoint TV",
+   "summary": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง | Shorts &nbsp;&nbsp; Workpoint TV",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "สภาพอากาศวันนี้ กรมอุตุฯ เตือน อากาศเย็นถึงหนาว อุณหภูมิลดฮวบ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSd1FoaXd6bWxnVG5aMEVsWW0xUmJKdWlidF96RGQ4VHQtaGkwSktucGJlRG9FaDd2OFkzcG5RaU9EWklhZWdvS3ZUeldfenpjVC1qOE5kU0k4MHVObzBJa2dvQQ?oc=5",
+   "published": "2026-12-25T23:32:00.000Z",
+   "source": "ข่าวสด",
+   "summary": "สภาพอากาศวันนี้ กรมอุตุฯ เตือน อากาศเย็นถึงหนาว อุณหภูมิลดฮวบ &nbsp;&nbsp; ข่าวสด",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "Bangkok’s flood lessons keep washing away",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeUpGVnBxaXR0RVNPcWNKUFRKcDhkaWxtQlg1UUdEMHNOV2lOVnFYYUxJeTlvc1RkN2tIU1ZyZzZXXzRQbU9fcDZXbkV4Y0FDNDgydkdOMFJvTWpmaWFoWjZXN01LQXIwTWFvYmM4aFMydW5iMFpwUXJDb1JjZ3ZEb3ZmS0w?oc=5",
+   "published": "2026-12-25T23:00:00.000Z",
+   "source": "East Asia Forum",
+   "summary": "Bangkok’s flood lessons keep washing away &nbsp;&nbsp; East Asia Forum",
+   "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "El Nino rains push Paraguay River to record high as storm deaths mount",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXpJRkNINXFnUGw3aHh1a0ZCQXJVOWhzUWI5NmphVXBGR21ZcnBSQ3JCSWhBamwzWXdqY1pCdU4yaFdhdHF2SnllLUREeThIcHBRcl9wakVxQ1RiNjBReEV5dmVta1U5SW9XSDRXekRCSl91Sm4ydWdTeWRVSGpiTFlCTDF2MGJBX0wtcjZiaHNsWlRhQ0pGQVNybUpVRmNEd2RDQ2dWbVlxclgzbFo2a0lR?oc=5",
+   "published": "2026-12-25T19:45:00.000Z",
+   "source": "Bangkok Post",
+   "summary": "El Nino rains push Paraguay River to record high as storm deaths mount &nbsp;&nbsp; Bangkok Post",
+   "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
   {
    "title": "กรุงเทพธุรกิจ. . ปี 2570 เศรษฐกิจสาหัสกว่าเดิม? ‘ไทย’ โตตามเพื่อนบ้านไม่ทัน | DEEP Talk . จับสัญญาณเศรษฐกิจโลกปี 2027 เสี่ยงแค่ไหน? หลังหลายปัจจัยยังรุมเร้า จับตาสงครามตะวันออกกลางจะจบหรือปะทุรอบใหม่ ซึ่งจะมีผลต่อราคาน้ำมัน เงินเฟ้อ และอัตราดอกเบี้ย ด้านสงครามการค้าแม้สหรัฐ-อิหร่านตกลงขยายเวลาพักรบออกไปอีก 6 เดือน แต่พร้อมปะทุได้ทุกเมื่อ เมื่อสหรัฐเดินหน้าควบคุมการส่งออกชิปไปจีน ทำให้ปักกิ่งจ่อโต้กลับหยุดส่งแรร์เอิร์ธ . พร้อมติดตามความเสี่ยงเม็ดเงินลงทุน AI จะชะลอหรือไม่ กังวล AI เก่งเกินควบคุม ถูกนำไปใช้โจมตีไซเบอร์ อาจทำให้อุตสาหกรรมถูกแตะเบรก . ด้านเศรษฐกิจไทยยังติดบ่วงโตต่ำรั้งท้ายเพื่อนบ้าน การฟื้นตัวแบบ K-Shape มีโอกาสถ่างออกจากกันมากขึ้น จนกลายเป็นบาดแผลเชิงโครงสร้างถาวร . รายการ DEEP Talk ของกรุงเทพธุรกิจ ชวนคุยกับ ดร.อมรเทพ จาวะลา ผู้ช่วยกรรมการผู้จัดการใหญ่ ผู้บริหารสำนักวิจัย ธนาคาร ซีไอเอ็มบี ไทย ดำเนินรายการโดย ไอซ์ อาชวินท์ สุกสี . #เศรษฐกิจไทย #สงครามการค้า #ชิป #AI #DEEPTalk #กรุงเทพธุรกิจ #InsightforOpportunities",
    "link": "https://news.google.com/rss/articles/CBMivwVBVV95cUxNVk43Q3NYYUFNcktsNGJmQTNjX2NxY205c3RIR09PSGVZc2UwVVdFUDdvOFdSUGNDQ3VRQ2JfLXhJYkdwNGFMR2RNWTk1TFpQSXdMVWQ5dnRULWpUU3dyVG1KYnJHdk9QSkJsSXczS3dBZDdGNkVYQU5SWGtnb3pVN2o3akZQTDU4XzJNeUxRbUg2M19tTTlNc3htVnhmTnlxNmVNZEhMVVR3UC12RHJFamZORzlQdEtNNmgxeExnWEJDRlpiZ1kzM1Nob3hfNDhSWjZVd1hTajl2VzBneW53aEZqbVNVSUtrTEMybWFPSjkwQ1JHMnJfSjVVa2hmR042amkxOGJTSVJJdXdxS2Jxa0d3QU1xSHI0OTNDWVhSa2M1czJLQUFTa3p2SE9IYTROOVRtV1czTWZ6Ry1EeS1xM2lkS0VQLW1RQ05FQkM4cThtY1BOcTNQQmkwQU9Hd0dNN0JuZmJBYUtVRDVJUl8zS2dmN2t5S0lNZ0UtZ083UzZnd0xseFNTWmJJWVJLa01CS2pzM1IxZENGSjNIRXh2OHUzVmVJa0RSTjdLRGpHMTI1ZFVDaF9ubUQwcUtucFpWNVI1YjFyR1k3RE80dVNrREs3ekdvMm42SWhXMVlGZmRvVGZwRGZPQTQ2azgzdGZOVS15czVXSTBYQzVrRmFEaVRFejZ1NnVUZGRONkgyU09maUE1ZzRkckdPUFFlZElKRHYxVnJwV2tEa2hySEQ3V3kyZzNEZE5yblhBaDkyZFhIeFNNN1Q0UjgzUENFNG5tbEdRVmF2LWZVQmNicGh2dXhKdkdrcFkwcldPZmNXU191dzZXTWZCdzhpRkl5VUlhWFUzeVlsQk1QR3dSR2Q4a09uS0pGYlV0V0V2aGVIQzAwcWk3elhDdlB1UkJpNW13X1pnNjNZZlpKYmFnaEJj?oc=5",
@@ -155,6 +295,21 @@
    "bangkok": false
   },
   {
+   "title": "ข่าวดีรับคริสต์มาส ปภ.โอนเงินเยียวยาน้ำท่วมเพิ่ม 2,744 ครัวเรือน กว่า 19 ล้านบาท",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhR0FUM0ZpaDF6emxHQUkxUHFLUGhoMHlMa2g0am1SRjRzeWY3SWFGcDB5WG91Q1pRYThVaUpfempXWUlNaS1lTl9hNVpYd0JIRlNxeE9ORFI?oc=5",
+   "published": "2026-12-25T09:00:22.000Z",
+   "source": "Matichon Online",
+   "summary": "ข่าวดีรับคริสต์มาส ปภ.โอนเงินเยียวยาน้ำท่วมเพิ่ม 2,744 ครัวเรือน กว่า 19 ล้านบาท &nbsp;&nbsp; Matichon Online",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood",
+    "help"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "สุริยา เยาวสังข์ ดาราดังยุค80 วอนเร่งรัดเงินเยียวยาน้ำท่วมแฟลตคลองจั่น",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93ZjFEZnBIeDlmSi1jVzFEd3R1N3FJemE3SG9vYm1maS1TQVNFWExaT3I0cjU2eF9JcmRaSkkyemowQndOTUswVjVFZWRRRzBFRDZsa1F3Z0E3NjdPZWhEV211UQ?oc=5",
    "published": "2026-12-25T08:21:00.000Z",
@@ -182,20 +337,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
-  },
-  {
-   "title": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง | Shorts",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNjU2emZ4ZXR3V1phUFc4dkVPa0N1Vk9mZF90U0hHcFFkbkRzUHUzQVlVMXRJRGU1RlROWkVYUFRWMDFQUmg1SWVGZEpISXF1c29XZXRORXQwQQ?oc=5",
-   "published": "2026-12-25T07:30:45.000Z",
-   "source": "Workpoint TV",
-   "summary": "เจอต้นเหตุน้ำท่วมกรุงเทพฯ แล้ว! #workpoint23 #โต๊ะนี้มีจอง | Shorts &nbsp;&nbsp; Workpoint TV",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
   },
   {
    "title": "PRIN ถอดบทเรียนน้ำท่วมเปิด 3 แนวทางออกแบบบ้านคิดเผื่อความเสี่ยง เพิ่มความปลอดภัยระยะยาว",
@@ -248,6 +389,18 @@
     }
    ],
    "bangkok": true
+  },
+  {
+   "title": "เกาหลีใต้เร่งกำจัดคราบน้ำมันรั่วไหล จากเหตุเรือบรรทุกน้ำมันชนกัน",
+   "link": "https://www.js100.com/en/site/news/view/166778",
+   "published": "2026-12-25T05:45:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "กรมอุตุนิยมวิทยา. . รายการอากาศบ้านเรา ประจำวันที่ 25 ธันวาคม 2569 เวลา 12.30-13.00 น. วิทยากร : วุฒิพงศ์ หนูบรรจง ผู้ดำเนินรายการ : ชนานันท์ จั่นเทศ ผู้ควบคุมเสียง : ปุณณภา เอี่ยมสกุล/พรปวีณ์ เทียนคำ ผู้ควบคุม Facebook Live : สุพัตรา โคตรสวรรค์",
@@ -368,6 +521,18 @@
    "source": "LINE TODAY",
    "summary": "เช้าวันนี้ ชลบุรี น้ำหนุนสูงมาก | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
    "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ป.ป.ช. ชี้มูลเจ้าพนักงานสรรพสามิตจ.อุดรธานี กับพวก เรียกรับเงินผู้ค้าน้ำมันเสนออัยการสูงสุดฟ้องอาญา-ฟันวินัยร้ายแรง",
+   "link": "https://www.js100.com/en/site/news/view/166774",
+   "published": "2026-12-25T02:53:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
    "categories": [],
    "depthCm": null,
    "places": [],
@@ -2678,112 +2843,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
-  },
-  {
-   "title": "อุตุฯ เตือนอากาศหนาวลง คลื่นอ่าวไทยสูง 20-24 ธ.ค. 69",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kUnEzY2E4T0tTQ1l6NS14eHY4RTI2b0xQZ1U4TndTdHZvQjZUUVBUOXJfNmxITjlTTmVPRDhWX3NacTNLMnFWMmFlcFV0MWNjWHJGVG9TMA?oc=5",
-   "published": "2026-12-19T02:12:45.000Z",
-   "source": "สยามนิวส์",
-   "summary": "อุตุฯ เตือนอากาศหนาวลง คลื่นอ่าวไทยสูง 20-24 ธ.ค. 69 &nbsp;&nbsp; สยามนิวส์",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "แน็ก ชาลี โอนช่วยน้ำท่วมเชียงราย 5 แสน ขอไม่แท็กชื่อ แต่ ก้อง ห้วยไร่ ไม่ยอม ! รูปที่ 8",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qU2ptc2JQeWJZRDBsR0duTjlCYXRLNDFWV0l4VnZ5cnZpNFhFWUljdUpsQnZjR2lmVG9SSmN4YkNlakhqR1Z5YVdfTWJHNThEeEc0OFJWY1NaUQ?oc=5",
-   "published": "2026-12-19T01:58:47.000Z",
-   "source": "kapook.com",
-   "summary": "แน็ก ชาลี โอนช่วยน้ำท่วมเชียงราย 5 แสน ขอไม่แท็กชื่อ แต่ ก้อง ห้วยไร่ ไม่ยอม ! รูปที่ 8 &nbsp;&nbsp; kapook.com",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "อุตุฯ ประกาศฉบับที่ 6 เตือนหลายจังหวัด \"อากาศหนาวเย็น\" อุณหภูมิลดลง 4-6 องศาฯ",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oZkdOQXhSNWs4VGpQbFJZQkxZbzB6bEg4SHJ1LVdVbERacnJ6UHVPSlNKWTlPVUdENjVfVXd5SXA3QldxVTZqYkFGTFBqdHBtd3R5TnY2YnA?oc=5",
-   "published": "2026-12-19T01:50:42.000Z",
-   "source": "Thairath.co.th",
-   "summary": "อุตุฯ ประกาศฉบับที่ 6 เตือนหลายจังหวัด \"อากาศหนาวเย็น\" อุณหภูมิลดลง 4-6 องศาฯ &nbsp;&nbsp; Thairath.co.th",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "กรมอุตุฯ เตือนชาวเรือระมัดระวังการเดินเรือทะเลฝั่งอันดามัน",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NeVVUcU5fdmwwZXZnMjdYV0h4SVZabFNxZWRLRlJXTjYxYnBfUnAzMXNITW1YLXo2Y2xvUkdLbW8yUTB2OFBJWWFWeVdKR3lDcnN5NElzSGs?oc=5",
-   "published": "2026-12-19T01:44:14.000Z",
-   "source": "Thai PBS",
-   "summary": "กรมอุตุฯ เตือนชาวเรือระมัดระวังการเดินเรือทะเลฝั่งอันดามัน &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "มวลอากาศเย็นจากจีนบุกไทย เจอฝนปะทะก่อนหนาวฮวบ อีสานลดลง 4 องศาฯ",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50UG9GR1BvYUx6WnN5T09IMUV4YzUyUDRhb01KQzdyT2RoRVB4cUszYzFMM2l1Qk1URGhlNHA1a0lRTDN4U3JnTHpOdUNxbHJOaEVfUTNueDNkaXcxRnBmVVgweV9kdw?oc=5",
-   "published": "2026-12-19T01:02:00.000Z",
-   "source": "bangkokbiznews",
-   "summary": "มวลอากาศเย็นจากจีนบุกไทย เจอฝนปะทะก่อนหนาวฮวบ อีสานลดลง 4 องศาฯ &nbsp;&nbsp; bangkokbiznews",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "พยากรณ์อากาศประจำวันที่ 19 ธันวาคม 2569 กรุงเทพและปริมณฑล มีฝน/ฝนฟ้าคะนอง ร้อยละ 20 ของพื้นที่ อ่านต่อคลิก >>> https://www.fm91bkk.com/newsarticle/83906 #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ข่าวสวพFM91",
-   "link": "https://news.google.com/rss/articles/CBMisgdBVV95cUxPYmNCYkI5ck9VMlp6eVdMVWtadHk2RzJLZE9COHpWQVJxZWg1dHRmUW9SQkZYV2NCVi1aRnBxTjdUWnFWRjFVNGpvUHhZbTZsYndJVklPVXRzczFNWVMzNUhiY3l0YTJaVVRhUWhtMFFaN0cxbjJaLXhrVWo2eFBaaENSQnpMYkhKcXFSeHQtcXBZZUFYTVQtT09fRU1tdndJOFM0RnNxd0ZzLUFTNGxkWFJwQzZJRVRLck1DZWtHM0xabnBTMVB5bmE4N1pBQWZEdGJZUWxkWlNwb2xLdnhtdVQ0elN4aVZJbWdoT0xyNWRZc2ZUMmo4bnJBNUZ4THN3UFlzYkdoQV9Oc0VzcFpXdmVjM2t1ekszemxTU3N2ZUdNTHJ0dFl4Y2hTWklTcmR0b1Q5eU1IcHJ5RzlUVjlRTVViVmNaSUloRGpTb0V0THF6MWV5LWlvanFxSzdxNmJESU1GZ0lUYU5IWFN3UFNQNl9kQ2JpOG50dzZlRGtqSXJWbzZnQ3lVSzg2dWJhTF9fdXFVMVluLWUtUDVWM2toa1p5QlVuWG1oT1hXbnBCVlhzVzhEVnN1RG1VU0xNT0hwcHROckZpZURmZGRYV1BHcWNZa0V3WHlNSGxpanZQVUV5MTU3Zm1JV20tdnYyb213ZHBkbmk2MlQxZGpGWVp2QnV3RUwtNzV5RXFIdFZkM0RyeEl4dnlfbFdjRWNtbmQwRlZvaUlvMHdDMlA0dG51ZWc1b3ZnNXFudWIxODRCdm43Y2cxNFdLWTRESHFUNmNENkg4OGpuaWZPSHRXX3dyOGpIczk5d29Fem9qMldXNjFUQVRfdlNvQlJ2WUQ0RGxDQXMxTE52TjI5V0Q1c0FJSEE0TkpTeGt2TGNkRHFQdWxpVU1DSENsX1Zqb01KQlkwdjNEbmF3QjdiQUhPYWdVMU1SUnhYNXRXZTd6cVg1ZXQtc0RHNi1kSjNkanNaWENGTmI0ZEVWeWZCNW43LTF4WTRpRmRsWHUwMV8ybVRRRUduMXViQnJBcjZORC1ZVHF2aHBRRHNLbXp0bGRBZUJfSl9qVGRLNGNqUnJHNGk2YU9IM2hSOXNRdGZCcW9pWmhQYk9uNXJSZ2RCY0YyWTVkbUt6YzY1ZTc1MUF6clk1Y011NkJsOGlHeFFjTkloVFh4SmIwMWQ2SlY0TkI0bTN0OEctNnhfb3VVQ3hzU0hFa0wxaEhiZ1J5MGt2ZkxmSVVQeXJueVJES3NuanZlbnl4NTJn?oc=5",
-   "published": "2026-12-18T23:47:11.000Z",
-   "source": "Facebook",
-   "summary": "พยากรณ์อากาศประจำวันที่ 19 ธันวาคม 2569 กรุงเทพและปริมณฑล มีฝน/ฝนฟ้าคะนอง ร้อยละ 20 ของพื้นที่ อ่านต่อคลิก >>> https://www.fm91bkk.com/newsarticle/83906 #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ข่าวสวพFM91 &nbsp;&nbsp; Facebook",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "เกาหลีใต้เร่งกำจัดคราบน้ำมันรั่วไหล จากเหตุเรือบรรทุกน้ำมันชนกัน",
-   "link": "https://www.js100.com/en/site/news/view/166778",
-   "published": null,
-   "source": "จส.100",
-   "summary": "",
-   "feed": "จส.100",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ป.ป.ช. ชี้มูลเจ้าพนักงานสรรพสามิตจ.อุดรธานี กับพวก เรียกรับเงินผู้ค้าน้ำมันเสนออัยการสูงสุดฟ้องอาญา-ฟันวินัยร้ายแรง",
-   "link": "https://www.js100.com/en/site/news/view/166774",
-   "published": null,
-   "source": "จส.100",
-   "summary": "",
-   "feed": "จส.100",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
   },
   {
    "title": "น้ำมันขึ้นเล็กน้อย! ซาอุลดกำลังการผลิต-ทองร่วงต่อเนื่อง",
