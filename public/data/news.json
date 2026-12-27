@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-27T10:01:40.584Z",
+ "generatedAt": "2026-12-27T16:53:55.926Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 29
+   "count": 26
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 36
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -24,12 +24,12 @@
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 18
+   "count": 16
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 2
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
@@ -39,36 +39,91 @@
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 21
+   "count": 19
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "feed": "Google News (EN): Bangkok flood",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 14
   },
   {
    "feed": "จส.100",
-   "ok": true,
-   "count": 2
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "จิตอาสา เผย ไม่มีกันจอมพลัง ก็มีอีกหลายคนที่อาสาช่วยผู้ประสบภัยน้ำท่วม | TOJO NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsVTc1NGFXNlRYNjZZVUI2cm9yQkRpOUlIc1ZveWZENWNFZmNVeFhmWm9XZ0ttS2tudTE1RkxzbnpoNnJoeDRyR3p3ek9MNGE5cUlsak9n?oc=5",
+   "published": "2026-12-27T14:02:26.000Z",
+   "source": "LINE TODAY",
+   "summary": "จิตอาสา เผย ไม่มีกันจอมพลัง ก็มีอีกหลายคนที่อาสาช่วยผู้ประสบภัยน้ำท่วม | TOJO NEWS &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "น้ำในเขื่อน ล่าสุด ภาคตะวันตกสูงสุด 93% เขื่อนใต้ยังรองรับฝนได้",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZWktKZ1BGNVdfNkt3NDE0NEhQVWZqOFNZbEREV3BOX25femQ0SDJYQlpLcHpkNGo5YVJPNXRhT1RDWUhjWUNBZ3U0ZDJtY0NScG05M1RXRjdtSWZOWE5qdUNaSm4yQQ?oc=5",
+   "published": "2026-12-27T12:54:00.000Z",
+   "source": "bangkokbiznews",
+   "summary": "น้ำในเขื่อน ล่าสุด ภาคตะวันตกสูงสุด 93% เขื่อนใต้ยังรองรับฝนได้ &nbsp;&nbsp; bangkokbiznews",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "river"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "กรมอุตุฯ เตือน “ไทยตอนบน” หนาวระลอกใหม่ อุณหภูมิลด 2-5 องศา ใต้รับมือฝนหนัก-คลื่นสูง",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLbEdlTmN4Z09QTzB1ZnVSLUZNZm5zcmVlN2RCaXBNbUJTcFlJS2gzSnc1RVVJWkJfNGxUeGltNW1lc3lTaWpvUDgyTFpTY0JNZ0hWMWtR?oc=5",
+   "published": "2026-12-27T08:46:56.000Z",
+   "source": "LINE TODAY",
+   "summary": "กรมอุตุฯ เตือน “ไทยตอนบน” หนาวระลอกใหม่ อุณหภูมิลด 2-5 องศา ใต้รับมือฝนหนัก-คลื่นสูง &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "“เอกวาดอร์” ฝนถล่ม-น้ำท่วม ปชช.เร่งอพยพออกจากพื้นที่",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qYzRzRmViN0xqdU5sZlFGOE5FOEF2cUVka0Ffa3hKMUNSUkhKUlJndTA3aVg5TS0tVFpFdWp6TXFIak1DMjNNUTZ3YVdGdkVCNnRz?oc=5",
    "published": "2026-12-27T08:44:38.000Z",
    "source": "TNN Thailand",
    "summary": "“เอกวาดอร์” ฝนถล่ม-น้ำท่วม ปชช.เร่งอพยพออกจากพื้นที่ &nbsp;&nbsp; TNN Thailand",
-   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood",
     "weather",
     "help"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ฮอกไกโดอ่วม พายุหิมะถล่ม ยกเลิกกว่า 200 เที่ยวบิน รถไฟหยุดวิ่งหลายสิบขบวน",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qY2tCZFdnZHlwSVJCMHNISVpsUkwwLWNEaGI3Wk5PVVNIdkhCcGYyT2ZtWmRWLXR3S19sN2JwbFFEaFd4QWdNYk5EazdIRWtLaXJWeEt5ajEyUTA?oc=5",
+   "published": "2026-12-27T07:54:11.000Z",
+   "source": "Thairath.co.th",
+   "summary": "ฮอกไกโดอ่วม พายุหิมะถล่ม ยกเลิกกว่า 200 เที่ยวบิน รถไฟหยุดวิ่งหลายสิบขบวน &nbsp;&nbsp; Thairath.co.th",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "weather"
    ],
    "depthCm": null,
    "places": [],
@@ -99,12 +154,64 @@
    "bangkok": true
   },
   {
+   "title": "ปลัดกทม.ยกระดับแก้ปัญหาฉับไว‘น้ำท่วม-ไฟไหม้-ฝุ่น-เสียง’ | Khaosod",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vTnJBeWc4bi14bXZMb05sRHNyeHF4SkptdUhIbFBSLXozc2hVZXdJZkdIRVB5bmNZNkxJaDNUdlM0YlE2SE96V1RqdzhTUENjRW5sdlRR?oc=5",
+   "published": "2026-12-27T07:01:46.000Z",
+   "source": "LINE TODAY",
+   "summary": "ปลัดกทม.ยกระดับแก้ปัญหาฉับไว‘น้ำท่วม-ไฟไหม้-ฝุ่น-เสียง’ | Khaosod &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "สมุทรปราการอ่วม! น้ำทะเลหนุนสูง ท่วมตลาดปากน้ำ รถติดหนัก",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PUEJUd1lEbzVBY0Qya2RGTHhlUUhMeC1wREthdVgtNGVxWDFFNnpnNlRZaEloemVraXh2aEdhQS1WN0F2cDhqXzhVMEdUWWllYVNjdnMwRURxZC1jS3dDSjlyNERfUQ?oc=5",
+   "published": "2026-12-27T05:39:00.000Z",
+   "source": "bangkokbiznews",
+   "summary": "สมุทรปราการอ่วม! น้ำทะเลหนุนสูง ท่วมตลาดปากน้ำ รถติดหนัก &nbsp;&nbsp; bangkokbiznews",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "river",
+    "traffic"
+   ],
+   "depthCm": null,
+   "places": [
+    {
+     "name": "สมุทรปราการ",
+     "lat": 13.6,
+     "lon": 100.6,
+     "kind": "landmark",
+     "outside": true
+    }
+   ],
+   "bangkok": true
+  },
+  {
+   "title": "เช้านี้ทั่วไทย อากาศเย็นถึงหนาว เตือนภาคใต้ระวังน้ำท่วม",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55YWhPMEtWYXhiODhoa1VJSlBmcUxqRVZyVEdlaXZXXzV5di1vR1djekxmejltZ1JZSjhWVlpTNHJDUFNUS3FXMWQyc3F3QzVHV0V3?oc=5",
+   "published": "2026-12-27T04:53:03.000Z",
+   "source": "TNN Thailand",
+   "summary": "เช้านี้ทั่วไทย อากาศเย็นถึงหนาว เตือนภาคใต้ระวังน้ำท่วม &nbsp;&nbsp; TNN Thailand",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "น้ำทะเลหนุนสูง สมุทรปราการ เตรียมพร้อมริมแม่น้ำเจ้าพระยา 27 ธ.ค.",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyZ20wQkZpT2VDTXpMcThPdDJKWU1RNHZSLXdjM3lOSk9ERzZPd05maDJJMXZkRmZOUERLRzM0dnlmVWJ4X3ZvUHFULW9PQVZsVXZXcWdVOFoxMmZmeUNTQ0l6ckJWSW5MNU5sRUJn?oc=5",
    "published": "2026-12-27T04:40:00.000Z",
    "source": "Head Topics",
    "summary": "น้ำทะเลหนุนสูง สมุทรปราการ เตรียมพร้อมริมแม่น้ำเจ้าพระยา 27 ธ.ค. &nbsp;&nbsp; Head Topics",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "river"
    ],
@@ -140,7 +247,7 @@
    "published": "2026-12-27T03:30:26.000Z",
    "source": "Facebook",
    "summary": "10.28 น. เส้นทางถนนด่านเก่า ช่วงตลาดปากน้ำ จ.สมุทรปราการ น้ำหนุนท่วมผิวการจราจร ทุกช่องทาง ส่งผลให้รถเคลื่อนตัวได้ช้าๆ ผู้ใช้เส้นทางโปรดระมัดระวัง #รถติด #น้ำหนุน #ข่าวจราจรสวพ91 &nbsp;&nbsp; Facebook",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "traffic"
    ],
@@ -218,7 +325,7 @@
    "published": "2026-12-27T01:25:05.000Z",
    "source": "COP'S Magazine",
    "summary": "\"พล.ต.อ.สำราญฯ\" ลงพื้นที่เปิดโรงครัวพระราชทานช่วยประชาชนประสบภัยน้ำท่วม กทม. &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood"
    ],
@@ -347,20 +454,6 @@
    "bangkok": false
   },
   {
-   "title": "จิตอาสา เผย ไม่มีกันจอมพลัง ก็มีอีกหลายคนที่อาสาช่วยผู้ประสบภัยน้ำท่วม | TOJO NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsVTc1NGFXNlRYNjZZVUI2cm9yQkRpOUlIc1ZveWZENWNFZmNVeFhmWm9XZ0ttS2tudTE1RkxzbnpoNnJoeDRyR3p3ek9MNGE5cUlsak9n?oc=5",
-   "published": "2026-12-26T10:31:21.000Z",
-   "source": "LINE TODAY",
-   "summary": "จิตอาสา เผย ไม่มีกันจอมพลัง ก็มีอีกหลายคนที่อาสาช่วยผู้ประสบภัยน้ำท่วม | TOJO NEWS &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
    "title": "อุตุฯ เปิดอุณหภูมิรายภาค ลมหนาวพีค 27-29 ธ.ค. กรุงเทพฯต่ำสุด 19 องศา",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96T3NDcXJFeHQ5bzVhUUU1cmV6cFpkV1BROUZ6OWJxclY0Z1lGd01TaDA3X09VZlJrSEtFa3RmU2hKaE1FYVBncG40TWRFbkhHOFQ4MVZWaVhPZw?oc=5",
    "published": "2026-12-26T10:23:25.000Z",
@@ -390,7 +483,7 @@
    "published": "2026-12-26T10:21:13.000Z",
    "source": "LINE TODAY",
    "summary": "น้ำทะเลหนุน! ถ.พระราม 2 ขาเข้า กรุงเทพฯ กม.37+400 สมุทรสาคร รถยังสัญจรได้ตามปกติ | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "river"
    ],
@@ -426,7 +519,7 @@
    "published": "2026-12-26T09:45:00.000Z",
    "source": "Thairath.co.th",
    "summary": "ถนนพระราม 2 น้ำทะเลหนุนสูง พบน้ำท่วมขังไหล่ทาง รถเล็กยังสัญจรได้ตามปกติ &nbsp;&nbsp; Thairath.co.th",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood",
     "river"
@@ -625,20 +718,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
-  },
-  {
-   "title": "กรมอุตุฯ เตือน “ไทยตอนบน” หนาวระลอกใหม่ อุณหภูมิลด 2-5 องศา ใต้รับมือฝนหนัก-คลื่นสูง",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sLUdHMzNvaVNxanRrQUJxcG5LRUFydGM0SHd1dEdwbnc1ZHVwR0tuTDJsenJkYlJTQzJRRVh5ckNTUF91UDhJQWhaR0N0Q1YxdkZzSl8zUEZ6Rl9EZGhRNktlRTNsM0Q2bERqekVBTjI?oc=5",
-   "published": "2026-12-26T03:34:53.000Z",
-   "source": "LINE TODAY",
-   "summary": "กรมอุตุฯ เตือน “ไทยตอนบน” หนาวระลอกใหม่ อุณหภูมิลด 2-5 องศา ใต้รับมือฝนหนัก-คลื่นสูง &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
   },
   {
    "title": "น้ำทะเลหนุนสูง! เทศบาลเมืองชลบุรี แนะเลี่ยงเส้นทางท่วมขัง",
@@ -870,7 +949,7 @@
    "published": "2026-12-25T11:55:22.000Z",
    "source": "COP'S Magazine",
    "summary": "พล.ต.อ.สำราญ ลุยน้ำท่วมเคหะร่มเกล้า ลาดกระบัง แจกข้าว 4,000 กล่อง พร้อมตั้งโรงพัก สน.ร่มเกล้า เป็นศูนย์พักพิง &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood",
     "help"
@@ -1031,6 +1110,36 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิท คลองด่าน สมุทรปราการ รถติดหนัก",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PdEZpTWo1YTRWTFdpSEYtdVp1ZmR1SVVfUlhmdUJsS3FQUVUyc2lUZWYxMGlpc1lKT2g0Mmc1a1pELThQbl9zMnNaWHE3ZkkxYXktWU1zOXBEclIwNTdBY18yVQ?oc=5",
+   "published": "2026-12-25T04:50:00.000Z",
+   "source": "ข่าวสด",
+   "summary": "น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิท คลองด่าน สมุทรปราการ รถติดหนัก &nbsp;&nbsp; ข่าวสด",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "river",
+    "traffic"
+   ],
+   "depthCm": null,
+   "places": [
+    {
+     "name": "ถ.สุขุมวิท",
+     "lat": 13.73,
+     "lon": 100.58,
+     "kind": "landmark",
+     "outside": false
+    },
+    {
+     "name": "สมุทรปราการ",
+     "lat": 13.6,
+     "lon": 100.6,
+     "kind": "landmark",
+     "outside": true
+    }
+   ],
+   "bangkok": true
   },
   {
    "title": "น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิท คลองด่าน สมุทรปราการ รถติดหนัก | Khaosod",
@@ -2806,103 +2915,6 @@
    "source": "thansettakij",
    "summary": "สภาพอากาศวันนี้ -26 ธ.ค.ใต้ฝนเพิ่ม ไทยตอนบนอากาศเย็นถึงหนาว หมอกตอนเช้า &nbsp;&nbsp; thansettakij",
    "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "กรมอุตุฯ เตือนฉบับสุดท้าย เผย 28 จังหวัด เสี่ยงฝนตกหนักถึงหนักมาก",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82YU1rSWd6RTBRNlhvcHVHTGFEcGlOUHFaMjRub3BsTGZDMlFGZUlCdnBKazBpZUJpVUZJTjZhSmFwN0ZtTi1GLUI5bw?oc=5",
-   "published": "2026-12-20T16:29:42.000Z",
-   "source": "www.ch7.com",
-   "summary": "กรมอุตุฯ เตือนฉบับสุดท้าย เผย 28 จังหวัด เสี่ยงฝนตกหนักถึงหนักมาก &nbsp;&nbsp; www.ch7.com",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อนล่าสุด",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uNGZxdUtuZFhtbmxyNEdIaGVNQ2JrcXByR3dzc2gzczBzaDRIeHFZQUdiWGVoMmdpR2tqQVRvVElVZDBXNWdvbDNWMmJIaWlkd05uLVZCaU5wdjNILUFfTnNHTEVlUQ?oc=5",
-   "published": "2026-12-20T13:41:00.000Z",
-   "source": "bangkokbiznews",
-   "summary": "จับตามรสุม! สทนช. เตือน ใต้ฝนหนัก 21–25 ธ.ค. เช็กน้ำในเขื่อนล่าสุด &nbsp;&nbsp; bangkokbiznews",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "categories": [
-    "river",
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "ลมหนาวมาแล้ว! กรมอุตุฯเตือนอีสานลด 4-6 องศา กทม.เย็นลง อ่าวไทยคลื่นแรง",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13a2RaTk9VV2pGWFdlWXZTdG5peXJLNGotci1iOHhnTWZQeGFQMkJ2TEJFb3BJUWthTlM4cEIxVGVUTmRocEdEMkZkbkNzLV9senQwaV9B?oc=5",
-   "published": "2026-12-20T11:58:00.000Z",
-   "source": "อมรินทร์ทีวี ช่อง 34",
-   "summary": "ลมหนาวมาแล้ว! กรมอุตุฯเตือนอีสานลด 4-6 องศา กทม.เย็นลง อ่าวไทยคลื่นแรง &nbsp;&nbsp; อมรินทร์ทีวี ช่อง 34",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "น้ำท่วมบ้านณเดชน์ คูกิมิยะ ที่ขอนแก่น แฟน ๆ แห่ส่งกำลังใจ รูปที่ 10",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vUmhyTFlUVmhIUkJHTWpKaXJfUXA0SWd5VHptVGJFSFR2dF9lX0lqR3NnOTRsN2V2MTE5dzVOdXF0dlhNRkxtb05iVDRTTF96el9WUU9tUV9GRVE?oc=5",
-   "published": "2026-12-20T11:22:36.000Z",
-   "source": "kapook.com",
-   "summary": "น้ำท่วมบ้านณเดชน์ คูกิมิยะ ที่ขอนแก่น แฟน ๆ แห่ส่งกำลังใจ รูปที่ 10 &nbsp;&nbsp; kapook.com",
-   "feed": "Google News: จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ต้อม ณหทัย น้ำท่วมบ้านอยุธยา สูงระดับอก สุดช้ำ.. บ้านเรือหรูหลักล้าน ล่มไปต่อหน้า รูปที่ 10",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nUzh3S21IZmFEQjloaGRqTEJsMGtBUm9sMmlScFBfZGMwVkZaQ0JNNWhQRmpjQjNRRlJHS1h2eTREa251MkF0b0VFLTJVNFh6Ri0tUHo0VlJpUQ?oc=5",
-   "published": "2026-12-20T11:13:42.000Z",
-   "source": "kapook.com",
-   "summary": "ต้อม ณหทัย น้ำท่วมบ้านอยุธยา สูงระดับอก สุดช้ำ.. บ้านเรือหรูหลักล้าน ล่มไปต่อหน้า รูปที่ 10 &nbsp;&nbsp; kapook.com",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "The Langham, Custom House, Bangkok มรดกประวัติศาสตร์ริมแม่น้ำเจ้าพระยา สู่โรงแรมสุดหรู เปิดประตูต้อนรับโลกปัจจุบัน",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KX25LM1gxV0F3WFk2UDdKMlhIWDZJMHY0TV96SGs0T2JqNXR5cWY5M2NzdmJfWklBYklyVm10RE1DdElKNWxZdVlKc2ZaRG9VLVVGekNsVnBxSmRfTXc?oc=5",
-   "published": "2026-12-20T11:09:00.000Z",
-   "source": "ผู้จัดการออนไลน์",
-   "summary": "The Langham, Custom House, Bangkok มรดกประวัติศาสตร์ริมแม่น้ำเจ้าพระยา สู่โรงแรมสุดหรู เปิดประตูต้อนรับโลกปัจจุบัน &nbsp;&nbsp; ผู้จัดการออนไลน์",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "categories": [
-    "river"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "ตร.ปากพนังเร่งล่าหนุ่มใหญ่ก่อเหตุข่มขู่ชาวบ้าน ก่อนขี่รถจักรยานยนต์พุ่งลงสระน้ำหลบหนี",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fcXlSVGluTW5FbDNkcDhZRmtGWGRfdXZna01URVFsd0JpZi1YS0ZwTDZhWHV6UG1iZlVMUS15TTVzWUdCcTZuR21yMkJ4SEE?oc=5",
-   "published": "2026-12-20T11:01:35.000Z",
-   "source": "www.topnews.co.th",
-   "summary": "ตร.ปากพนังเร่งล่าหนุ่มใหญ่ก่อเหตุข่มขู่ชาวบ้าน ก่อนขี่รถจักรยานยนต์พุ่งลงสระน้ำหลบหนี &nbsp;&nbsp; www.topnews.co.th",
-   "feed": "Google News: จอดรถหนีน้ำ",
    "categories": [],
    "depthCm": null,
    "places": [],
