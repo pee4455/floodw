@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-27T16:53:55.926Z",
+ "generatedAt": "2026-12-27T21:21:21.727Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 26
+   "count": 23
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 36
+   "count": 38
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -19,12 +19,12 @@
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 25
+   "count": 23
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
@@ -39,24 +39,51 @@
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "Google News (EN): Bangkok flood",
-   "ok": true,
-   "count": 14
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "feed": "จส.100",
-   "ok": false
+   "ok": true,
+   "count": 2
   }
  ],
  "items": [
+  {
+   "title": "เลี่ยงด่วน! น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด 50 ซม. การจราจรติดขัดหนักทั้งขาเข้า-ขาออก",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwTklScHdvSzUtXzFsZE5TY25YMGc1Y0dUUXBKdDZaUkdxS1F4UXVyNUs0eC1ZbDQ4M2prbDV5bl9LUTJHWFZRbGtYZHBSMjA4MjdlNTR3?oc=5",
+   "published": "2026-12-27T17:54:11.000Z",
+   "source": "LINE TODAY",
+   "summary": "เลี่ยงด่วน! น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด 50 ซม. การจราจรติดขัดหนักทั้งขาเข้า-ขาออก &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "river",
+    "traffic"
+   ],
+   "depthCm": [
+    50,
+    50
+   ],
+   "places": [
+    {
+     "name": "ถ.สุขุมวิท",
+     "lat": 13.73,
+     "lon": 100.58,
+     "kind": "landmark",
+     "outside": false
+    }
+   ],
+   "bangkok": true
+  },
   {
    "title": "จิตอาสา เผย ไม่มีกันจอมพลัง ก็มีอีกหลายคนที่อาสาช่วยผู้ประสบภัยน้ำท่วม | TOJO NEWS",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsVTc1NGFXNlRYNjZZVUI2cm9yQkRpOUlIc1ZveWZENWNFZmNVeFhmWm9XZ0ttS2tudTE1RkxzbnpoNnJoeDRyR3p3ek9MNGE5cUlsak9n?oc=5",
@@ -136,6 +163,30 @@
    "source": "thansettakij",
    "summary": "น้ำทะเลหนุนสูง 27-28 ธ.ค.นี้ สมุทรปราการ แจ้งเตือนประชาชนริมน้ำเฝ้าระวัง น้ำท่วม &nbsp;&nbsp; thansettakij",
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [
+    "flood",
+    "river",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [
+    {
+     "name": "สมุทรปราการ",
+     "lat": 13.6,
+     "lon": 100.6,
+     "kind": "landmark",
+     "outside": true
+    }
+   ],
+   "bangkok": true
+  },
+  {
+   "title": "น้ำทะเลหนุนปากน้ำท่วมถนน สมุทรปราการเตือนเฝ้าระวังถึง 28 ธ.ค.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KazhSNzdxVF9FM1NDRHhLOGlQVmUybkhkWHZwSXFBejFRcW9KU0ZnaF9ySWtaWmljY2pQaUpMc0x4Nm92NzJpdjJ2LVBCTkoybVhyNUxoOUE?oc=5",
+   "published": "2026-12-27T07:21:00.000Z",
+   "source": "posttoday",
+   "summary": "น้ำทะเลหนุนปากน้ำท่วมถนน สมุทรปราการเตือนเฝ้าระวังถึง 28 ธ.ค. &nbsp;&nbsp; posttoday",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood",
     "river",
@@ -360,32 +411,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": false
-  },
-  {
-   "title": "เลี่ยงด่วน! น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด 50 ซม. การจราจรติดขัดหนักทั้งขาเข้า-ขาออก",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwTklScHdvSzUtXzFsZE5TY25YMGc1Y0dUUXBKdDZaUkdxS1F4UXVyNUs0eC1ZbDQ4M2prbDV5bl9LUTJHWFZRbGtYZHBSMjA4MjdlNTR3?oc=5",
-   "published": "2026-12-27T00:26:17.000Z",
-   "source": "LINE TODAY",
-   "summary": "เลี่ยงด่วน! น้ำทะเลหนุน ทะลักท่วมถนนสุขุมวิทช่วงคลองด่าน สูงสุด 50 ซม. การจราจรติดขัดหนักทั้งขาเข้า-ขาออก &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "river",
-    "traffic"
-   ],
-   "depthCm": [
-    50,
-    50
-   ],
-   "places": [
-    {
-     "name": "ถ.สุขุมวิท",
-     "lat": 13.73,
-     "lon": 100.58,
-     "kind": "landmark",
-     "outside": false
-    }
-   ],
-   "bangkok": true
   },
   {
    "title": "ลมหนาวกลับแล้ว กรมอุตุฯ เตือน อุณหภูมิฮวบ 3 องศา ส่วนภาคใต้ฝนยังชุก ฝุ่นPM2.5 เริ่มน้อย",
@@ -1295,6 +1320,20 @@
    ],
    "places": [],
    "bangkok": false
+  },
+  {
+   "title": "หนาวส่งท้ายปี! กรมอุตุฯ ประกาศฉบับ 3 เตือน กทม.-ปริมณฑลลด 3-6 องศาฯ อีสานลดสูงสุด 8 องศาฯ อ่าวไทยคลื่นสูงเกิน 4 เมตร",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkdkRJT2M4ZnJHb3BibUFQdVctNWFoVFI1WHRacUlkMEtIZVFyOUUyQ2F2TjhDLVJtVE1nb205eG1yM29jb2p6VDFWNTk?oc=5",
+   "published": "2026-12-25T01:15:16.000Z",
+   "source": "สยามรัฐ",
+   "summary": "หนาวส่งท้ายปี! กรมอุตุฯ ประกาศฉบับ 3 เตือน กทม.-ปริมณฑลลด 3-6 องศาฯ อีสานลดสูงสุด 8 องศาฯ อ่าวไทยคลื่นสูงเกิน 4 เมตร &nbsp;&nbsp; สยามรัฐ",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
   },
   {
    "title": "กรมอุตุฯ ประกาศฉบับที่ 3 ลมหนาวรอบใหม่ อุณหภูมิลดฮวบ 8 องศา | Khaosod",
@@ -2890,30 +2929,6 @@
    "published": "2026-12-20T22:41:46.000Z",
    "source": "Thai PBS",
    "summary": "สภาพอากาศวันนี้ ไทยตอนบนอากาศเย็น-ลมแรง ภาคใต้ฝนฟ้าคะนอง &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "แผนรับมือน้ำ ‘ไทย-เทศ’ (10)",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwNFFzSjMzeFo3VTUzWUhSVWNNTlRVdzFDVHQ0QnpnajQ2eTBRZ05wZGZUUkRieXVSdHNOYy02NVVjS1d1Q29NNUpYWmYydTVZNHh1YnE0My14UnNKTzM0ZzZsdmpoMXh5bmJMSHNmM1llNjVvVmNF?oc=5",
-   "published": "2026-12-20T18:48:13.000Z",
-   "source": "มติชนออนไลน์",
-   "summary": "แผนรับมือน้ำ ‘ไทย-เทศ’ (10) &nbsp;&nbsp; มติชนออนไลน์",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "สภาพอากาศวันนี้ -26 ธ.ค.ใต้ฝนเพิ่ม ไทยตอนบนอากาศเย็นถึงหนาว หมอกตอนเช้า",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nNkhhWEpaRVltbF9VZ01tUlpoSF9ldnh6VmxiY3JiZmpoU3hFMUNFa00zN0dpc1VDTFN2Yi1pNEI2R1dRaHAtTVB6OFRqelZMM2dRdmZSM0xsNEFy?oc=5",
-   "published": "2026-12-20T17:35:00.000Z",
-   "source": "thansettakij",
-   "summary": "สภาพอากาศวันนี้ -26 ธ.ค.ใต้ฝนเพิ่ม ไทยตอนบนอากาศเย็นถึงหนาว หมอกตอนเช้า &nbsp;&nbsp; thansettakij",
    "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [],
    "depthCm": null,
