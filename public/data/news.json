@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-27T21:21:21.727Z",
+ "generatedAt": "2026-12-28T01:34:35.268Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 38
+   "count": 36
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -24,32 +24,32 @@
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 15
+   "count": 13
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 6
   },
   {
    "feed": "Google News (EN): Bangkok flood",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "count": 14
   },
   {
    "feed": "จส.100",
@@ -350,6 +350,21 @@
    "summary": "อุตุฯ เตือนพื้นที่เสี่ยงภัยฝนตกหนักถึงหนักมากบริเวณประเทศไทยวันที่ 27 ธ.ค. 69 &nbsp;&nbsp; TNN Thailand",
    "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "นราธิวาส อ่วมฝนถล่ม ทั้งวัน คลื่นยักษ์-น้ำทะเลหนุนทะลักท่วม ชุมชนบ้านกาแลตาแป",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44R1g1NExUWTkwbzBjaE1qUkFpRndlelRyQmlZS1NaOHRMWVZ6dlRQOVFoellUOHV3V19vYXNBUi03UzlNU2VHQUNjcWtxVFAwcHc5TENxWHBWZw?oc=5",
+   "published": "2026-12-27T01:39:48.000Z",
+   "source": "Matichon Online",
+   "summary": "นราธิวาส อ่วมฝนถล่ม ทั้งวัน คลื่นยักษ์-น้ำทะเลหนุนทะลักท่วม ชุมชนบ้านกาแลตาแป &nbsp;&nbsp; Matichon Online",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "river",
     "weather"
    ],
    "depthCm": null,
@@ -710,7 +725,7 @@
    "published": "2026-12-26T05:59:44.000Z",
    "source": "Thairath.co.th",
    "summary": "แด๊กซ์ ROCK RIDER เคยโอน 1.5 แสน ช่วยน้ำท่วมเชียงราย ลั่นอย่าบอกว่าได้ถือหุ้นตู้คีบตุ๊กตา &nbsp;&nbsp; Thairath.co.th",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [
     "flood"
    ],
@@ -2857,80 +2872,6 @@
    "categories": [
     "weather"
    ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "นนทบุรีระทม! ฝนถล่ม 2 ชั่วโมง น้ำระบายไม่ทันท่วมรถเสียหาย-จราจรติดขัด",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSzFJSk0ybG9VZkc3U0lndDZCRjZzZVEybWZfSnprRG4wLU15WC1RUUFYUVYzakxmSGtmV2R1a0FudXBnZWRWSUs0OVlEYks4UE1nMGN2Tk8xSU85OEM3MDUxRWZzZ0hlS3JGWW1YZENCOURTMzJhUHFzNVZ4b2U4TkZEY290MHdVd29leGJJeTB6R1dFMnU2eXRzQ1BEcnRRbzVuMVdLaUtUc1ZTaVd1R3FPQWJQdlJvRVFTU3MyeGZWdnZleVcwMlhRaGtWRkhFM3h6RXpQWWNlWDRFZE9CVm5iZzVMbnpwdko5cg?oc=5",
-   "published": "2026-12-21T00:09:39.000Z",
-   "source": "เดลินิวส์",
-   "summary": "นนทบุรีระทม! ฝนถล่ม 2 ชั่วโมง น้ำระบายไม่ทันท่วมรถเสียหาย-จราจรติดขัด &nbsp;&nbsp; เดลินิวส์",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [
-    {
-     "name": "นนทบุรี",
-     "lat": 13.86,
-     "lon": 100.515,
-     "kind": "landmark",
-     "outside": true
-    }
-   ],
-   "bangkok": true
-  },
-  {
-   "title": "พยากรณ์อากาศวันนี้ กรมอุตุฯ เผย เหนือ-อีสาน หนาวจัด กทม.อุณหภูมิลด 2-3 องศา",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15a1pmNDJDZHNTZERtbEZHU2E5SEtOU3FZUTJCeHM2ODF0TzBKcUFrc21MM21NcDc4dU90MVJZaGhnbl9qWFZSLVh3TnY?oc=5",
-   "published": "2026-12-20T23:38:14.000Z",
-   "source": "Sanook",
-   "summary": "พยากรณ์อากาศวันนี้ กรมอุตุฯ เผย เหนือ-อีสาน หนาวจัด กทม.อุณหภูมิลด 2-3 องศา &nbsp;&nbsp; Sanook",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "ชาวนครปฐมเรียกร้องรัฐเปิดเผยพื้นที่ทางน้ำไหลผ่าน",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54Zng4d0FFOHZFOU9wWG9jZ05ZU1ZUOXlpbmlFN3NKTElWNzUzempZNS01YmZzT2FTR3ZSYWlwUVl5YmR2RWdZUF9lSWVuQlpFZnRjM0EyZw?oc=5",
-   "published": "2026-12-20T23:12:56.000Z",
-   "source": "Thai PBS",
-   "summary": "ชาวนครปฐมเรียกร้องรัฐเปิดเผยพื้นที่ทางน้ำไหลผ่าน &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "ซูเปอร์เอลนีโญโจทย์ใหญ่รัฐบาล เร่งลงทุนสร้างภูมิคุ้มกันประเทศ | บทบรรณาธิการกรุงเทพธุรกิจ . ปรากฏการณ์ซูเปอร์เอลนีโญที่มีแนวโน้มเกิดขึ้นในปี 2570 ไม่ใช่เพียงสัญญาณเตือนภัยแล้งและอุณหภูมิสูงขึ้น แต่สะท้อนความเปราะบางของประเทศไทยต่อการเปลี่ยนแปลงสภาพภูมิอากาศ ทั้งด้านน้ำ เกษตรกรรม เศรษฐกิจ และคุณภาพชีวิตประชาชน รัฐบาลจึงไม่อาจรับมือด้วยมาตรการเฉพาะหน้าเช่นที่ผ่านมา หากต้องยกระดับเป็นวาระแห่งชาติที่มีแผนงานและงบประมาณรองรับอย่างจริงจัง . โจทย์เร่งด่วนคือการบริหารจัดการน้ำอย่างเป็นระบบ โดยเฉพาะพื้นที่เกษตรนอกเขตชลประทานซึ่งมีสัดส่วนสูงและพึ่งพาน้ำฝนเป็นหลัก รัฐบาลต้องบูรณาการข้อมูลพยากรณ์อากาศ ปริมาณน้ำ และความต้องการใช้น้ำจากทุกหน่วยงาน เพื่อประเมินความเสี่ยงในระดับพื้นที่ พร้อมสื่อสารข้อมูลให้เกษตรกรและประชาชนเตรียมตัวได้ทันเวลา ควบคู่กับการพัฒนาแหล่งน้ำขนาดเล็ก ระบบกระจายน้ำ และการลดการสูญเสียน้ำระหว่างทาง . ขณะเดียวกัน ภาคเกษตรต้องปรับตัวจากการผลิตที่พึ่งพาสภาพอากาศแบบเดิม ไปสู่เกษตรกรรมที่ยืดหยุ่นต่อความเสี่ยง รัฐควรสนับสนุนพันธุ์พืชทนแล้ง การปรับเปลี่ยนชนิดพืชให้เหมาะกับศักยภาพน้ำในแ",
-   "link": "https://news.google.com/rss/articles/CBMinAhBVV95cUxPRVBvMEdyRW5TZFlGU3hhbkxXN1dHc0hTNWlINVdfVGJyYm0ybV96X0FNM09zUDE5bkx2WTc4OWt3am93TFUwdFkxYm83OHZHWmRDMG1ZUVlBZnJjLU5Fako4WlJtS09TZlBlc05VZktYcy1IeWdXeHZ5R3V3Mzk2bE9IbjRucHM4djdKbHRxUFByTE5ySmRZOEpWTVJ0blRWRGtXQWdPckhwV3BCd3dIcUdleko4RjNwTkpCcDZwaVJoQUc4eGwtWDRZNGxjNzgzYlpFS2FvS2hrUDFiOHZFQkttTUlDeTdJaDZVazlqamw1SnRjVkxkbnBNaG9QdjNxRlNHSXdfbmN0OVE2WS1nREoxeEszRUZCNUJLSllSMnM5NlRQTUlHbmNLam5LQl9jUUY3V2w2ZlJGTDNBSHhlRC1hZzBwcXlyQjh4TUJlS1ZVaDZQUXJFbzlOQVQ2Vi1TdjhLa1ZsRkN6dk0wa2tCa0JlVURUaVVjX2hIZDc1c050UE9IZGpSbGVpRXZUX0JVUE04Tmh2Z09MREtoVGREenV2YVlMQ05DejB4a09rSmpDaEdPZ1FsTzZxLVpwdHA1MkNvZ1NpWlh5NFRPTEFzNDBQT01vTEFQY0VBOUx5WDBjMDRzNVhmOFI0OHpFWkRMX1hObGxKelNBVHdSR2djM2Juakg4aEdFbW81Uy1XZTMwMTFNeDhrZHBlakVCSlRJTjBPV1JMU3Y1TElCZWd5RmZ6SHpfUEZnR0JIbDdKQklzMVl2TERNTjU0WFF6RFoxMk80VTUzNkJrUmFVelNnNUZKSzZ5Q2FZblNab0hjZW1EbGhPVE93bXo1QlV2VkRkWS1EZGRpb3AwVzd0REVTYkY5N1d2QWVnR3BUTDdYN2RRTjh1SmdmQ29yTmJSSUx2QnpKd0h5aTVIZnpZMTFzZVM3TTF5MWdsZ3FscUhGT3dRT1dwbkRXY3l2Qkd4RkctbW9OTXNKaXhkNHk5MFBKQzVBd1pHSzNZbGN5eTh6Nk9zQ2phUERKN2Jtdm1VazhzQmhiY2U2ZTl1WXZQNU8yWTRHS2JOTTU1MVFmZktpY001Y2o0R3dUZ2hpNUo0TlpCa2dWSklmRkhVR1dBaEdtc0U4d1hLb1VBTElYVWlfVEl2a0NZU3FSeXlxWldQX1VLUXhfQXBraDIxSjl6eXh4VDhZTjlzNEgxMWpaYXh2eHoxZ3F0dUI4azZwa1FRU0Y4TDgydlRGX3ZvOFlCNmxJTVY1ZDZmdW1aa2I5QUExSTRnQWJjeFBoblNtU1o2QnFBM0VhWGlENUVUcllfSENDSEN0OUJfeVFVZVVVNmlzR3dORHRSM2hwR1hHalN1WEg0QjBoU1pjejd5WGN3Z2g0cFhrVTJzWUpiMk9HWg?oc=5",
-   "published": "2026-12-20T23:05:01.000Z",
-   "source": "Facebook",
-   "summary": "ซูเปอร์เอลนีโญโจทย์ใหญ่รัฐบาล เร่งลงทุนสร้างภูมิคุ้มกันประเทศ | บทบรรณาธิการกรุงเทพธุรกิจ . ปรากฏการณ์ซูเปอร์เอลนีโญที่มีแนวโน้มเกิดขึ้นในปี 2570 ไม่ใช่เพียงสัญญาณเตือนภัยแล้งและอุณหภูมิสูงขึ้น แต่สะท้อนความเปราะบางของประเทศไทยต่อการเปลี่ยนแปลงสภาพภูมิอากาศ ทั้งด้านน้ำ เกษตรกรรม เศรษฐกิจ และคุณภาพชี",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "สภาพอากาศวันนี้ ไทยตอนบนอากาศเย็น-ลมแรง ภาคใต้ฝนฟ้าคะนอง",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10T2I2a3UySlFVbVptT0pPbWNrelZZMVB0SHhxSVJneVpQTU83elB3WVBNSi16NUh5c1VmbWtEM1MtbUYzSHJGYXcxOEF6UlQ3XzVfQ2RvbWE?oc=5",
-   "published": "2026-12-20T22:41:46.000Z",
-   "source": "Thai PBS",
-   "summary": "สภาพอากาศวันนี้ ไทยตอนบนอากาศเย็น-ลมแรง ภาคใต้ฝนฟ้าคะนอง &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
    "depthCm": null,
    "places": [],
    "bangkok": false
