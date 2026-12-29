@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-29T10:43:45.583Z",
+ "generatedAt": "2026-12-29T18:42:35.585Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 25
+   "count": 24
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -19,12 +19,12 @@
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
@@ -34,17 +34,17 @@
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 26
+   "count": 30
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "feed": "Google News (EN): Bangkok flood",
@@ -53,11 +53,76 @@
   },
   {
    "feed": "จส.100",
-   "ok": true,
-   "count": 3
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "สมุทรสงคราม ลุ้นลิ้นจี่แม่กลองปี 70 หลังน้ำท่วมยาวนาน รออากาศหนาวเย็นกระตุ้นออกดอก ชี้พื้นที่ปลูกกว่า 5 พันไร่ยังมีความหวัง",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZDlNSUg2QXhkaDNEQjRZakNHbF9tYUZNamhveTFvanktU1BNb3EtMEtkS3lOekROYnlkU090ZWVVYlplMkd4UGNDSDQtaEk?oc=5",
+   "published": "2026-12-29T15:31:36.000Z",
+   "source": "topnews.co.th",
+   "summary": "สมุทรสงคราม ลุ้นลิ้นจี่แม่กลองปี 70 หลังน้ำท่วมยาวนาน รออากาศหนาวเย็นกระตุ้นออกดอก ชี้พื้นที่ปลูกกว่า 5 พันไร่ยังมีความหวัง &nbsp;&nbsp; topnews.co.th",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "'สรรเพชญ' คุมเข้มความปลอดภัยทางน้ำ กำชับตรวจเรือและท่าเรือทั่วประเทศ",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GVjBObFk2eXpOOWlLUU5MNTN6UG8xWmlUTUdPT0pVQllLMHJQVXNBdzBJR2RrTUpfVURKUkpLc053cm1CN1E1b19YTmJfLTZRaG9zd2NoM0xwX2h4anpFcFY0RXZkbl84M280a25n?oc=5",
+   "published": "2026-12-29T12:44:00.000Z",
+   "source": "Head Topics",
+   "summary": "'สรรเพชญ' คุมเข้มความปลอดภัยทางน้ำ กำชับตรวจเรือและท่าเรือทั่วประเทศ &nbsp;&nbsp; Head Topics",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "หลังน้ำลด: วางยุทธศาสตร์ “จากลุ่มน้ำถึงอ่าว” เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JRDloS1BuQWZuUzUwRms5QnI2bjVCRU5mYXkxTTYweHc1VnVhbUZKN0NNZEMtak5MaVQ0VDVlU0pSdC1sanlpZU45OGhmWVFIY1k5UnNfdmVwRlg3dy10QTQ1a3NRSnAyYkd1TUlsTGFOMXpiMHhmTjln?oc=5",
+   "published": "2026-12-29T10:36:56.000Z",
+   "source": "ข่าวสด",
+   "summary": "หลังน้ำลด: วางยุทธศาสตร์ “จากลุ่มน้ำถึงอ่าว” เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ &nbsp;&nbsp; ข่าวสด",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "กรุงเทพประกันภัยส่งความห่วงใยในช่วงเทศกาลปีใหม่ ด้วยประกันภัยอุบัติเหตุ-บ้านปลอดภัย (ไมโครอินชัวรันส์) พร้อมมอบน้ำดื่ม ณ จุดบริการทางหลวงในพื้นที่ต่างๆ",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWcmo0R2FvUC1vdVhidC01Vkcxbll0UTNzdkszRTY5d1FwaFhfb1VNNFVpREUxWklDNHYzbUxScUN0VldMVmVPTnY5UDBxMlVES0pEZVVoNWdwMDhITmVuUldR?oc=5",
+   "published": "2026-12-29T09:17:14.000Z",
+   "source": "js100.com",
+   "summary": "กรุงเทพประกันภัยส่งความห่วงใยในช่วงเทศกาลปีใหม่ ด้วยประกันภัยอุบัติเหตุ-บ้านปลอดภัย (ไมโครอินชัวรันส์) พร้อมมอบน้ำดื่ม ณ จุดบริการทางหลวงในพื้นที่ต่างๆ &nbsp;&nbsp; js100.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่มอย่างยั่งยืน นำร่องเชียงใหม่–เชียงราย",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPUVl1SVhRb2dsRXpVcUZsNm5mU2lIN1BmUjF4dTJxVHl1YjRiR1R3NHotallyWE4zRUp6YzJlWFJRenVtaU1JcEJ0bUlpaExROHFWUU90MTg0MzA?oc=5",
+   "published": "2026-12-29T08:47:24.000Z",
+   "source": "thairath.co.th",
+   "summary": "ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่มอย่างยั่งยืน นำร่องเชียงใหม่–เชียงราย &nbsp;&nbsp; thairath.co.th",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "หนาวไม่สุด ร้อนรอแล้ว! เอลนีโญแรง เสี่ยงเจออะไรบ้าง? : 31-12-69 | คลิปเด็ด #เอลนีโญ #ฤดูหนาว #อากาศร้อน #ภัยแล้ง #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #สภาพอากาศ #INNNews",
    "link": "https://news.google.com/rss/articles/CBMikAdBVV95cUxPemlHMlAwVHc4NjJuMWU4N3VBVkI5VDJ3T1Q0aW5HSGVYanp3N3pnaDFxNVJGRTlNeTNvUjFPRnc4Q2FjSUxkU1JkaWFaY1F5dzRLQ1FFTnpuc1NTbm5ZWTZxX0tqWXNvZ04xV2Uta2JtUnJ1aXZ6UERuSF9VMGpvUUdONk03ZEMtZFB5MmJMamw4Q1R6ZUhkbkFuZXFqSTdtSEw0a2oyOVZmb0Z5Y1JWMDBiRW16YzhkMFR0bVF6UU4wTDNEOUtEWFFZTllsQzlTcExSak8tLVlseWhCSUZ4VHZIdDRweEF2aVEzQURqOGtZVjdjZ2xPc08yNEpDOGp4cnBNM0Z1VlJhOTYzVlJaVXg3VEc1VXgzcjNYZkxnZFEzdGNPbTQtNFBPZ0d5NE9qb1c0LW4tcGg5SlhfRlplWm5pVC1DUmxtTy1EU1JRb1ZKWWZYRjhack04T2ZDZHU4UXktNFh1dEZ5THFSSk9WS0FXTTBFRk4xM2FEX3AxR2Q1OGZuMEdrRzhmdEFEeDJ1b29Bb1M2bzFWNDRIOENzRk9kbDBmZFpITzhMbmpIRk9sVDFacm5PRXZmTDMzSlpfNXA1NmxCektvQzJ5eVprWmM1cEZOQldSUEgzRC1NcldORFIyOW5hWTBINm9jSmtZZjhZbk5pc1NKSVZaa2lzNGdjZEMxNnV2SW1Dc1F3NHJTTVVVdlFiWUc1NFl1dDZKX0VxWmpoRml3dF9BRU84MG5HRXVEUHhORXh2eUstams5cjJxb3RSOWxEYzUtQngyYjdtM3hhWk02MGpWRms3X09yTGhPeDN6Tmw0OWQtRjI5UDR5SUZnQk1tQzdLLTN3alF6SVp4Wmx3UjZVLWJIU211eVB1ZXM2alBYZ1FJMWVEOWFUTDhMSjUzUnY1QjRjanh2VlA2Vmh5QnVhTlAzWnFsTkJ4WEo2dGF4X0QxQUdpaWVEaUhwbnZ3LUlkLUxVcGI4Nlp3cS01Zlc2ejhGVi1UWWwzekxoWVNUb2ZXOFR4dVNPYk9wRGZYRkNWZzFoMlRTNHlyVHBVREc1enlxRFlsdzFOTXQ0cVVncmZSOHJNYUFmR2pHR1BKTVdtczdTUVNjb3RUQnpaUC1SVEpUMzRsdWZ5WUZpLTRHbFNsX2VtWEp1bEF2WWE5SGh3cW1iX1I0MFptbWdtX3NocVlKWWJiajhibWhrWHFONEZsSXE?oc=5",
@@ -85,6 +150,18 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "ขึ้นเหนือ ไม่อยากจอดนิ่งนาน เลี่ยงแยกหางน้ำสาคร จ.ชัยนาท | สวพ.FM91",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NRng5cmVMS3pGWWlxQ1NFTTFCX0JFZlIwNTJfczYtYjltVk5TbnlRZFpTejFORFNPbHdIZlM1WjQtRERsR004TUJya2VGV1VSNDl4ZTRn?oc=5",
+   "published": "2026-12-29T01:41:58.000Z",
+   "source": "LINE TODAY",
+   "summary": "ขึ้นเหนือ ไม่อยากจอดนิ่งนาน เลี่ยงแยกหางน้ำสาคร จ.ชัยนาท | สวพ.FM91 &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "คนแน่น ‘ทรงวาด’ ส่งท้ายปี ตั้งแต่สองฝั่งถนนถึงริมเจ้าพระยา วันนี้ (28 ธันวาคม 2569) ถนนทรงวาด เขตสัมพันธวงศ์ กรุงเทพมหานคร คึกคักในช่วงส่งท้ายปี ประชาชนและนักท่องเที่ยวออกมาเดินเที่ยวย่านการค้าเก่าริมแม่น้ำเจ้าพระยาจำนวนมาก ทางเท้าหลายช่วงหนาแน่นทั้งจากคนที่เดินผ่านและคนที่ยืนรอซื้ออาหารหน้าร้านและรถเข็นริมถนน บริเวณหน้า Songwat Lane เป็นจุดหนึ่งที่มีคนหนาแน่นเป็นพิเศษ ผู้มาเที่ยวหลายกลุ่มหยุดรอถ่ายภาพกับฉากธีม ‘แฮร์รี่ พอตเตอร์’ บางคนสวมชุดคลุมและผ้าพันคอตามแบบตัวละคร ขณะที่ตามหน้าร้านใกล้เคียงก็มีคนยืนเลือกซื้ออาหารและสินค้าทำมือ ช่วงเย็น พื้นที่ริมเจ้าพระยายังมีผู้คนแวะไปนั่งรับประทานอาหารและชมวิว หลายกลุ่มนั่งเรียงกันตามขอบกำแพงริมน้ำ ขณะที่บนถนนทรงวาดยังมีคนเดินเที่ยวและแวะตามร้านค้าต่อเนื่อง ภาพ: ฐานิส สุดโต #TheStandardNews #TheStandardPhoto #ฐานิสสุดโต",
@@ -302,8 +379,8 @@
    "title": "สวนดุสิตผนึกเทศบาลตำบลดู่ใต้ นำ AI พัฒนาระบบเตือนภัยน้ำท่วมอัจฉริยะ รับมือภัยพิบัติ",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83Z3F0bS1uTWFFZkZ4SjM3a1VsTmxlaWlaX3hiVTIwOVJFN3lvZGU5UFp5cHlZSUtjdFFyZktkUmlILTFpVjRqdlBxRTlTVHk0TGVJbElOczdBQTVTREE?oc=5",
    "published": "2026-12-28T06:26:31.000Z",
-   "source": "มติชนออนไลน์",
-   "summary": "สวนดุสิตผนึกเทศบาลตำบลดู่ใต้ นำ AI พัฒนาระบบเตือนภัยน้ำท่วมอัจฉริยะ รับมือภัยพิบัติ &nbsp;&nbsp; มติชนออนไลน์",
+   "source": "Matichon Online",
+   "summary": "สวนดุสิตผนึกเทศบาลตำบลดู่ใต้ นำ AI พัฒนาระบบเตือนภัยน้ำท่วมอัจฉริยะ รับมือภัยพิบัติ &nbsp;&nbsp; Matichon Online",
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "categories": [
     "flood",
@@ -462,6 +539,20 @@
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [
     "river"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "สภาพอากาศ จะหนาวไปถึงวันไหน กรมอุตุนิยมวิทยา ประกาศแล้ว พร้อมจังหวัดที่เจอ",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ySW1WUjNUZlVqY3JNT21tbkEzV0VkQVdBZThFc0tPRXZheTdEMTU1ajRJeVhqb2NER3lycW1zX0xaS0k0a2VyWldZV0RrVTA?oc=5",
+   "published": "2026-12-28T01:45:57.000Z",
+   "source": "kapook.com",
+   "summary": "สภาพอากาศ จะหนาวไปถึงวันไหน กรมอุตุนิยมวิทยา ประกาศแล้ว พร้อมจังหวัดที่เจอ &nbsp;&nbsp; kapook.com",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "weather"
    ],
    "depthCm": null,
    "places": [],
@@ -770,7 +861,7 @@
    "published": "2026-12-27T03:30:26.000Z",
    "source": "Facebook",
    "summary": "10.28 น. เส้นทางถนนด่านเก่า ช่วงตลาดปากน้ำ จ.สมุทรปราการ น้ำหนุนท่วมผิวการจราจร ทุกช่องทาง ส่งผลให้รถเคลื่อนตัวได้ช้าๆ ผู้ใช้เส้นทางโปรดระมัดระวัง #รถติด #น้ำหนุน #ข่าวจราจรสวพ91 &nbsp;&nbsp; Facebook",
-   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "categories": [
     "traffic"
    ],
@@ -2525,77 +2616,6 @@
    "source": "Delawareonline.com",
    "summary": "What is the latest forecast for the East Coast Christmas Eve storm? When will it snow? &nbsp;&nbsp; Delawareonline.com",
    "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "นครโฮจิมินห์กำลังศึกษาความเป็นไปได้ในการสร้างคอมเพล็กซ์ที่จอดรถใต้ดินและพื้นที่เชิงพาณิชย์ที่สวนสาธารณะเลอ วัน ตัม",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOVVKT1I4WjZOUEtzSFd6ZnZkNDlRS0RLQjNOVVFIam1YTm5NRVZDYlJtaFRXRHNKd1RvOHZqdUJ1Yk1EbGgxOGJ4TWw2QkdKM2tBaWVTUWJBS1Y5bmpSS3R6YkdKNDRZdzJTSWRtbkRPc0h1M2VGbERpbmZtMllCXzJKdjhUMnE0QVFjdFVubTNBUUdVd25hZ1NWdFdwQ3FTcTdF?oc=5",
-   "published": "2026-12-22T17:20:51.000Z",
-   "source": "Vietnam.vn",
-   "summary": "นครโฮจิมินห์กำลังศึกษาความเป็นไปได้ในการสร้างคอมเพล็กซ์ที่จอดรถใต้ดินและพื้นที่เชิงพาณิชย์ที่สวนสาธารณะเลอ วัน ตัม &nbsp;&nbsp; Vietnam.vn",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "parking"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "เตือน 6 จังหวัดภาคกลาง-กทม. \"น้ำทะเลหนุน\" 23 ธ.ค. 69 – 1 ม.ค. 70",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE96SlpMQUpkcjVBNzhMXy05Sm9qaUc1YjJZNmFoSkRSMkdnZzlKeUlLd2FXUm1WajlGMi04b2NXOEt0SFlkVUhjaHV6NmMxMGU4RExCYw?oc=5",
-   "published": "2026-12-22T12:02:25.000Z",
-   "source": "TNN Thailand",
-   "summary": "เตือน 6 จังหวัดภาคกลาง-กทม. \"น้ำทะเลหนุน\" 23 ธ.ค. 69 – 1 ม.ค. 70 &nbsp;&nbsp; TNN Thailand",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "river",
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "พลัส พร็อพเพอร์ตี้ คว้ารางวัลระดับภูมิภาค รับมือวิกฤตน้ำท่วมหาดใหญ่ ย้ำภารกิจ “ไม่ทิ้งใครไว้ข้างหลัง”",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tVUt0cXlmOHVCbFdLUlEwZ25rSEp4dzItRF9KTUxCamV4TlRxVkN3NnpBVlRFOWFRRnV6N2E5SGtDODZVTmRuV3E4VF9veHlMUDdxeGRn?oc=5",
-   "published": "2026-12-22T11:11:26.000Z",
-   "source": "LINE TODAY",
-   "summary": "พลัส พร็อพเพอร์ตี้ คว้ารางวัลระดับภูมิภาค รับมือวิกฤตน้ำท่วมหาดใหญ่ ย้ำภารกิจ “ไม่ทิ้งใครไว้ข้างหลัง” &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "กรมอุตุฯ เตือนอากาศหนาว อ่าวไทยคลื่นสูง 22-24 ธ.ค. 69",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VWEN2MVAzYU5KUVNvODMya0o2U29DT21KTzRKV2ZJeW9xcmFmR1RDbF9keE5ja1hBMjZyWnNCakZDQnBmMmlxQmNzNWhtWmZXZkNVb3l2OA?oc=5",
-   "published": "2026-12-22T11:11:24.000Z",
-   "source": "สยามนิวส์",
-   "summary": "กรมอุตุฯ เตือนอากาศหนาว อ่าวไทยคลื่นสูง 22-24 ธ.ค. 69 &nbsp;&nbsp; สยามนิวส์",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "กรมอุตุฯ ประกาศฉบับที่ 13 อากาศหนาว อ่าวไทยคลื่นสูง 22-24 ธ.ค. 69",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03aVVwREpTOEJSV0pFVUlmTlF5d29PQzNwVUNjQlBBZ2QzOFluSzhyOERIaWE1eHZ6ajlBYW5EZUdMV1J1cndjcnl4dG5GT1paQ0pRcW80QQ?oc=5",
-   "published": "2026-12-22T11:07:21.000Z",
-   "source": "สยามนิวส์",
-   "summary": "กรมอุตุฯ ประกาศฉบับที่ 13 อากาศหนาว อ่าวไทยคลื่นสูง 22-24 ธ.ค. 69 &nbsp;&nbsp; สยามนิวส์",
-   "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [
     "weather"
    ],
