@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-29T18:42:35.585Z",
+ "generatedAt": "2026-12-30T00:22:08.160Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 18
+   "count": 16
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
@@ -19,17 +19,17 @@
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 24
+   "count": 22
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
@@ -49,14 +49,29 @@
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "feed": "จส.100",
-   "ok": false
+   "ok": true,
+   "count": 4
   }
  ],
  "items": [
+  {
+   "title": "Thailand’s 2026 floods cripple Bangkok and hit millions nationwide",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZZTVDS0JOX29pQW56dG1PZk5tOTRUN0dvWmNjc1pqVTN2aW9ZZFJVWnZsb1Y5RG13TnpjMGM1ck44TW15a3JrTzlfMktQcUd2VlNZM3BxX3B4Yms1QUJubjJ3?oc=5",
+   "published": "2026-12-29T23:00:00.000Z",
+   "source": "Nation Thailand",
+   "summary": "Thailand’s 2026 floods cripple Bangkok and hit millions nationwide &nbsp;&nbsp; Nation Thailand",
+   "feed": "Google News (EN): Bangkok flood",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
   {
    "title": "สมุทรสงคราม ลุ้นลิ้นจี่แม่กลองปี 70 หลังน้ำท่วมยาวนาน รออากาศหนาวเย็นกระตุ้นออกดอก ชี้พื้นที่ปลูกกว่า 5 พันไร่ยังมีความหวัง",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NZDlNSUg2QXhkaDNEQjRZakNHbF9tYUZNamhveTFvanktU1BNb3EtMEtkS3lOekROYnlkU090ZWVVYlplMkd4UGNDSDQtaEk?oc=5",
@@ -67,6 +82,18 @@
    "categories": [
     "flood"
    ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "จีน ลาว เมียนมา ไทย จบภารกิจลาดตระเวน 'แม่น้ำโขง'ครั้งที่ 172",
+   "link": "https://www.js100.com/en/site/news/view/166856",
+   "published": "2026-12-29T13:31:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [],
    "depthCm": null,
    "places": [],
    "bangkok": false
@@ -96,6 +123,20 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
+   "published": "2026-12-29T10:23:59.000Z",
+   "source": "LINE TODAY",
+   "summary": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: ฝากรถหนีน้ำ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "กรุงเทพประกันภัยส่งความห่วงใยในช่วงเทศกาลปีใหม่ ด้วยประกันภัยอุบัติเหตุ-บ้านปลอดภัย (ไมโครอินชัวรันส์) พร้อมมอบน้ำดื่ม ณ จุดบริการทางหลวงในพื้นที่ต่างๆ",
@@ -133,6 +174,30 @@
    "categories": [
     "weather"
    ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "อุ่นขึ้น! อุตุฯแจ้ง ประเทศไทยตอนบนอุณหภูมิสูงขึ้น ดูแลสุขภาพให้ดี",
+   "link": "https://www.js100.com/en/site/news/view/166835",
+   "published": "2026-12-29T04:27:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "สหรัฐ โจมตีคิวบา ส่งผล น้ำมัน-ทองโลก ร่วงต่อ",
+   "link": "https://www.js100.com/en/site/news/view/166828",
+   "published": "2026-12-29T04:17:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [],
    "depthCm": null,
    "places": [],
    "bangkok": false
@@ -379,8 +444,8 @@
    "title": "สวนดุสิตผนึกเทศบาลตำบลดู่ใต้ นำ AI พัฒนาระบบเตือนภัยน้ำท่วมอัจฉริยะ รับมือภัยพิบัติ",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83Z3F0bS1uTWFFZkZ4SjM3a1VsTmxlaWlaX3hiVTIwOVJFN3lvZGU5UFp5cHlZSUtjdFFyZktkUmlILTFpVjRqdlBxRTlTVHk0TGVJbElOczdBQTVTREE?oc=5",
    "published": "2026-12-28T06:26:31.000Z",
-   "source": "Matichon Online",
-   "summary": "สวนดุสิตผนึกเทศบาลตำบลดู่ใต้ นำ AI พัฒนาระบบเตือนภัยน้ำท่วมอัจฉริยะ รับมือภัยพิบัติ &nbsp;&nbsp; Matichon Online",
+   "source": "มติชนออนไลน์",
+   "summary": "สวนดุสิตผนึกเทศบาลตำบลดู่ใต้ นำ AI พัฒนาระบบเตือนภัยน้ำท่วมอัจฉริยะ รับมือภัยพิบัติ &nbsp;&nbsp; มติชนออนไลน์",
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "categories": [
     "flood",
@@ -861,7 +926,7 @@
    "published": "2026-12-27T03:30:26.000Z",
    "source": "Facebook",
    "summary": "10.28 น. เส้นทางถนนด่านเก่า ช่วงตลาดปากน้ำ จ.สมุทรปราการ น้ำหนุนท่วมผิวการจราจร ทุกช่องทาง ส่งผลให้รถเคลื่อนตัวได้ช้าๆ ผู้ใช้เส้นทางโปรดระมัดระวัง #รถติด #น้ำหนุน #ข่าวจราจรสวพ91 &nbsp;&nbsp; Facebook",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "traffic"
    ],
@@ -2596,48 +2661,8 @@
    "bangkok": false
   },
   {
-   "title": "บช.น. แนะเส้นทางเข้าชมพระเมรุมาศ 20–22 ธ.ค. เช็ก 4 จุดจอดรถ",
-   "link": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxNLTB6aExSUnNkMW9MUjAxWVU2bVRBeUJydmNYRUZ2dEV1T1ctRU0xWGRKQ0VBN1A5dFhLSl96VHlyN1c0M2MteklDcmJQMUZGdTF5ck4ySFFsbmdQTGl6OFBGSkxsQUxZb2JSQjJFTExnR2pFSUdqTVRTZXVuZkxzdTRGV1ZWR2NVX3UtOUJ4WV9kOW9sQmgtdFdHMDZKZ1pZWnZDMFQwQWJ1R21hYm5CdzVya0ZkS0IxWW5JeHpQZjk0b3hSczN3UHo3VF9IRVVGZjlCNTdpTlVEVDZuT0Q1S0NBTXZQS3NOM0JsQVZJMnAzTXBIUEpDS1BKODZMcHQxcW5CWHRiZW5ULTM3QkR4RllYTkEtc19jOGQxZW54eVBmOEZLZ2NER2xSM2RCVjdJU19RUUhnWUlBMkYySkRSMm1QOVRGcExXMWZ1U2JRMzhiSllfMXVRRjFyVFV2UzlTcXI4RUtleWgzbjM1VHl0a3VyTUxkVm9vSXdQbncxUEE2Z210Z3pENDZBZGxuYzRBZl9xQWc2RGRZWWdSZUN1WWVpN0RuVWJic1oyN3RoLUhFWDFwZGZ6S2RwVXMwNnJXazZLaUJyRjJzT2gtd2JzTVoxUVNEb0ZuNGdlc0NFMkNMdXJNS3Z5eWF1NWlvc1R1bVE3dTNlSTdMT18taFZiV1A5QW5zbmxjNFI3bkRDdE1KOURrOC1xWEdBdnYtcG16ZUdEcllKXzFjbkktYU1tTU9FRXpEOGZKdEpvWDZhV2h0MW1tQ01GTDEydkVabTV3WHlDRUxScjltVTVRM1NzMkVkMjk?oc=5",
-   "published": "2026-12-22T23:17:41.000Z",
-   "source": "ททบ. 5",
-   "summary": "บช.น. แนะเส้นทางเข้าชมพระเมรุมาศ 20–22 ธ.ค. เช็ก 4 จุดจอดรถ &nbsp;&nbsp; ททบ. 5",
-   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
-   "categories": [
-    "parking"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "What is the latest forecast for the East Coast Christmas Eve storm? When will it snow?",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnVnTUsySHN3R05TeS1DY3lIaHlMZ1ZPMElvRmQzdEl4ZWNQYlNkMWp0VV9ORy0zcW9oNGdNZkVOOHlNMl9TSnh1TUhpcjZvcE1XX2dDcmF1M2tvMjdndFVjaGF2eEx5VFNUcHN2dTExcHVHTTBHTFM2aWJkeTFxbTFOdDczSjF4NTRqOXFvT2pjeEJ4U0pLekZZLWxoaUg3dHRpcTVqMVVYTk00UnNTU1RiVG1fV2V2X2pndnNzYlROTVBQRXhtZXJXWnotZmRLenAxOHkxRjlxNzhZRUgzYk9LWFgxUHotSGc2QU82bU1VRzhOQmpHcnFB?oc=5",
-   "published": "2026-12-22T19:50:00.000Z",
-   "source": "Delawareonline.com",
-   "summary": "What is the latest forecast for the East Coast Christmas Eve storm? When will it snow? &nbsp;&nbsp; Delawareonline.com",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "อุ่นขึ้น! อุตุฯแจ้ง ประเทศไทยตอนบนอุณหภูมิสูงขึ้น ดูแลสุขภาพให้ดี",
-   "link": "https://www.js100.com/en/site/news/view/166835",
-   "published": null,
-   "source": "จส.100",
-   "summary": "",
-   "feed": "จส.100",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "สหรัฐ โจมตีคิวบา ส่งผล น้ำมัน-ทองโลก ร่วงต่อ",
-   "link": "https://www.js100.com/en/site/news/view/166828",
+   "title": ".โจมตีในช่องแคบฮอร์มุซ กระทบราคาน้ำมันโลก – กูเกิลถูกโจมตี ดึงหุ้นสหรัฐ-ทองร่วง",
+   "link": "https://www.js100.com/en/site/news/view/166860",
    "published": null,
    "source": "จส.100",
    "summary": "",
