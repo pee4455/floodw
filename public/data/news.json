@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-30T15:00:08.310Z",
+ "generatedAt": "2026-12-30T21:12:58.710Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 22
+   "count": 27
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 16
+   "count": 19
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 18
+   "count": 16
   },
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
@@ -29,22 +29,22 @@
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
    "ok": true,
-   "count": 2
+   "count": 3
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 30
+   "count": 33
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 25
+   "count": 30
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "feed": "Google News (EN): Bangkok flood",
@@ -58,6 +58,20 @@
   }
  ],
  "items": [
+  {
+   "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
+   "published": "2026-12-30T15:17:36.000Z",
+   "source": "LINE TODAY",
+   "summary": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "กรมอุตุนิยมวิทยา เตือนหลังปีใหม่ ยังหนาวต่อ เตรียมรับลมหนาวอีก 2 ระลอก | Khaosod",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1c2JtcDAwYWRBV3VUaGFWY2ZtekVXT0JnR2NvN1Z1ZnFZTDQzME5IZU85dUs2aDBDWXVqcXR3cnhDNVNwSzlsWk1CUDZ4YW02REoxSjhR?oc=5",
@@ -120,7 +134,7 @@
    "published": "2026-12-30T10:13:49.000Z",
    "source": "COP'S Magazine",
    "summary": "พล.ต.อ.สำราญ ลุยน้ำท่วมเคหะร่มเกล้า ลาดกระบัง แจกข้าว 4,000 กล่อง พร้อมตั้งโรงพัก สน.ร่มเกล้า เป็นศูนย์พักพิง &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood",
     "help"
@@ -180,6 +194,32 @@
    "summary": "กรุงเทพมหานคร. . ผู้ว่าฯ ชัชชาติ มอนิเตอร์ค่าฝุ่นคาดสูง 1-2 วันนี้ จากสภาพอากาศปิด แนะเปลี่ยนไส้กรองน้ำมันเครื่องเพื่ออากาศที่ดีขึ้น 💚 #กทม #กรุงเทพมหานคร #ฝุ่นPM2.5 #สถานการณ์ฝุ่น &nbsp;&nbsp; Facebook",
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "ฮานอยสั่งระงับการขุดลอกท่อระบายน้ำและลดจำนวนรถบรรทุกที่ขนส่งกากตะกอนและขยะในช่วงวันหยุดปีใหม่",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY0JRNlB5RVZxQXN0dUtVLTB4aWJnek9Ld1pwMERSeXg2cE0ySEpFUHVpQUQ5SXN0MmI5NTBzeHU3aXhJTDk1NXNBQXJvZGd6RlJrXzl2amNGaVpoWnRzQURTM2pwLUZzVFhNRk1obXQzOWhxOHd0am5iYmo0UHpyVWl6cm1CcWNnMkJlR0JzSlBZeWdleGNyWlQ5M3g2aWs?oc=5",
+   "published": "2026-12-30T05:48:28.000Z",
+   "source": "Vietnam.vn",
+   "summary": "ฮานอยสั่งระงับการขุดลอกท่อระบายน้ำและลดจำนวนรถบรรทุกที่ขนส่งกากตะกอนและขยะในช่วงวันหยุดปีใหม่ &nbsp;&nbsp; Vietnam.vn",
+   "feed": "Google News: จอดรถฟรี น้ำท่วม",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "รับมือแล้งดุ 2570 เคาะ 8 มาตรการ สปีดแก้มลิง คุมน้ำเค็มรุกเจ้าพระยา ขจัดงบซ้ำซ้อน",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4dms1YjU5R3ZTZnQ0VnZjQXdxMFVRUmZXMFM5TTFUeC1LVUlpclR0REdodjFldzFKVjhYZDAzNDdsNTJnT3I1T0VDRzUwTjNqb3ZBOHVsaHp4RWZWX0Q4RVc5QQ?oc=5",
+   "published": "2026-12-30T05:07:00.000Z",
+   "source": "bangkokbiznews",
+   "summary": "รับมือแล้งดุ 2570 เคาะ 8 มาตรการ สปีดแก้มลิง คุมน้ำเค็มรุกเจ้าพระยา ขจัดงบซ้ำซ้อน &nbsp;&nbsp; bangkokbiznews",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [
+    "river"
+   ],
    "depthCm": null,
    "places": [],
    "bangkok": true
@@ -263,6 +303,18 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": ".โจมตีในช่องแคบฮอร์มุซ กระทบราคาน้ำมันโลก – กูเกิลถูกโจมตี ดึงหุ้นสหรัฐ-ทองร่วง",
+   "link": "https://www.js100.com/en/site/news/view/166860",
+   "published": "2026-12-30T00:04:00.000Z",
+   "source": "จส.100",
+   "summary": "",
+   "feed": "จส.100",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "ปตท. ลดน้ำมัน 1 บาท/ลิตร 30 ธ.ค. 2569 – 3 ม.ค. 2570 น้ำมันชนิดไหนลดบ้าง พร้อมเงื่อนไข",
@@ -381,6 +433,28 @@
    "bangkok": false
   },
   {
+   "title": "'ผบช.น.' บุก สน.ร่มเกล้า มอบสิ่งของ-เลี้ยงข้าวสร้างขวัญ ย้ำสปิริตผู้พิทักษ์สันติราษฎร์ช่วยชาวบ้านสู้น้ำท่วม พร้อมเร่งแก้สวัสดิการตำรวจ",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10enlkTTkyMHpGUXJ6SXZDS0wwSklDOXpacHZDdXhqS3BLRTk3cWVDZE1QUkhjMUtaYVpRZURRMVplTFdQdmFQMGFrMlNMUEJjZG5hbDVB?oc=5",
+   "published": "2026-12-29T11:44:29.000Z",
+   "source": "COP'S Magazine",
+   "summary": "'ผบช.น.' บุก สน.ร่มเกล้า มอบสิ่งของ-เลี้ยงข้าวสร้างขวัญ ย้ำสปิริตผู้พิทักษ์สันติราษฎร์ช่วยชาวบ้านสู้น้ำท่วม พร้อมเร่งแก้สวัสดิการตำรวจ &nbsp;&nbsp; COP'S Magazine",
+   "feed": "Google News: น้ำท่วมขัง กทม.",
+   "categories": [
+    "flood"
+   ],
+   "depthCm": null,
+   "places": [
+    {
+     "name": "ถ.ร่มเกล้า",
+     "lat": 13.78,
+     "lon": 100.73,
+     "kind": "landmark",
+     "outside": false
+    }
+   ],
+   "bangkok": true
+  },
+  {
    "title": "หลังน้ำลด: วางยุทธศาสตร์ “จากลุ่มน้ำถึงอ่าว” เพื่อรับมือความเสี่ยงน้ำท่วมของกรุงเทพฯ",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JRDloS1BuQWZuUzUwRms5QnI2bjVCRU5mYXkxTTYweHc1VnVhbUZKN0NNZEMtak5MaVQ0VDVlU0pSdC1sanlpZU45OGhmWVFIY1k5UnNfdmVwRlg3dy10QTQ1a3NRSnAyYkd1TUlsTGFOMXpiMHhmTjln?oc=5",
    "published": "2026-12-29T10:36:56.000Z",
@@ -393,20 +467,6 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
-  },
-  {
-   "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
-   "published": "2026-12-29T10:23:59.000Z",
-   "source": "LINE TODAY",
-   "summary": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70 &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: ฝากรถหนีน้ำ",
-   "categories": [
-    "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
   },
   {
    "title": "กรุงเทพประกันภัยส่งความห่วงใยในช่วงเทศกาลปีใหม่ ด้วยประกันภัยอุบัติเหตุ-บ้านปลอดภัย (ไมโครอินชัวรันส์) พร้อมมอบน้ำดื่ม ณ จุดบริการทางหลวงในพื้นที่ต่างๆ",
@@ -580,7 +640,7 @@
    "published": "2026-12-28T15:39:56.000Z",
    "source": "TNN Thailand",
    "summary": "น้ำทะเลหนุนสูง 8 จังหวัด ถึง 29 ธ.ค. 69 สนทช. เตือนกระทบถนนสุขุมวิท &nbsp;&nbsp; TNN Thailand",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "feed": "Google News: น้ำท่วมกรุงเทพ",
    "categories": [
     "river",
     "weather"
@@ -2606,45 +2666,6 @@
    "source": "Thai PBS",
    "summary": "สภาพอากาศวันนี้ เหนือ-อีสานอากาศเย็น ใต้เจอฝน 20% &nbsp;&nbsp; Thai PBS",
    "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "สภาพอากาศวันนี้ - 29 ธ.ค.ไทยตอนบนฝนเล็กน้อย เหนือ อีสาน อากาศเย็น ลมแรง",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FRi1YNDJHUEhCeHpibE5MOWpxTzh1dWdTdE1OVGtOMG1hZWFHeXVvemtXWlJudnkyTG1uSzlDWThoTnB2WTI0OGpSQlZ6d1FXanpnRTh4MzZyZnBG?oc=5",
-   "published": "2026-12-23T17:30:00.000Z",
-   "source": "thansettakij",
-   "summary": "สภาพอากาศวันนี้ - 29 ธ.ค.ไทยตอนบนฝนเล็กน้อย เหนือ อีสาน อากาศเย็น ลมแรง &nbsp;&nbsp; thansettakij",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม.",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VWnpTOW1NLXlMUHNRSm5uR3QzTDRjUUdJVzBWOUc5akc5SU5EZmFCTmhDTW5wdHVFM0s4NzBOR08xQjlicUM1MEdrNzNiWEY3N1hDb1pyTS1HMUhmYVRlNFpIOA?oc=5",
-   "published": "2026-12-23T15:21:27.000Z",
-   "source": "Thairath.co.th",
-   "summary": "24-29 ธ.ค. เฝ้าระวัง \"น้ำทะเลหนุนสูง\" เตือนพื้นที่เสี่ยงริมแม่น้ำ 6 จังหวัด-กทม. &nbsp;&nbsp; Thairath.co.th",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "river",
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": ".โจมตีในช่องแคบฮอร์มุซ กระทบราคาน้ำมันโลก – กูเกิลถูกโจมตี ดึงหุ้นสหรัฐ-ทองร่วง",
-   "link": "https://www.js100.com/en/site/news/view/166860",
-   "published": null,
-   "source": "จส.100",
-   "summary": "",
-   "feed": "จส.100",
    "categories": [],
    "depthCm": null,
    "places": [],
