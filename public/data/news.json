@@ -1,15 +1,15 @@
 {
- "generatedAt": "2026-12-30T21:12:58.710Z",
+ "generatedAt": "2026-12-31T01:53:38.488Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 19
+   "count": 16
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
@@ -29,12 +29,12 @@
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
    "ok": true,
-   "count": 3
+   "count": 1
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
@@ -49,15 +49,56 @@
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "feed": "จส.100",
    "ok": true,
-   "count": 2
+   "count": 3
   }
  ],
  "items": [
+  {
+   "title": "ปภ.เตือน 6 จังหวัดภาคกลาง-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 5-17 ม.ค.70",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xM19NbzkzcTFmeUM0blFUNWNoRWg5STFhS0ttbGR6akkyZ3owU2wyZmQzTERXeVpYQXh5ekhyak1GWGxLSjZzclRKRExLN2FJR0dWa3lucEc?oc=5",
+   "published": "2026-12-31T01:29:49.000Z",
+   "source": "Thai PBS",
+   "summary": "ปภ.เตือน 6 จังหวัดภาคกลาง-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 5-17 ม.ค.70 &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [
+    "river",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
+   "title": "พายุฤดูหนาวถล่มแคลิฟอร์เนีย หิมะตกหนัก-ฝนกระหน่ำ",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qRno0ZGdEUTQ0MTJnUlFjYzhocFBRRXFkSjR1NmE1cGZUbEJvLXRJeDJaNVUxV1pVZmI1RWZmcUVpWERQdFpsV2RjUUYwektlSzRXNlUtemg?oc=5",
+   "published": "2026-12-30T23:16:39.000Z",
+   "source": "Thai PBS",
+   "summary": "พายุฤดูหนาวถล่มแคลิฟอร์เนีย หิมะตกหนัก-ฝนกระหน่ำ &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "สภาพอากาศวันนี้ “เหนือ-อีสาน” อากาศเย็นถึงหนาว ภาคใต้ตอนล่างฝนฟ้าคะนองบางแห่ง",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZZ1ByRUZGX1pVeWJPLUJSaG5yMDZTYVJRcHlEZjhfMXdLaDg2NzljZFRqYXk4dG5VRXFFTlBzcGJubTJ0bXdodHpXOUV2X3lmalpQZmx5Ym0?oc=5",
+   "published": "2026-12-30T23:07:49.000Z",
+   "source": "Thai PBS",
+   "summary": "สภาพอากาศวันนี้ “เหนือ-อีสาน” อากาศเย็นถึงหนาว ภาคใต้ตอนล่างฝนฟ้าคะนองบางแห่ง &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
   {
    "title": "ไอแบงก์ปล่อยสินเชื่อวงเงินรวม 3 หมื่นล้าน ช่วยผู้ประกอบการประสบภัยน้ำท่วมปี 69 ยื่นขอได้ถึง 30 มิ.ย. 70",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mTGFaazNUVktINk5mU01aaXlHMUd4LXRaZDcxYkNaOURQRmhwdmdGV1NlRGhaTl81TVFMSUlpS0VIQXpweU9DY0l3bGg1ZjZVODdicjFn?oc=5",
@@ -171,6 +212,18 @@
    "depthCm": null,
    "places": [],
    "bangkok": true
+  },
+  {
+   "title": "อย่าเพิ่งเก็บเสื้อกันหนาว อุตุฯ เผยข่าวดี หลังปีใหม่นี้เตรียมรับลมหนาวอีก 2 รอบ",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xMEI2TjR3UE5mc0x6ZTFmSERhRlBhS09NbmFiN1pyNTV2T0dnZ2pINVNrank0bmc5R1JMbFBJWEwyOHVnMkswR2UtWndkSUNNdGhveVpKRGk?oc=5",
+   "published": "2026-12-30T08:40:33.000Z",
+   "source": "Thairath.co.th",
+   "summary": "อย่าเพิ่งเก็บเสื้อกันหนาว อุตุฯ เผยข่าวดี หลังปีใหม่นี้เตรียมรับลมหนาวอีก 2 รอบ &nbsp;&nbsp; Thairath.co.th",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
   },
   {
    "title": "สำนักข่าวไอเอ็นเอ็น : innnews. . 5 ข่าวดัง ปี 69 \"อนุทิน นายกฯสมัย2-น้ำท่วมกรุง-บุ๋ม ปนัดดา\" : 30-12-69 | iNN Top Story #อนุทิน #บุ๋มปนัดดา #กันจอมพลัง #น้ำท่วมกรุงเทพ #น้ำมันแพง #iNNTopStory #INNNEWS",
@@ -469,6 +522,20 @@
    "bangkok": true
   },
   {
+   "title": "หนาวเย็นยังไม่หมด แต่ค่อย ๆ ลดดีกรี! เหนือ–อีสานยังเย็นถึงหนาว อ่าวไทยคลื่นยังแรง 🌊 📢 ประกาศกรมอุตุนิยมวิทยา ฉ.12 | 29 ธ.ค. 2569 เวลา 17.00 น. 🥶 เหนือ–อีสาน ยังเย็นถึงหนาว แม้อุณหภูมิเริ่มสูงขึ้น ส่วนภาคอื่น ๆ ตอนเช้ายังเย็น มีหมอกบาง 🏔️ ยอดดอย–ยอดภู หนาวถึงหนาวจัด ต่ำสุด 5–12°C มีน้ำค้างแข็งบางแห่ง 🌊 อ่าวไทยตอนล่าง คลื่นสูง 2–3 เมตร บริเวณฝนฟ้าคะนองสูงกว่า 3 เมตร เรือเล็กควรงดออกจากฝั่งอีก 1 วัน ระวังคลื่นซัดชายฝั่ง 🚗 เดินทางช่วงปีใหม่ ระวังหมอกตอนเช้า และดูแลสุขภาพช่วงอากาศเปลี่ยน 📌 ประกาศฉบับที่ 12 เป็นฉบับสุดท้ายของเหตุการณ์นี้ #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "link": "https://news.google.com/rss/articles/CBMi6gdBVV95cUxNaWN3bWI2UTV0TXcyRDlxX1NqcFVxSXpUMzhUWFdhQjlYeGxXZXFpa3B0b1hMNGZrZ0NHU2hnZHdwSmEzVTI2QmxiazYtYUZfd21Gd3d1UEVaYnBQamtoQ0huaUlfRndWc1pfMDNqX3pkcjJPdlo5bnhweFRqQXFldTlwaDMyYzNKOVYyZ0lVeTlpSWt1TVFtQXd2bHlRU19zN0t2d18yZ0NkT0p2cjQ4N1lWTEFrQS1jNldNQjF2b3pGaW16V0ZtNkY1MkFmR0NLWnBrMFhXVUxoSHUwRVVFVTNyTEZBV1ZLWjZ6MzFtTmtjZjVnbGVpOXpCM3EwT2NZVHhlbElCSEpHZzMycVJtS2VzVXdiNUZpWE9vbTBDblozT0w3dXdpTG9ROG9kQmtOSGVhR0dYdFJ6TFVUMGgxSm9zblp2TmhHczdtTEM1Qm9OSy1tRHp5WmpkcXhEajZwZ0J1b1NGb2ZiVWg2dFhlVkd3dGFoT3ltRXV4R3VtaTdibzdFT3JiU0d1N0JZa24xTGo2LXBKaWxQRnltWmdGVmMtY0lpanQxdU9kRmo2Mkx1bnJWNFlvNUxYbTZ1Ml9aa2ZWSTBmdTdETnpHM09CLXlzc3JiXzBkSUJxNWpLN3VhZG5TYTFWV3p5X0FNd3hBLWNZZXVraVpzb2tUaGl6RzRWbE41OWxhX2lBcVNWYWJoZk9JSTA3UzdMekF3WGtlZkNObnZZSGpVeDBrRm9jQTZzSHlPemdhalRwdy1ELTQ0U3o4dnBONE1zN2w2WmUwTGZnQmxLYzhHTDBHd3hNTlFyUnh5OFEyYnFQR01TQ3JyOXBnOXM0RVE1TTFTcG5fRTNVMmk5X213ckt4eEg3STNocDNlRU1CT2hQaVVBbDZEVUItV2psUXI5TmN2OVpRZkxWb3hPTmxBRVVOYnVsLU41ZkR0V2YwUF9OSThibUhsTGxRREZzcmFIeDlsSWJ3SnBtNC16WmdoSmFYY0szSDAwWUVMckprRnZZV1hwMDBnRVdoYksxbmQyTXpZb2pRVk9vR0hsd0JxRGw0M3EzeVRGazhvWkFLa2NmT0pUUDBtc01jaVFoMmQ3ak90Z3ZVdUI4c3o2NUM4cFlkRVN5bmljWVNsRUdmak9VaUJydXdrSUl2cXNGTXJycmtZV0hOVnZHNFlGeTU0SDFveXI2OGJ6Mmp0SVVVMmVaeE9SeHVEMVF3czkwNWtqUGEtS0hEUzhaNDBJT25NcXFsWFVGOFVhZmxONC1kXzFkX2liVlhOaTNqckVaSXJmcFgxMTNTV18tVDMwQmx1ZnhxeUhoQU1adUx5OE9iMWc?oc=5",
+   "published": "2026-12-29T10:16:08.000Z",
+   "source": "Facebook",
+   "summary": "หนาวเย็นยังไม่หมด แต่ค่อย ๆ ลดดีกรี! เหนือ–อีสานยังเย็นถึงหนาว อ่าวไทยคลื่นยังแรง 🌊 📢 ประกาศกรมอุตุนิยมวิทยา ฉ.12 | 29 ธ.ค. 2569 เวลา 17.00 น. 🥶 เหนือ–อีสาน ยังเย็นถึงหนาว แม้อุณหภูมิเริ่มสูงขึ้น ส่วนภาคอื่น ๆ ตอนเช้ายังเย็น มีหมอกบาง 🏔️ ยอดดอย–ยอดภู หนาวถึงหนาวจัด ต่ำสุด 5–12°C มีน้ำค้างแข็งบาง",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
    "title": "กรุงเทพประกันภัยส่งความห่วงใยในช่วงเทศกาลปีใหม่ ด้วยประกันภัยอุบัติเหตุ-บ้านปลอดภัย (ไมโครอินชัวรันส์) พร้อมมอบน้ำดื่ม ณ จุดบริการทางหลวงในพื้นที่ต่างๆ",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWcmo0R2FvUC1vdVhidC01Vkcxbll0UTNzdkszRTY5d1FwaFhfb1VNNFVpREUxWklDNHYzbUxScUN0VldMVmVPTnY5UDBxMlVES0pEZVVoNWdwMDhITmVuUldR?oc=5",
    "published": "2026-12-29T09:17:14.000Z",
@@ -694,6 +761,20 @@
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "categories": [
     "flood"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "ร่องมรสุมพาดผ่านประเทศไทยส่งผลฝนตกหนัก-หนักมากหลายพื้นที่",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPeWptbWpaMllVYkRsbWcxUFJaVVBEMDc5dXFGSWZ2SU5YSjRrajlBb2FoemF0dVNDanJpZ1U3SmJCY2oxTFBJT1Z0alEwdGYtbUxZZXhtSk8?oc=5",
+   "published": "2026-12-28T12:40:40.000Z",
+   "source": "Thai PBS",
+   "summary": "ร่องมรสุมพาดผ่านประเทศไทยส่งผลฝนตกหนัก-หนักมากหลายพื้นที่ &nbsp;&nbsp; Thai PBS",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
    ],
    "depthCm": null,
    "places": [],
@@ -2564,108 +2645,12 @@
    "bangkok": true
   },
   {
-   "title": "ผบช.สอท. นำทีมลุยน้ำท่วมฉะเชิงเทรา มอบถุงยังชีพ 300 ชุด พร้อมน้ำดื่ม ถึงมือชาวบ้านผู้ประสบภัย",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ed1MyMHlETUlFT0NWNzVFaGV1cklVR1RmdDJoUnBZMXMxSVlDV0lILVJ6UC1BWnFpUnhKVjhWZW8xYjU3MUtxcUZZZnRrS0NiT3d1ZE1R?oc=5",
-   "published": "2026-12-24T01:33:10.000Z",
-   "source": "COP'S Magazine",
-   "summary": "ผบช.สอท. นำทีมลุยน้ำท่วมฉะเชิงเทรา มอบถุงยังชีพ 300 ชุด พร้อมน้ำดื่ม ถึงมือชาวบ้านผู้ประสบภัย &nbsp;&nbsp; COP'S Magazine",
-   "feed": "Google News: ฝากรถหนีน้ำ",
-   "categories": [
-    "flood",
-    "help"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "หนาวส่งท้ายปี 26–29 ธ.ค. อุณหภูมิลดฮวบ 7 องศาฯ ใต้รับมือฝนหนัก–คลื่นแรง",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HdzgwY19wZXhWSEpJRUdpT21EUGItVXJrWE0xUmdZNDJqaHhIdVh1YUhGZXZSRlFWXzFtMWtpMG10bWpEcGQ1bF9oRXZGbnNCSGxJ?oc=5",
-   "published": "2026-12-24T01:31:22.000Z",
-   "source": "TNN Thailand",
-   "summary": "หนาวส่งท้ายปี 26–29 ธ.ค. อุณหภูมิลดฮวบ 7 องศาฯ ใต้รับมือฝนหนัก–คลื่นแรง &nbsp;&nbsp; TNN Thailand",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "เตือนพื้นที่เสี่ยงริมน้ำ 7 จังหวัด-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 24-29 ธ.ค.",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DTWxJdVdBUndUOUJsZlB5RklKUlhfLTlCYWhUME9jYkRlTnprZVRPQzI5VGxpQ09DOEQ4OUZpNXg0RVJJc1NiekhHbHIxdXA3WXVR?oc=5",
-   "published": "2026-12-24T01:31:08.000Z",
-   "source": "TNN Thailand",
-   "summary": "เตือนพื้นที่เสี่ยงริมน้ำ 7 จังหวัด-กทม. เฝ้าระวังน้ำทะเลหนุนสูง 24-29 ธ.ค. &nbsp;&nbsp; TNN Thailand",
-   "feed": "Google News: ระดับน้ำเจ้าพระยา",
-   "categories": [
-    "river",
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "ทรัมป์ย้ำ ยังไม่โจมตีอิหร่านช่วงนี้ – คุมเข้มส่งชิบไปจีน ปัจจัยบวกตลาดน้ำมัน-หุ้น",
-   "link": "https://www.js100.com/en/site/news/view/166740",
-   "published": "2026-12-24T01:16:00.000Z",
+   "title": "คลังน้ำมันสำรองสหรัฐล้น ดึง ราคาน้ำมันโลก - หุ้น - ทองร่วง",
+   "link": "https://www.js100.com/en/site/news/view/166890",
+   "published": null,
    "source": "จส.100",
    "summary": "",
    "feed": "จส.100",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "กรมอุตุฯ ประกาศฉบับที่ 1 ไทยตอนบนอากาศหนาวเย็น ลมแรง อุณหภูมิลดลงฮวบ",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RQ3VhVi1iYUxLQWJvb1hGeWwzZW9Ibk5DODJZRW9QZFdnNklUdzhacE43RFZKaU5LdzNWd2x5UnNUeDlHRkRlNmY5dHdTXzBUQ3FRbTBoY2Z5eE1fUUcwMkFHZm9fS29BUkNzMjhnRDFrR1lkMF95NFBUTHI?oc=5",
-   "published": "2026-12-24T01:14:44.000Z",
-   "source": "The Bangkok Insight",
-   "summary": "กรมอุตุฯ ประกาศฉบับที่ 1 ไทยตอนบนอากาศหนาวเย็น ลมแรง อุณหภูมิลดลงฮวบ &nbsp;&nbsp; The Bangkok Insight",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "สหรัฐอเมริกา เผชิญสภาพอากาศแปรปรวนรุนแรง ตั้งแต่พายุทอร์นาโดจนถึงพายุหิมะ กระทบเดินทางช่วงคริสต์มาส",
-   "link": "https://www.js100.com/en/site/news/view/166739",
-   "published": "2026-12-24T01:14:00.000Z",
-   "source": "จส.100",
-   "summary": "",
-   "feed": "จส.100",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "กรมอุตุฯ ประกาศ ฉ.1 อีสานอุณหภูมิจะลดลง 3-7 องศาฯ 27-30 ธ.ค.นี้",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yQUY5Unl2bUdCUXgwTVdTN2d5X1JqSjh4dGRBT0kya0NCU0RUR21SVzVGRGdHdFdZTUxxRVNxRGJwbWJmZGstVkRMZDJjWTJGNDhROHVwRG4?oc=5",
-   "published": "2026-12-24T00:17:11.000Z",
-   "source": "Thai PBS",
-   "summary": "กรมอุตุฯ ประกาศ ฉ.1 อีสานอุณหภูมิจะลดลง 3-7 องศาฯ 27-30 ธ.ค.นี้ &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "สภาพอากาศวันนี้ เหนือ-อีสานอากาศเย็น ใต้เจอฝน 20%",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Nc0NpXzczaWh6TGxhazBZTm5qRFBvSzFvbVBPSFVLV0dhcE1JX0VyZklZYnc3NnV0bHhQX1lGZ2tYNWpaT280ODZRWHNfMTZMdnViZE9rTWo?oc=5",
-   "published": "2026-12-23T23:10:03.000Z",
-   "source": "Thai PBS",
-   "summary": "สภาพอากาศวันนี้ เหนือ-อีสานอากาศเย็น ใต้เจอฝน 20% &nbsp;&nbsp; Thai PBS",
-   "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [],
    "depthCm": null,
    "places": [],
