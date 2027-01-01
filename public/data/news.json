@@ -1,20 +1,20 @@
 {
- "generatedAt": "2027-01-01T12:33:31.961Z",
+ "generatedAt": "2027-01-01T20:23:30.007Z",
  "feeds": [
   {
    "feed": "Google News: น้ำท่วมกรุงเทพ",
    "ok": true,
-   "count": 22
+   "count": 19
   },
   {
    "feed": "Google News: น้ำท่วมขัง กทม.",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "feed": "Google News: จอดรถหนีน้ำ",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
@@ -24,22 +24,22 @@
   {
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "feed": "Google News: ฝากรถหนีน้ำ",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "feed": "Google News: ระดับน้ำเจ้าพระยา",
    "ok": true,
-   "count": 43
+   "count": 42
   },
   {
    "feed": "Google News: เตือนฝนตกหนัก",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "feed": "Google News: ศูนย์พักพิง/ช่วยเหลือ",
@@ -49,7 +49,7 @@
   {
    "feed": "Google News (EN): Bangkok flood",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "feed": "จส.100",
@@ -57,6 +57,35 @@
   }
  ],
  "items": [
+  {
+   "title": "อย่าเพิ่งเก็บเสื้อกันหนาว กรมอุตุฯ เผยหลังปีใหม่ เตรียมรับลมหนาวอีกระลอก | Khaosod",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CSzdYMjJXSktFUjRQckNhVzJlMXpDQkpvUkR2WlJKNV9kVGFLYThieUl2d2phdzhYY0ZsMzNtWEd4ZXNYWW9YV1hMUEhWSjhxUG1OOE5B?oc=5",
+   "published": "2027-01-01T14:47:52.000Z",
+   "source": "LINE TODAY",
+   "summary": "อย่าเพิ่งเก็บเสื้อกันหนาว กรมอุตุฯ เผยหลังปีใหม่ เตรียมรับลมหนาวอีกระลอก | Khaosod &nbsp;&nbsp; LINE TODAY",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "เตือน 6 จังหวัดภาคกลาง – กทม. น้ำทะเลหนุนสูง 5-17 ม.ค. 70",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2lyUHFWRVJDbWlJUGJkTmdwSE1LYUE4N2NqdjBMcVB0TTVkY1VfTHlISE1NZTU4M3JaV3M5emxFbzh4Ty1vVVM4TUNvX3U2QkdXSVg5QWo0Sk51WWpHUlBGTm1pdEZDSHdZc0h3d3REaHpBV3NBU29CaFViTmgzODJwS1RhQW1RVlE?oc=5",
+   "published": "2027-01-01T12:56:00.000Z",
+   "source": "pptvhd36",
+   "summary": "เตือน 6 จังหวัดภาคกลาง – กทม. น้ำทะเลหนุนสูง 5-17 ม.ค. 70 &nbsp;&nbsp; pptvhd36",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [
+    "river",
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
   {
    "title": "หนาวยังไม่จบ กรมอุตุนิยมวิทยา เตือนหนาวระลอกใหม่ อุณหภูมิลดอีก 3-5 องศา",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42MXdSSHp3VXpnQkRYenZKejJ1VFBBa0N4aDhVT1VZcWxNbDFkTjYyNTJmN2t6b0l2VW0zN0JXTVl3ZlRveGlGLTVaY2NrRUgtTGtFRk10LTc?oc=5",
@@ -131,6 +160,20 @@
    "published": "2027-01-01T06:41:06.000Z",
    "source": "สยามนิวส์",
    "summary": "เตรียมเสื้อกันหนาวด่วน! กรมอุตุฯ เตือนอากาศหนาวระลอกใหม่ 7 วันข้างหน้า ไทยรับมรสุมเต็ม ๆ &nbsp;&nbsp; สยามนิวส์",
+   "feed": "Google News: เตือนฝนตกหนัก",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "กรมอุตุนิยมวิทยา. . รายการอากาศบ้านเรา ประจำวันที่ 1 มกราคม 2570 เวลา 12.30-13.00 น. วิทยากร รุ่งไพลิน กองยักษี ผู้ดำเนินรายการ : ชนานันท์ จั่นเทศ ผู้ควบคุมเสียง : อำนาจ จินดาพรหม/รสปิยา โลนุชิต ผู้ควบคุม Facebook Live : สุพัตรา โคตรสวรรค์/กมลลักษณ์ เจริญเอนกกุล",
+   "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxONWdZMnU4SzlEdWdvY2RCT2VWXzJkRVZoRDdIeTB4WGpDbENjUGlCak9vN2xqY3ZLZ1BWcVd5WlJ4VjA2SUFKTGRCRk96d3dXOGVjc3hUYmxPMU93a3F1bnl1TGlmRHdZTUVrVmRkeDJzVWZNOFlrQUZNV3dnV2hwTlg5UzRTZVNKeTNycnZSM2ZUWnRvMHllOWRacmVJblJ6WjdfYWlzcWh5RVBnU1dnaVQyaDJfZjZlTnVoZUhPNU9Hb1RqTTBpb0FwQjJydUZFcGtwVXFLbWpodlNZZ1NST3U5Y2RsSnF0VUN1cEhKSTR0eC1lRjZyWmtjeVhBSldmNjJFN2ZJQ1lKZHItQnYyejUzV1RZNHZyY25CQ3M0OUlGc3QyaDBpTWY4bk1mOXQtcUdwNlZjdHhqM0c5cEV3T19OaVdwbU1yUDF2VDR5WE1SUHZuMXdDM0R3QmhycVdfZ2FNT2JKc3NGbUhzUVFTZGZQVWJUSjhCMmRfOWhkYjJoV0YyeVhVcWh2MHRQM0N0VW4xdF9RMTE3T3Z3UDhtZEdfbUkyY2FmYTFxTlpHcldQN2lJZWxsdUNFY2ZqNWdNNlV6MHJjOUlUS2tpYndxU2haQzFNdzJ6Um0xTlJ4emtCSVpDUVh6Rm1OSjRvR01VbTZXR1hwMk9NWXc0N1ZYcUNWUU93cW9SMWJYNjJNNWlVY050YmZoYTFNY1dKR3l5T2I1WlBNV18?oc=5",
+   "published": "2027-01-01T05:32:52.000Z",
+   "source": "Facebook",
+   "summary": "กรมอุตุนิยมวิทยา. . รายการอากาศบ้านเรา ประจำวันที่ 1 มกราคม 2570 เวลา 12.30-13.00 น. วิทยากร รุ่งไพลิน กองยักษี ผู้ดำเนินรายการ : ชนานันท์ จั่นเทศ ผู้ควบคุมเสียง : อำนาจ จินดาพรหม/รสปิยา โลนุชิต ผู้ควบคุม Facebook Live : สุพัตรา โคตรสวรรค์/กมลลักษณ์ เจริญเอนกกุล &nbsp;&nbsp; Facebook",
    "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [
     "weather"
@@ -434,20 +477,6 @@
    "feed": "Google News: จอดรถฟรี น้ำท่วม",
    "categories": [
     "flood",
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": false
-  },
-  {
-   "title": "อย่าเพิ่งเก็บเสื้อกันหนาว กรมอุตุฯ เผยหลังปีใหม่ เตรียมรับลมหนาวอีกระลอก | Khaosod",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CSzdYMjJXSktFUjRQckNhVzJlMXpDQkpvUkR2WlJKNV9kVGFLYThieUl2d2phdzhYY0ZsMzNtWEd4ZXNYWW9YV1hMUEhWSjhxUG1OOE5B?oc=5",
-   "published": "2026-12-31T07:53:27.000Z",
-   "source": "LINE TODAY",
-   "summary": "อย่าเพิ่งเก็บเสื้อกันหนาว กรมอุตุฯ เผยหลังปีใหม่ เตรียมรับลมหนาวอีกระลอก | Khaosod &nbsp;&nbsp; LINE TODAY",
-   "feed": "Google News: เตือนฝนตกหนัก",
-   "categories": [
     "weather"
    ],
    "depthCm": null,
@@ -813,6 +842,20 @@
    "bangkok": false
   },
   {
+   "title": "14 ที่ดูพลุ ปีใหม่ 2570 กรุงเทพ ริมแม่น้ำเจ้าพระยา จุดดูพลุที่ไหนดี",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KSWJQREwwVW52eFZlWmNKbnNhd2g5bkMtRnRQekxuYXg4YVNTWXVEd0lUeGtJVGNVeDNRVUpYMHROOVBUbDdfVUlUZ1pPMzRWUDl5WTZiN0E?oc=5",
+   "published": "2026-12-30T08:00:00.000Z",
+   "source": "TrueID",
+   "summary": "14 ที่ดูพลุ ปีใหม่ 2570 กรุงเทพ ริมแม่น้ำเจ้าพระยา จุดดูพลุที่ไหนดี &nbsp;&nbsp; TrueID",
+   "feed": "Google News: ระดับน้ำเจ้าพระยา",
+   "categories": [
+    "river"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": true
+  },
+  {
    "title": "สำนักข่าวไอเอ็นเอ็น : innnews. . 5 ข่าวดัง ปี 69 \"อนุทิน นายกฯสมัย2-น้ำท่วมกรุง-บุ๋ม ปนัดดา\" : 30-12-69 | iNN Top Story #อนุทิน #บุ๋มปนัดดา #กันจอมพลัง #น้ำท่วมกรุงเทพ #น้ำมันแพง #iNNTopStory #INNNEWS",
    "link": "https://news.google.com/rss/articles/CBMixwVBVV95cUxOeTNUREh4VTRVa1hMd1BkODBKMktUVTBSZGhCNk00TndiYzFsUFBOM29yTDdpdExlLXJzUE5Ic191VUlBczQ2cFBCYXB1UUdMQllmUGtpTFFMc0tscGUwT2kzRllKZmZZSGZCQkNSajJzYnczX1lXZkxzdFowUElGVG54XzhHNWh6OUZGRFl1cUNqZ2NKalVzTGVwNjVLa04zVzd2SDRDUjN6d1phVGg4VkNrS2FmaG5WQldzNkRmRWRuYzhidm9uY0NvX29Oa1VlUXVrcUNGcUNoRzNKLW0zUll3OUhkY3JjNlBaa0xUNWVFd2x4MjVYZWtlaTVER3NZNC1uZkprbFA2emptSlFFcEpseVBzRm9WY3ZfQUdhakU2U1hqc0Q1NE5KY01SNFdENTRFdnRVREs1SUpjS2U3Y0pUYWUzbGlhUXAyNW1vZmNwRzFYa2lfTzAyQlR6ZGVhRzl1VkRUZmxxcGpMeURYSDlpWGtjTFgwbzJYZkxmN18xX0NhbWRwRVhUeG1FS21pek9hN0JWQjZnenNONzhvT3NmdDZMLWtFYkhfc1BETXUzUTZUcnczc21hU185bmxQenltQkpTQ3FOQlZoUkc5WXhlbWI3Ym10QUJ0WXZQbXpxTFZ2S0wzMWl5MnBGRXZOV3V6NVkwM0hadk5YQkdiQ2NZSVNmYlBKbzhCZGp5TndtU21sRzlLM1hBTHdNbmxYcC1wNlo0SDVTbDFqX3QzYmVaMzd1MW5ISGgyanR1ZE9hNXlpblRvUnhEZGZrSU1TbEJHUUFuQTdYS19qTUN0bE5VS0J6RG0xOXFPN2J5d1U1Z0lfWHllMG53TnhiQ2lJY0g1enBFbldHc05FOGwxeWg1MGhTeGhuZEZnalA2SHVwNHJOQVVLU2xRQW1nU0RJNFVUYzdtTUtZUlpMQ3NHUktXdFJUWlE?oc=5",
    "published": "2026-12-30T07:00:29.000Z",
@@ -885,6 +928,20 @@
    "source": "懂球帝",
    "summary": "ตั๋ว Rose Bowl เกม Texas พบ Wake Forest ร่วงจาก 212 เหลือ 79 ดอลลาร์ ก่อนฝนถล่ม &nbsp;&nbsp; 懂球帝",
    "feed": "Google News: ที่จอดรถฟรี น้ำท่วม",
+   "categories": [
+    "weather"
+   ],
+   "depthCm": null,
+   "places": [],
+   "bangkok": false
+  },
+  {
+   "title": "🌬️ ปีใหม่อุ่นขึ้นไม่นาน! เตรียมรับลมหนาวอีกระลอกตั้งแต่ 2 ม.ค. และชัดเจนขึ้น 6 ม.ค. 70 เป็นต้นไป ❄️ #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม",
+   "link": "https://news.google.com/rss/articles/CBMiqwdBVV95cUxQaXRlbms4NnJJN0JNTHN5SHVuUEtScDNpQjNWUWdJVkFRVEctNDVqam5scmd6d3l5UzNBQWV3S2htZ3k1djRpSmJLbDBoM21WNVBVLVNzNV8yVmJsV3Jfc19pTWpLM2FWdzBBUUsxaFRxeDF0b3N0NlRZRXJ3U2pYU2wtRzJKejFLd3ZlTmEwTnJDb0drZl9neU5FR1A3VVZVbkRaTHN3eDZSV0ZOb0NudTBMTlVsRGVyQzBXMWUzUV9rTERNeFE5YV8xdWZLT2l4eDhNUlh0Q0Y5WUphZkV3blFGWmxheEZQNDRqY0NTMy1Gck4xOEtmWUNubFlGUnNqbmV1TjRlTUpDLTl3MnpXQzJ3STBJcVJhN3NKYkhLSmhPLThJY3VUeEdwMU1YT2NJUlR1VjlKTWtFbnd0b3AzTThGZnI0Z2t3YTVDZzBYQjlCZG1aU3VWODAzem5TRzRHUjhoSnpSMXV1cEhCRWRlUEhvUEJaalBJR3FUQ1lobjZySk56RXFCWEQtQm15WGFtYjJ0Sy1vc1ZQWGhKNW9paExadS1FR3JqMHZhc0h3bVRuNnVBSExhMmhXd0J1TDBzbk1GZHAyelFBcHNxYWVrX0hoemJNRjlnYmxmS21OMVc0Smc2d0lBb20wTTBRSTVsX1A5M2lBWnQ5S3pENkNMUTJSLXNsRlNaUUtOTGVSWUZvRlg4b3dhXzA2Yk9mWklFU0hVdkJqX25GSVdGX1Qza3dSZFdSYmlWWXhERTlvWVlCT2dzTU1aVW1YSUkzeUd6cHFvMjI5a01ZSml5SEdEY0JQNmtGa01sSzFhTWVoVG5tS1E3endINHdVNmVRV2QtalZacTR4U0hjMlpQVU51OExReHRnZXJ3dk1nX1QxanM3X2tNWE5jUkQxNEtuQ2U4YUxJTUlkME5KWEhvSzJCSXVoeGItbmpOLWdIY3dnQWJQMXdEYnItVERBN29HSkhFanVubXphU1NENFFrdDhScXhkanExWTc3R2IycFg2ZTBicjZ5MERra05MRUxPdTdpbnlYcU5zZTd5VHZwLUlselVCalYwTW14bWtOVGdTWnZfU1R5VHJNX3FPeFBHU0tTaEtKSzUzdHR3dy1Md3lhTEMtT040VFd5VnE3d2tZdndLVlhoQW8wQU82Q1pXbk9ZRXhKbjk3cE5tYjR5ZHo2SWdQd1E3dUVTYTZuMWt0Skd5amlSdFhfbmZRZm41RlpmOUhES0hxUGEzN0k?oc=5",
+   "published": "2026-12-30T03:20:14.000Z",
+   "source": "Facebook",
+   "summary": "🌬️ ปีใหม่อุ่นขึ้นไม่นาน! เตรียมรับลมหนาวอีกระลอกตั้งแต่ 2 ม.ค. และชัดเจนขึ้น 6 ม.ค. 70 เป็นต้นไป ❄️ #กรมอุตุนิยมวิทยา #พยากรณ์อากาศ #ดิจิทัลเพื่อเศรษฐกิจและสังคม &nbsp;&nbsp; Facebook",
+   "feed": "Google News: เตือนฝนตกหนัก",
    "categories": [
     "weather"
    ],
@@ -2661,48 +2718,6 @@
    "feed": "Google News (EN): Bangkok flood",
    "categories": [
     "flood"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "El Nino rains push Paraguay River to record high as storm deaths mount",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXpJRkNINXFnUGw3aHh1a0ZCQXJVOWhzUWI5NmphVXBGR21ZcnBSQ3JCSWhBamwzWXdqY1pCdU4yaFdhdHF2SnllLUREeThIcHBRcl9wakVxQ1RiNjBReEV5dmVta1U5SW9XSDRXekRCSl91Sm4ydWdTeWRVSGpiTFlCTDF2MGJBX0wtcjZiaHNsWlRhQ0pGQVNybUpVRmNEd2RDQ2dWbVlxclgzbFo2a0lR?oc=5",
-   "published": "2026-12-25T19:45:00.000Z",
-   "source": "Bangkok Post",
-   "summary": "El Nino rains push Paraguay River to record high as storm deaths mount &nbsp;&nbsp; Bangkok Post",
-   "feed": "Google News (EN): Bangkok flood",
-   "categories": [
-    "weather"
-   ],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "กรุงเทพธุรกิจ. . ปี 2570 เศรษฐกิจสาหัสกว่าเดิม? ‘ไทย’ โตตามเพื่อนบ้านไม่ทัน | DEEP Talk . จับสัญญาณเศรษฐกิจโลกปี 2027 เสี่ยงแค่ไหน? หลังหลายปัจจัยยังรุมเร้า จับตาสงครามตะวันออกกลางจะจบหรือปะทุรอบใหม่ ซึ่งจะมีผลต่อราคาน้ำมัน เงินเฟ้อ และอัตราดอกเบี้ย ด้านสงครามการค้าแม้สหรัฐ-อิหร่านตกลงขยายเวลาพักรบออกไปอีก 6 เดือน แต่พร้อมปะทุได้ทุกเมื่อ เมื่อสหรัฐเดินหน้าควบคุมการส่งออกชิปไปจีน ทำให้ปักกิ่งจ่อโต้กลับหยุดส่งแรร์เอิร์ธ . พร้อมติดตามความเสี่ยงเม็ดเงินลงทุน AI จะชะลอหรือไม่ กังวล AI เก่งเกินควบคุม ถูกนำไปใช้โจมตีไซเบอร์ อาจทำให้อุตสาหกรรมถูกแตะเบรก . ด้านเศรษฐกิจไทยยังติดบ่วงโตต่ำรั้งท้ายเพื่อนบ้าน การฟื้นตัวแบบ K-Shape มีโอกาสถ่างออกจากกันมากขึ้น จนกลายเป็นบาดแผลเชิงโครงสร้างถาวร . รายการ DEEP Talk ของกรุงเทพธุรกิจ ชวนคุยกับ ดร.อมรเทพ จาวะลา ผู้ช่วยกรรมการผู้จัดการใหญ่ ผู้บริหารสำนักวิจัย ธนาคาร ซีไอเอ็มบี ไทย ดำเนินรายการโดย ไอซ์ อาชวินท์ สุกสี . #เศรษฐกิจไทย #สงครามการค้า #ชิป #AI #DEEPTalk #กรุงเทพธุรกิจ #InsightforOpportunities",
-   "link": "https://news.google.com/rss/articles/CBMivwVBVV95cUxNVk43Q3NYYUFNcktsNGJmQTNjX2NxY205c3RIR09PSGVZc2UwVVdFUDdvOFdSUGNDQ3VRQ2JfLXhJYkdwNGFMR2RNWTk1TFpQSXdMVWQ5dnRULWpUU3dyVG1KYnJHdk9QSkJsSXczS3dBZDdGNkVYQU5SWGtnb3pVN2o3akZQTDU4XzJNeUxRbUg2M19tTTlNc3htVnhmTnlxNmVNZEhMVVR3UC12RHJFamZORzlQdEtNNmgxeExnWEJDRlpiZ1kzM1Nob3hfNDhSWjZVd1hTajl2VzBneW53aEZqbVNVSUtrTEMybWFPSjkwQ1JHMnJfSjVVa2hmR042amkxOGJTSVJJdXdxS2Jxa0d3QU1xSHI0OTNDWVhSa2M1czJLQUFTa3p2SE9IYTROOVRtV1czTWZ6Ry1EeS1xM2lkS0VQLW1RQ05FQkM4cThtY1BOcTNQQmkwQU9Hd0dNN0JuZmJBYUtVRDVJUl8zS2dmN2t5S0lNZ0UtZ083UzZnd0xseFNTWmJJWVJLa01CS2pzM1IxZENGSjNIRXh2OHUzVmVJa0RSTjdLRGpHMTI1ZFVDaF9ubUQwcUtucFpWNVI1YjFyR1k3RE80dVNrREs3ekdvMm42SWhXMVlGZmRvVGZwRGZPQTQ2azgzdGZOVS15czVXSTBYQzVrRmFEaVRFejZ1NnVUZGRONkgyU09maUE1ZzRkckdPUFFlZElKRHYxVnJwV2tEa2hySEQ3V3kyZzNEZE5yblhBaDkyZFhIeFNNN1Q0UjgzUENFNG5tbEdRVmF2LWZVQmNicGh2dXhKdkdrcFkwcldPZmNXU191dzZXTWZCdzhpRkl5VUlhWFUzeVlsQk1QR3dSR2Q4a09uS0pGYlV0V0V2aGVIQzAwcWk3elhDdlB1UkJpNW13X1pnNjNZZlpKYmFnaEJj?oc=5",
-   "published": "2026-12-25T12:55:59.000Z",
-   "source": "Facebook",
-   "summary": "กรุงเทพธุรกิจ. . ปี 2570 เศรษฐกิจสาหัสกว่าเดิม? ‘ไทย’ โตตามเพื่อนบ้านไม่ทัน | DEEP Talk . จับสัญญาณเศรษฐกิจโลกปี 2027 เสี่ยงแค่ไหน? หลังหลายปัจจัยยังรุมเร้า จับตาสงครามตะวันออกกลางจะจบหรือปะทุรอบใหม่ ซึ่งจะมีผลต่อราคาน้ำมัน เงินเฟ้อ และอัตราดอกเบี้ย ด้านสงครามการค้าแม้สหรัฐ-อิหร่านตกลงขยายเวลาพักรบอ",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [],
-   "depthCm": null,
-   "places": [],
-   "bangkok": true
-  },
-  {
-   "title": "คริสต์มาสป่วน พายุถล่มสหรัฐ น้ำท่วม ไฟดับ เที่ยวบินดีเลย์ | กรุงเทพธุรกิจ_InFocus . ฝันสลายรับคริสต์มาส! พายุฤดูหนาวถล่มสหรัฐ ป่วนทั้งประเทศ เที่ยวบินดีเลย์ทะลุ 6,000 เที่ยว ไฟดับกว่า 200,000 หลัง จอร์เจียอ่วม! ประกาศภาวะฉุกเฉิน-เขื่อนพังบางส่วน . #พายุฤดูหนาว #คริสต์มาส2026 #น้ำท่วมสหรัฐ #เที่ยวบินล่าช้า #กรุงเทพธุรกิจ_InFocus #กรุงเทพธุรกิจ #InsightforOpportunities",
-   "link": "https://news.google.com/rss/articles/CBMiqAdBVV95cUxNSkFSa3FnbF9QWkZRUmpmbGh6MXVZYWRoZVNzMGxaLVc2RThZWkFtZUtLekVtLU5mV29hX2M5RzI3S0VJZnEwdXlIaHI5NjZseDhzT2hwdU9Zd251alVoMVU5cURicm5Kb0h0QTRPTmdwQXdmQm1oZkwtWGRDUTRycHdaWnVDYkViZ0VvQ19WNDc1V3lHOF9iY2RQOUFQbGFZbmlOc1N3SUVIVE5vbWxTM1RBQW9mRGl0U3hSekQ0UF91MUtiMzVtUnJXNDgtVUR3elFrdzhPR3IxNlhONXlpaDNLQ0ozSzhYV1ZRU2JwaGVJeVdJMFg0Z1FMOUhQTGNoYWtOU0lYeENYcE1US1JzVTlqTzMwNHFBUzYyTlJPdlVkUFIyZVZwV3pETkNmcWlTUGJPc3I0S2lSMUMteVFJOFNxa2JLNmNRSmtDYjVyb21MaTViQjFPUlV2REFlelNNbzhaTk1wTVhsemVCRGVTZ1FWeEQwUU42V0ZBYTIxeTVYUmEzX1RKRkhERmp5bUk4ZmhOUWpiNWxZbk8xalRWTEc0UjhNNkdQTmhabFl2WVZTS1hMMUN2emFSOHpzQ2ZCT2M4RGxlQ0NzRTIydjl5ZV9iS090eW1rYTBzQXFrOGJ6RjZfTVV5N2ZhZFJicFJFdXo2RnFmbUQxN2FIRENaNTZyYVVwZFV5TzB2SG5DLWVxenpGdUNhalBUMUpNMFRQUlY5R043OFNhaEhOSXlfXzZlNWVCSHh6bGZSQWc2ckZONjBmby1XVENuQXRjS1VsS1Babkh4VmotM2Z1WHZDWGFUR2l0VjZ4NF85bHJBWXpyWG5MZlhuWUtBTTNpbUQzQjNqRTY1cHc3c29KakVQWTNMcURQdHFFRTc2cHNQUXphWXZUOGNqUTdWeVB3TmdzdS1KU0M2RWRoaFNHR0NvTmlmc0g4LXAyOHRDaXlYZkRTaTFJQUp5bEpMdFpYTk9MYzRzVHV5VzVmMV8wR0JGWDAyY21EdVJtUTJGY2RzZ1laQlRhMFF0WjlTWEdnVVRTMFY2ei1XX3NfOUhCODd3b0tFNllBNk9UVUJ5bHJ2cjBEMURpWUJGaFk5dUdMZDBTUGZEQXkwRXQyNzBpQkdUYzNJM2dMekZWRXFhTFFrWDg0MUtMcGdhQzdxX0RpZkpOM1duTlBpcllhQmd5QnhaOUk2eF9kaV9iUXl2Vk1pN2tCdDhpNUl6LTgtTC1JUDV6QnJJR2t4QWI?oc=5",
-   "published": "2026-12-25T12:39:08.000Z",
-   "source": "Facebook",
-   "summary": "คริสต์มาสป่วน พายุถล่มสหรัฐ น้ำท่วม ไฟดับ เที่ยวบินดีเลย์ | กรุงเทพธุรกิจ_InFocus . ฝันสลายรับคริสต์มาส! พายุฤดูหนาวถล่มสหรัฐ ป่วนทั้งประเทศ เที่ยวบินดีเลย์ทะลุ 6,000 เที่ยว ไฟดับกว่า 200,000 หลัง จอร์เจียอ่วม! ประกาศภาวะฉุกเฉิน-เขื่อนพังบางส่วน . #พายุฤดูหนาว #คริสต์มาส2026 #น้ำท่วมสหรัฐ #เที่ยวบิน",
-   "feed": "Google News: น้ำท่วมกรุงเทพ",
-   "categories": [
-    "flood",
-    "river",
-    "weather"
    ],
    "depthCm": null,
    "places": [],
